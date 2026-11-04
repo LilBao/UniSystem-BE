@@ -6,6 +6,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.adapters.archive import SafeZipExtractor
 from app.adapters.bm25_retriever import BM25Retriever
+from app.adapters.book_reference_adapter import BookReferenceAdapter
 from app.adapters.claim_llm import ClaimLLMAdapter
 from app.adapters.colab_parser import ColabParserAdapter
 from app.adapters.crossref import CrossrefAdapter
@@ -16,6 +17,7 @@ from app.adapters.llm_rubric_evaluator import LLMRubricEvaluator
 from app.adapters.local_parser import LocalParserAdapter
 from app.adapters.open_access import OpenAccessAdapter
 from app.adapters.parser import PaddleParserAdapter
+from app.adapters.web_reference_adapter import WebReferenceAdapter
 from app.core.config import get_settings
 from app.core.database import get_session
 from app.repositories.artifact_repository import ArtifactRepository, GraphArtifactWriter
@@ -122,6 +124,8 @@ def get_reference_resolution_service(
         CrossrefAdapter(settings),
         settings,
         OpenAccessAdapter(settings),
+        WebReferenceAdapter(settings),
+        BookReferenceAdapter(settings),
     )
 
 
@@ -138,6 +142,8 @@ def get_pipeline2_service(
             CrossrefAdapter(settings),
             settings,
             OpenAccessAdapter(settings),
+            WebReferenceAdapter(settings),
+            BookReferenceAdapter(settings),
         ),
         CitationVerificationService(
             LLMCitationJudge(settings),
@@ -183,7 +189,9 @@ def get_pipeline1_service(
         pipeline_repository=PipelineRepository(session),
         p1_repository=P1Repository(session),
         section_service=SectionUnderstandingService(
-            max_evidence_items=settings.rubric_max_evidence_blocks
+            max_evidence_items=settings.rubric_max_evidence_blocks,
+            max_input_chars=settings.rubric_judge_max_input_chars,
+            max_item_chars=settings.rubric_max_item_chars,
         ),
         scoring_service=GEvalScoringService(
             evaluator=evaluator,

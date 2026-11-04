@@ -1,0 +1,225 @@
+[
+  {
+    "pipeline_result_id": "39e426dc-8a4b-49fa-a174-7ac2070ed407",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "status": "succeeded",
+    "verdict": "SUPPORT",
+    "confidence": 0.9,
+    "reason_codes": [
+      "CITATION_SUPPORTED"
+    ],
+    "verification_detail": {
+      "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+      "atomic_claims": [
+        {
+          "atom_id": "atom-1",
+          "qualifiers": {},
+          "text_content": "Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai."
+        }
+      ],
+      "citation_marker": "[1]",
+      "requires_review": false,
+      "atom_assessments": [
+        {
+          "atom_id": "atom-1",
+          "verdict": "SUPPORT",
+          "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+          "confidence": 0.9,
+          "supporting_evidence_ids": [
+            "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8"
+          ],
+          "contradicting_evidence_ids": []
+        }
+      ],
+      "verification_stage": "ABSTRACT",
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "reference_document_id": "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8",
+      "submission_reference_id": "9dfdeb13-2fbd-44ce-b4c1-036bcd04040b"
+    },
+    "claim_text": "Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai.",
+    "claim_type": "factual",
+    "is_atomic": false,
+    "pair_accuracy_label": true,
+    "cv_requires_review": false
+  },
+  {
+    "pipeline_result_id": "11a621ca-f173-465b-a986-8c5a18f5f682",
+    "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
+    "status": "requires_review",
+    "verdict": "NEI",
+    "confidence": 0.7,
+    "reason_codes": [
+      "CITATION_INSUFFICIENT_EVIDENCE",
+      "LOW_CONFIDENCE"
+    ],
+    "verification_detail": {
+      "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+      "atomic_claims": [
+        {
+          "atom_id": "atom-1",
+          "qualifiers": {},
+          "text_content": "Database uses RDBMS with ACID properties."
+        }
+      ],
+      "citation_marker": "[8]",
+      "requires_review": true,
+      "atom_assessments": [
+        {
+          "atom_id": "atom-1",
+          "verdict": "NEI",
+          "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+          "confidence": 0.7,
+          "supporting_evidence_ids": [],
+          "contradicting_evidence_ids": []
+        }
+      ],
+      "verification_stage": "ABSTRACT",
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "reference_document_id": "dc9873d7-d789-4cc0-a164-70c84049180c",
+      "submission_reference_id": "20bf2328-5d2b-489b-a164-0b19a236060b"
+    },
+    "claim_text": "Database: RDBMS (ACID) + Cache (Redis).",
+    "claim_type": "text",
+    "is_atomic": false,
+    "pair_accuracy_label": null,
+    "cv_requires_review": true
+  },
+  {
+    "pipeline_result_id": "f83eae32-5075-49a0-a2c7-44a7b42f9108",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "status": "succeeded",
+    "verdict": "SUPPORT",
+    "confidence": 0.9,
+    "reason_codes": [
+      "CITATION_SUPPORTED"
+    ],
+    "verification_detail": {
+      "rationale": "atom-1: Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+      "atomic_claims": [
+        {
+          "atom_id": "atom-1",
+          "qualifiers": {},
+          "text_content": "Backend implemented using RESTful API and Spring boot framework."
+        }
+      ],
+      "citation_marker": "[5]",
+      "requires_review": false,
+      "atom_assessments": [
+        {
+          "atom_id": "atom-1",
+          "verdict": "SUPPORT",
+          "rationale": "Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+          "confidence": 0.9,
+          "supporting_evidence_ids": [
+            "70dba021-d0ee-489c-9d74-977de1414fb3"
+          ],
+          "contradicting_evidence_ids": []
+        }
+      ],
+      "verification_stage": "ABSTRACT",
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "reference_document_id": "70dba021-d0ee-489c-9d74-977de1414fb3",
+      "submission_reference_id": "dbb931e6-c0bb-45d9-8b47-e87e4d93683f"
+    },
+    "claim_text": "Backend: RESTful API, Spring boot, xǔ lý nghiệp vụ và concurrency.",
+    "claim_type": "text",
+    "is_atomic": false,
+    "pair_accuracy_label": true,
+    "cv_requires_review": false
+  },
+  {
+    "pipeline_result_id": "13cd1917-1e9e-4f53-8e11-cd184f1b8210",
+    "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
+    "status": "requires_review",
+    "verdict": "NEI",
+    "confidence": 0.5,
+    "reason_codes": [
+      "CITATION_INSUFFICIENT_EVIDENCE",
+      "LOW_CONFIDENCE"
+    ],
+    "verification_detail": {
+      "rationale": "atom-1: Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
+      "atomic_claims": [
+        {
+          "atom_id": "atom-1",
+          "qualifiers": {},
+          "text_content": "Horizontal scaling can be implemented using Docker and Kubernetes."
+        }
+      ],
+      "citation_marker": "[10]",
+      "requires_review": true,
+      "atom_assessments": [
+        {
+          "atom_id": "atom-1",
+          "verdict": "NEI",
+          "rationale": "Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
+          "confidence": 0.5,
+          "supporting_evidence_ids": [],
+          "contradicting_evidence_ids": []
+        }
+      ],
+      "verification_stage": "ABSTRACT",
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "reference_document_id": "c3a850bc-8462-4634-a141-434f4ba2e38d",
+      "submission_reference_id": "ed53dad9-d0f5-4d23-9fb5-2e51832d7ae8"
+    },
+    "claim_text": "• Horizontal Scaling (Docker/K8s).",
+    "claim_type": "implementation",
+    "is_atomic": false,
+    "pair_accuracy_label": null,
+    "cv_requires_review": true
+  },
+  {
+    "pipeline_result_id": "5bce67e3-213f-4e4d-8864-18689585f513",
+    "claim_id": "eb05ec52-3400-4cf5-ad7c-a561b0033c50",
+    "status": "succeeded",
+    "verdict": "SUPPORT",
+    "confidence": 0.9,
+    "reason_codes": [
+      "CITATION_SUPPORTED"
+    ],
+    "verification_detail": {
+      "rationale": "atom-1: Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript).",
+      "atomic_claims": [
+        {
+          "atom_id": "atom-1",
+          "qualifiers": {},
+          "text_content": "Frontend technology stack includes React.js / Next.js (TypeScript)."
+        }
+      ],
+      "citation_marker": "[6]",
+      "requires_review": false,
+      "atom_assessments": [
+        {
+          "atom_id": "atom-1",
+          "verdict": "SUPPORT",
+          "rationale": "Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript).",
+          "confidence": 0.9,
+          "supporting_evidence_ids": [
+            "e0932125-16b3-4b02-a00a-c499757e70a6"
+          ],
+          "contradicting_evidence_ids": []
+        }
+      ],
+      "verification_stage": "ABSTRACT",
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "reference_document_id": "e0932125-16b3-4b02-a00a-c499757e70a6",
+      "submission_reference_id": "128174bd-cc98-44c4-a585-f90fb1165f9c"
+    },
+    "claim_text": "Frontend: React.js / Next.js (TypeScript), SPA, Responsive UI.",
+    "claim_type": "text",
+    "is_atomic": false,
+    "pair_accuracy_label": true,
+    "cv_requires_review": false
+  }
+]

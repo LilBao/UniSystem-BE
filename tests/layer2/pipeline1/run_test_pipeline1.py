@@ -74,13 +74,15 @@ def run_pipeline1(session: requests.Session, submission_id: str, method: str = "
         "variance_threshold": 0.15,
         "temperature": 0.3,
     }
-    resp = session.post(url, json=payload, timeout=300)
+    t0 = time.perf_counter()
+    resp = session.post(url, json=payload, timeout=1200)
+    elapsed = round(time.perf_counter() - t0, 2)
     if resp.status_code != 200:
         print_error(f"Gửi lệnh thất bại HTTP {resp.status_code}: {resp.text}")
         sys.exit(1)
 
     data = resp.json()
-    print_success(f"Khởi chạy thành công! Pipeline Run ID: {data['id']}")
+    print_success(f"Khởi chạy thành công! Pipeline Run ID: {data['id']} (Thời gian chạy: {elapsed}s)")
     print_success(f"Trạng thái hoàn thành: {data['status']}")
     print_success(f"Metrics sơ bộ: {data.get('metrics', {})}")
     return data

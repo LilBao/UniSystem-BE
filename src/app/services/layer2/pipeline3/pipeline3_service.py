@@ -15,6 +15,7 @@ from app.schemas.p3_schema import (
     CodeConsistencyVerdict,
     MismatchWitness,
     P3WorkItem,
+    Pipeline3DetailResult,
     VisualGraphResponse,
 )
 from app.schemas.pipeline_schema import PipelineRunResponse
@@ -209,6 +210,10 @@ class Pipeline3Service:
             filter_mode=filter_mode,
             min_importance=min_importance,
         )
+
+    async def get_results(self, submission_id: UUID) -> Pipeline3DetailResult | None:
+        """Truy vấn kết quả Pipeline 3 chi tiết mới nhất của submission."""
+        return await self.p3_repository.get_latest_detail_result(submission_id)
 
     @staticmethod
     def _run_status(results: list[CodeConsistencyResult]) -> str:

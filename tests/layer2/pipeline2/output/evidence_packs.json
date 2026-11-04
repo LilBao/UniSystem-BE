@@ -1,0 +1,173 @@
+[
+  {
+    "pack_id": "d14acebc-0778-43b2-864c-c84bbbea0048",
+    "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
+    "coverage": {
+      "citation_marker": "[10]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "evidence_items": [
+      {
+        "item_id": "070c116b-9992-4281-9a7b-8d1f06ab9cfd",
+        "source_type": "other",
+        "source_id": "c3a850bc-8462-4634-a141-434f4ba2e38d",
+        "text_snapshot": "In the last chapter, you saw what containers are and the differences between them and virtual machines (VMs). You also read about some of the advantages of containers and the challenges of using them.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "cb5f970f-1e72-4300-a67b-7c2b60a9e099",
+    "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
+    "coverage": {
+      "citation_marker": "[8]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "evidence_items": [
+      {
+        "item_id": "253f6008-9992-446b-86aa-26560fd5c5b9",
+        "source_type": "other",
+        "source_id": "dc9873d7-d789-4cc0-a164-70c84049180c",
+        "text_snapshot": "Tài liệu chính thức 'Docs' tại nguồn redis.io phục vụ tham khảo kỹ thuật trong đồ án.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "c3204a34-b06b-4589-a344-c455f09c8a33",
+    "claim_id": "eb05ec52-3400-4cf5-ad7c-a561b0033c50",
+    "coverage": {
+      "citation_marker": "[6]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "evidence_items": [
+      {
+        "item_id": "7145dcb8-bcf0-4f22-bd7d-0ac7fff74071",
+        "source_type": "other",
+        "source_id": "e0932125-16b3-4b02-a00a-c499757e70a6",
+        "text_snapshot": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [
+          "atom-1"
+        ],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "2d295422-a390-4ecb-8b83-c2637f072958",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "citation_marker": "[1]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "evidence_items": [
+      {
+        "item_id": "7529a906-ca2e-4658-846b-d46094d22947",
+        "source_type": "other",
+        "source_id": "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8",
+        "text_snapshot": "Sách chuyên khảo 'Software engineering' của tác giả Ian Sommerville, Sommerville, Ian., Ian Sommerville (xuất bản năm 1982), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [
+          "atom-1"
+        ],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "ee9b7d8e-533b-491a-9d53-fe4f1419f5c7",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "citation_marker": "[5]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "evidence_items": [
+      {
+        "item_id": "c70607fe-74a0-46e5-a438-f83d24199217",
+        "source_type": "other",
+        "source_id": "70dba021-d0ee-489c-9d74-977de1414fb3",
+        "text_snapshot": "Spring Boot enables developer productivity by removing the need for tons of boilerplate associated with building a Spring application. It uses conventions and “starter” dependencies, in addition to plain old Spring features like annotation scanning, to greatly simplify developing applications.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [
+          "atom-1"
+        ],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  }
+]

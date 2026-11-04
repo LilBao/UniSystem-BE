@@ -1,5 +1,7 @@
 import asyncio
 import math
+import re
+import time
 from typing import Any
 
 from app.adapters.llm_rubric_evaluator import LLMRubricEvaluator
@@ -42,17 +44,24 @@ class GEvalScoringService:
         # Baseline Zero-shot / Few-shot chỉ cần chạy 1 lần; G-EVAL chạy 3-5 lần Multi-run Self-Consistency
         effective_runs = runs_count if method == ScoringMethod.G_EVAL else 1
 
-        # Chạy song song các lượt chấm
-        tasks = [
-            self.evaluator.evaluate_criterion_run(
+        # Chạy tuần tự từng lượt chấm để tránh 3 request xếp hàng chờ nhau trên 1 GPU
+        # làm tổng thời gian chờ của request thứ 3 vượt ngưỡng timeout 100s của Cloudflare Tunnel
+        runs: list[SingleScoreRun] = []
+        for i in range(effective_runs):
+            t0 = time.perf_counter()
+            run_result = await self.evaluator.evaluate_criterion_run(
                 pack=pack,
                 method=method,
                 run_index=i + 1,
                 temperature=temperature if method == ScoringMethod.G_EVAL else 0.0,
             )
-            for i in range(effective_runs)
-        ]
-        runs = await asyncio.gather(*tasks)
+            elapsed = time.perf_counter() - t0
+            print(
+                f"    -> [{pack.criterion_code}] Lượt {i + 1}/{effective_runs}: "
+                f"điểm={run_result.raw_score:.1f} ({elapsed:.1f}s)",
+                flush=True,
+            )
+            runs.append(run_result)
 
         # Tính toán thống kê
         raw_scores = [r.raw_score for r in runs]
@@ -75,11 +84,13 @@ class GEvalScoringService:
         # Kiểm tra ngưỡng dao động (Uncertainty threshold)
         uncertainty_flag = variance > var_threshold
 
-        # Tổng hợp Consensus Rationale, Strengths, Weaknesses, Suggestions
+        # Tổng hợp Consensus Rationale, Strengths, Weaknesses, Cited Evidence, Suggestions
         consensus_rationale = self._synthesize_consensus_rationale(runs, mean_raw, variance)
         strengths = self._aggregate_unique_items([r.strengths for r in runs])
         weaknesses = self._aggregate_unique_items([r.weaknesses for r in runs])
+        cited_evidence = self._aggregate_unique_items([r.cited_evidence for r in runs])
         suggestions = self._aggregate_suggestions(runs)
+        quality_band = LLMRubricEvaluator._infer_quality_band(normalized_mean)
 
         return CriterionScoringResult(
             criterion_id=pack.criterion_id,
@@ -92,12 +103,14 @@ class GEvalScoringService:
             runs=runs,
             mean_raw_score=round(mean_raw, 3),
             mean_normalized_score=round(normalized_mean, 4),
+            quality_band=quality_band,
             variance=round(variance, 4),
             std_dev=round(std_dev, 4),
             uncertainty_flag=uncertainty_flag,
             consensus_rationale=consensus_rationale,
             strengths=strengths,
             weaknesses=weaknesses,
+            cited_evidence=cited_evidence,
             improvement_suggestions=suggestions,
         )
 
@@ -110,7 +123,9 @@ class GEvalScoringService:
         if not runs:
             return "Không có dữ liệu đánh giá."
 
-        base_rationale = runs[0].rationale
+        # Chọn lời giải trình (rationale) từ lượt chấm có điểm gần với điểm trung bình (mean_score) nhất
+        best_run = min(runs, key=lambda r: abs(r.raw_score - mean_score))
+        base_rationale = best_run.rationale
         if len(runs) == 1:
             return base_rationale
 
@@ -124,15 +139,15 @@ class GEvalScoringService:
             f"{base_rationale}"
         )
 
-    @staticmethod
-    def _aggregate_unique_items(item_lists: list[list[str]], max_items: int = 5) -> list[str]:
-        seen = set()
+    @classmethod
+    def _aggregate_unique_items(cls, item_lists: list[list[str]], max_items: int = 5) -> list[str]:
         result: list[str] = []
         for lst in item_lists:
             for item in lst:
                 clean = item.strip()
-                if clean and clean.lower() not in seen:
-                    seen.add(clean.lower())
+                if not clean:
+                    continue
+                if not cls._is_near_duplicate(clean, result):
                     result.append(clean)
                 if len(result) >= max_items:
                     break
@@ -140,15 +155,48 @@ class GEvalScoringService:
                 break
         return result
 
+    @classmethod
+    def _aggregate_suggestions(cls, runs: list[SingleScoreRun], max_items: int = 5) -> list[str]:
+        suggestions = cls._aggregate_unique_items(
+            [r.improvement_suggestions for r in runs], max_items=max_items
+        )
+        if suggestions:
+            return suggestions
+
+        # Fallback: nếu LLM không trả về improvement_suggestions nào thì mới tổng hợp từ weaknesses
+        fallback_weaknesses = cls._aggregate_unique_items(
+            [r.weaknesses for r in runs], max_items=max_items
+        )
+        return [f"Cần khắc phục: {w}" for w in fallback_weaknesses]
+
+    @classmethod
+    def _is_near_duplicate(
+        cls,
+        candidate: str,
+        existing_items: list[str],
+        threshold: float = 0.65,
+    ) -> bool:
+        norm_cand = cls._normalize_for_dedup(candidate)
+        cand_tokens = cls._tokenize_for_dedup(norm_cand)
+        for existing in existing_items:
+            norm_exist = cls._normalize_for_dedup(existing)
+            if norm_cand == norm_exist or norm_cand in norm_exist or norm_exist in norm_cand:
+                return True
+            exist_tokens = cls._tokenize_for_dedup(norm_exist)
+            if cand_tokens and exist_tokens:
+                union_size = len(cand_tokens | exist_tokens)
+                if union_size > 0 and (len(cand_tokens & exist_tokens) / union_size) >= threshold:
+                    return True
+        return False
+
     @staticmethod
-    def _aggregate_suggestions(runs: list[SingleScoreRun], max_items: int = 4) -> list[str]:
-        suggestions: list[str] = []
-        seen = set()
-        for r in runs:
-            for w in r.weaknesses:
-                if w and w.lower() not in seen:
-                    seen.add(w.lower())
-                    suggestions.append(f"Cần khắc phục: {w}")
-                if len(suggestions) >= max_items:
-                    break
-        return suggestions
+    def _normalize_for_dedup(text: str) -> str:
+        lowered = text.strip().lower().rstrip(".,;:")
+        lowered = re.sub(r"^(bài nộp đã|bài nộp|sinh viên đã|sinh viên|đề tài đã|đề tài)\s+", "", lowered)
+        return re.sub(r"\s+", " ", lowered).strip()
+
+    @staticmethod
+    def _tokenize_for_dedup(norm_text: str) -> set[str]:
+        words = re.findall(r"\b[\w\u00C0-\u1EF9]{2,}\b", norm_text)
+        stopwords = {"các", "những", "cho", "của", "với", "trong", "được", "và", "một", "số", "có", "về"}
+        return {w for w in words if w not in stopwords}

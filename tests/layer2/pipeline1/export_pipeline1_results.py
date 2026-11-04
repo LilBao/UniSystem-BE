@@ -169,6 +169,12 @@ async def export_pipeline1(target_submission_id: str | None = None) -> None:
     print("\n>> Đang ghi dữ liệu ra thư mục 'tests/layer2/pipeline1/output/'...")
 
     # File 1: summary.json (Tổng quan điểm số, phương sai, executive summary)
+    started_at = run_data.get("started_at")
+    finished_at = run_data.get("finished_at")
+    duration_seconds = None
+    if isinstance(started_at, datetime) and isinstance(finished_at, datetime):
+        duration_seconds = round((finished_at - started_at).total_seconds(), 2)
+
     summary_data = {
         "submission_id": submission_id,
         "pipeline_run": {
@@ -177,8 +183,9 @@ async def export_pipeline1(target_submission_id: str | None = None) -> None:
             "code_version": run_data.get("code_version"),
             "model_version": run_data.get("model_version"),
             "prompt_version": run_data.get("prompt_version"),
-            "started_at": run_data.get("started_at"),
-            "finished_at": run_data.get("finished_at"),
+            "started_at": started_at,
+            "finished_at": finished_at,
+            "duration_seconds": duration_seconds,
             "config": run_data.get("config"),
         },
         "evaluation_summary": {
@@ -207,12 +214,14 @@ async def export_pipeline1(target_submission_id: str | None = None) -> None:
             "code": c.get("criterion_code"),
             "title": c.get("criterion_title"),
             "weight": float(c.get("weight") or 0),
+            "quality_band": detail.get("quality_band"),
             "mean_raw_score": detail.get("mean_raw_score"),
             "mean_normalized_score": detail.get("mean_normalized_score"),
             "variance": detail.get("variance"),
             "uncertainty_flag": detail.get("uncertainty_flag"),
             "verdict": c.get("verdict"),
             "consensus_rationale": detail.get("consensus_rationale"),
+            "cited_evidence": detail.get("cited_evidence", []),
             "strengths": detail.get("strengths", []),
             "weaknesses": detail.get("weaknesses", []),
             "improvement_suggestions": detail.get("improvement_suggestions", []),

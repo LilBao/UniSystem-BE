@@ -1,0 +1,128 @@
+[
+  {
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "claim_text": "Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai.",
+    "citation_marker": "[1]",
+    "verdict": "SUPPORT",
+    "atomic_claims": [
+      {
+        "atom_id": "atom-1",
+        "qualifiers": {},
+        "text_content": "Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai."
+      }
+    ],
+    "atom_assessments": [
+      {
+        "atom_id": "atom-1",
+        "verdict": "SUPPORT",
+        "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+        "confidence": 0.9,
+        "supporting_evidence_ids": [
+          "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8"
+        ],
+        "contradicting_evidence_ids": []
+      }
+    ],
+    "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm."
+  },
+  {
+    "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
+    "claim_text": "Database: RDBMS (ACID) + Cache (Redis).",
+    "citation_marker": "[8]",
+    "verdict": "NEI",
+    "atomic_claims": [
+      {
+        "atom_id": "atom-1",
+        "qualifiers": {},
+        "text_content": "Database uses RDBMS with ACID properties."
+      }
+    ],
+    "atom_assessments": [
+      {
+        "atom_id": "atom-1",
+        "verdict": "NEI",
+        "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+        "confidence": 0.7,
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": []
+      }
+    ],
+    "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID."
+  },
+  {
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "claim_text": "Backend: RESTful API, Spring boot, xǔ lý nghiệp vụ và concurrency.",
+    "citation_marker": "[5]",
+    "verdict": "SUPPORT",
+    "atomic_claims": [
+      {
+        "atom_id": "atom-1",
+        "qualifiers": {},
+        "text_content": "Backend implemented using RESTful API and Spring boot framework."
+      }
+    ],
+    "atom_assessments": [
+      {
+        "atom_id": "atom-1",
+        "verdict": "SUPPORT",
+        "rationale": "Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+        "confidence": 0.9,
+        "supporting_evidence_ids": [
+          "70dba021-d0ee-489c-9d74-977de1414fb3"
+        ],
+        "contradicting_evidence_ids": []
+      }
+    ],
+    "rationale": "atom-1: Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot."
+  },
+  {
+    "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
+    "claim_text": "• Horizontal Scaling (Docker/K8s).",
+    "citation_marker": "[10]",
+    "verdict": "NEI",
+    "atomic_claims": [
+      {
+        "atom_id": "atom-1",
+        "qualifiers": {},
+        "text_content": "Horizontal scaling can be implemented using Docker and Kubernetes."
+      }
+    ],
+    "atom_assessments": [
+      {
+        "atom_id": "atom-1",
+        "verdict": "NEI",
+        "rationale": "Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
+        "confidence": 0.5,
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": []
+      }
+    ],
+    "rationale": "atom-1: Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes."
+  },
+  {
+    "claim_id": "eb05ec52-3400-4cf5-ad7c-a561b0033c50",
+    "claim_text": "Frontend: React.js / Next.js (TypeScript), SPA, Responsive UI.",
+    "citation_marker": "[6]",
+    "verdict": "SUPPORT",
+    "atomic_claims": [
+      {
+        "atom_id": "atom-1",
+        "qualifiers": {},
+        "text_content": "Frontend technology stack includes React.js / Next.js (TypeScript)."
+      }
+    ],
+    "atom_assessments": [
+      {
+        "atom_id": "atom-1",
+        "verdict": "SUPPORT",
+        "rationale": "Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript).",
+        "confidence": 0.9,
+        "supporting_evidence_ids": [
+          "e0932125-16b3-4b02-a00a-c499757e70a6"
+        ],
+        "contradicting_evidence_ids": []
+      }
+    ],
+    "rationale": "atom-1: Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript)."
+  }
+]

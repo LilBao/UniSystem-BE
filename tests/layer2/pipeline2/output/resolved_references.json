@@ -1,0 +1,1070 @@
+[
+  {
+    "reference_id": "ed53dad9-d0f5-4d23-9fb5-2e51832d7ae8",
+    "marker": "[10]",
+    "raw_citation": "Docker Documentation. https://docs.docker.com/",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "provider": "crossref",
+        "crossref_type": "book-chapter",
+        "crossref_score": 39.535885
+      },
+      "source_block_external_id": "p36-b12"
+    },
+    "document_id": "c3a850bc-8462-4634-a141-434f4ba2e38d",
+    "doi": "10.1007/978-1-4842-3936-0_2",
+    "title": "Docker",
+    "authors": [
+      {
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ],
+        "given": "Kinnary",
+        "family": "Jangla",
+        "sequence": "first",
+        "affiliation": []
+      }
+    ],
+    "publication_year": 2018,
+    "canonical_url": "https://doi.org/10.1007/978-1-4842-3936-0_2",
+    "doc_metadata": {
+      "abstract": "In the last chapter, you saw what containers are and the differences between them and virtual machines (VMs). You also read about some of the advantages of containers and the challenges of using them.",
+      "provider": "crossref",
+      "crossref_type": "book-chapter",
+      "crossref_score": 39.535885,
+      "resolver_match_score": 0.8500000000000001
+    }
+  },
+  {
+    "reference_id": "ae2a7057-f95c-437d-966b-265cfe09dd14",
+    "marker": "[11]",
+    "raw_citation": "WebSocket Protocol – RFC 6455. https://datatracker.ietf.org/doc/html/rfc6455",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "datatracker.ietf.org",
+        "provider": "web_url_metadata",
+        "is_specification": true
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.17487/rfc7760",
+          "title": "Statement of Work for Extensions to the IETF Datatracker for Author Statistics",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "R.",
+              "family": "Housley",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.22599145820622332,
+          "source_kind": "other",
+          "canonical_url": "https://doi.org/10.17487/rfc7760",
+          "publication_year": 2016,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "report",
+            "crossref_score": 37.058746
+          }
+        },
+        {
+          "doi": "10.17487/rfc6175",
+          "title": "Requirements to Extend the Datatracker for IETF Working Group Chairs and Authors",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "E.",
+              "family": "Juskevicius",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.21280353200883,
+          "source_kind": "other",
+          "canonical_url": "https://doi.org/10.17487/rfc6175",
+          "publication_year": 2011,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "report",
+            "crossref_score": 36.682392
+          }
+        },
+        {
+          "doi": "10.17487/rfc6293",
+          "title": "Requirements for Internet-Draft Tracking by the IETF Community in the Datatracker",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "P.",
+              "family": "Hoffman",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.20861244019138758,
+          "source_kind": "other",
+          "canonical_url": "https://doi.org/10.17487/rfc6293",
+          "publication_year": 2011,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "report",
+            "crossref_score": 36.69326
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b13"
+    },
+    "document_id": "46a9cb17-bda7-484d-ad23-554382bad1c2",
+    "doi": null,
+    "title": "RFC 6455 - The WebSocket Protocol",
+    "authors": [
+      {
+        "name": "Internet Engineering Task Force (IETF)"
+      }
+    ],
+    "publication_year": null,
+    "canonical_url": "https://datatracker.ietf.org/doc/html/rfc6455",
+    "doc_metadata": {
+      "domain": "datatracker.ietf.org",
+      "abstract": "The WebSocket Protocol (RFC 6455, )",
+      "provider": "web_url_metadata",
+      "is_specification": true,
+      "resolver_match_score": 0.95
+    }
+  },
+  {
+    "reference_id": "9dfdeb13-2fbd-44ce-b4c1-036bcd04040b",
+    "marker": "[1]",
+    "raw_citation": "Sommerville, I. (2016). Software Engineering (10th ed.). Pearson Education.",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "provider": "open_library",
+        "openlibrary_key": "/works/OL2960016W",
+        "raw_search_title": "Software Engineering"
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1109/tase38018.2016",
+          "title": "2016 10th International Symposium on Theoretical Aspects of Software Engineering (TASE)",
+          "authors": [],
+          "abstract": null,
+          "match_score": 0.42090909090909095,
+          "source_kind": "other",
+          "canonical_url": "https://doi.org/10.1109/tase38018.2016",
+          "publication_year": 2016,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "proceedings",
+            "crossref_score": 27.60157
+          }
+        },
+        {
+          "doi": "10.1049/sej.1994.0029",
+          "title": "Software Engineering: Principles and Practice",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Ian",
+              "family": "Sommerville",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.2764220183486239,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1049/sej.1994.0029",
+          "publication_year": 1994,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 27.645048
+          }
+        },
+        {
+          "doi": "10.1023/a:1018901230131",
+          "title": "Systems engineering for software engineers",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Ian",
+              "family": "Sommerville",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.2634579439252337,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1023/a:1018901230131",
+          "publication_year": 1998,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 27.586845
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b3"
+    },
+    "document_id": "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8",
+    "doi": null,
+    "title": "Software engineering",
+    "authors": [
+      {
+        "name": "Ian Sommerville"
+      },
+      {
+        "name": "Sommerville, Ian."
+      },
+      {
+        "name": "Ian Sommerville"
+      }
+    ],
+    "publication_year": 1982,
+    "canonical_url": "https://openlibrary.org/works/OL2960016W",
+    "doc_metadata": {
+      "abstract": "Sách chuyên khảo 'Software engineering' của tác giả Ian Sommerville, Sommerville, Ian., Ian Sommerville (xuất bản năm 1982), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
+      "provider": "open_library",
+      "openlibrary_key": "/works/OL2960016W",
+      "raw_search_title": "Software Engineering",
+      "resolver_match_score": 1.0
+    }
+  },
+  {
+    "reference_id": "16987c6d-f328-476b-bb35-336a81c3bb3b",
+    "marker": "[2]",
+    "raw_citation": "Martin, R. C. (2008). Clean Code: A Handbook of Agile Software Craftsmanship. Prentice Hall.",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "provider": "open_library",
+        "openlibrary_key": "/works/OL17618370W",
+        "raw_search_title": "Clean Code: A Handbook of Agile Software Craftsmanship"
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1108/03684920910973252",
+          "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+          "authors": [],
+          "abstract": null,
+          "match_score": 0.8058823529411765,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1108/03684920910973252",
+          "publication_year": 2009,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 56.32169
+          }
+        },
+        {
+          "doi": "10.1093/itnow/bwp019",
+          "title": "Clean Code: A Handbook of Agile Software Craftmanship * The Mechanical Mind in History * The IT Value Stack: A Boardroom Guide to IT Leadership",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "E.",
+              "family": "Pimenidis",
+              "sequence": "first",
+              "affiliation": []
+            },
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "P.",
+              "family": "Hill",
+              "sequence": "additional",
+              "affiliation": []
+            },
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "J.",
+              "family": "Poxon",
+              "sequence": "additional",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.23909090909090905,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1093/itnow/bwp019",
+          "publication_year": 2009,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 31.943996
+          }
+        },
+        {
+          "doi": "10.1145/1394127.1394143",
+          "title": "Review of \"The Definitive Guide to the Xen Hypervisor\" (Prentice Hall Open Source Software Development Series) David Chisnall, Prentice Hall PTR, 2007, $49.99, ISBN: 013234971X",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Harry J.",
+              "family": "Foxwell",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": "Review of \"The Definitive Guide to the Xen Hypervisor\" (Prentice Hall Open Source Software Development Series) David Chisnall, Prentice Hall PTR, 2007, $49.99, ISBN: 013234971X",
+          "match_score": 0.23571678016413483,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1145/1394127.1394143",
+          "publication_year": 2008,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 33.784225
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b4"
+    },
+    "document_id": "8c20aa84-0f6e-4320-82df-2bbf134402e7",
+    "doi": null,
+    "title": "Clean Code",
+    "authors": [
+      {
+        "name": "Robert C. Martin"
+      }
+    ],
+    "publication_year": 2008,
+    "canonical_url": "https://openlibrary.org/works/OL17618370W",
+    "doc_metadata": {
+      "abstract": "Sách chuyên khảo 'Clean Code' của tác giả Robert C. Martin (xuất bản năm 2008), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
+      "provider": "open_library",
+      "openlibrary_key": "/works/OL17618370W",
+      "raw_search_title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "resolver_match_score": 0.85
+    }
+  },
+  {
+    "reference_id": "867e3c45-e722-4d9b-8fbf-f528082edca7",
+    "marker": "[3]",
+    "raw_citation": "Fowler, M. (2018). Refactoring: Improving the Design of Existing Code (2nd ed.). Addison-Wesley.",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "provider": "open_library",
+        "openlibrary_key": "/works/OL16551230W",
+        "raw_search_title": "Refactoring: Improving the Design of Existing Code"
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1007/3-540-45672-4_31",
+          "title": "Refactoring: Improving the Design of Existing Code",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Martin",
+              "family": "Fowler",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.796268656716418,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/3-540-45672-4_31",
+          "publication_year": 2002,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 45.611183
+          }
+        },
+        {
+          "doi": "10.1109/concapan.2017.8278488",
+          "title": "Refactoring improving the design of existing code",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Mauricio A.",
+              "family": "Saca",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Universidad Don Bosco, El Salvador"
+                }
+              ]
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.796268656716418,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1109/concapan.2017.8278488",
+          "publication_year": 2017,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "proceedings-article",
+            "crossref_score": 41.65548
+          }
+        },
+        {
+          "doi": "10.1145/1160434.1160453",
+          "title": "Review of \"Refactoring Databases: Evolutionary Database Design by Scott Ambler and Pramodkumar Sadalage,\" Addison-Wesley Professional, 2006, $49.99, ISBN: 0321293533.",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Vladan",
+              "family": "Jovanovic",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": "Review of \"Refactoring Databases: Evolutionary Database Design by Scott Ambler and Pramodkumar Sadalage,\" Addison-Wesley Professional, 2006, $49.99, ISBN: 0321293533.",
+          "match_score": 0.12180399130606598,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.1145/1160434.1160453",
+          "publication_year": 2006,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 40.881336
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b5"
+    },
+    "document_id": "e8a31b1d-7e61-4e8c-9005-6792b57068e1",
+    "doi": null,
+    "title": "Refactoring",
+    "authors": [
+      {
+        "name": "Martin Fowler"
+      }
+    ],
+    "publication_year": 1999,
+    "canonical_url": "https://openlibrary.org/works/OL16551230W",
+    "doc_metadata": {
+      "abstract": "Sách chuyên khảo 'Refactoring' của tác giả Martin Fowler (xuất bản năm 1999), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
+      "provider": "open_library",
+      "openlibrary_key": "/works/OL16551230W",
+      "raw_search_title": "Refactoring: Improving the Design of Existing Code",
+      "resolver_match_score": 0.85
+    }
+  },
+  {
+    "reference_id": "dae1c85d-b5ad-4039-aa12-65880b78ed61",
+    "marker": "[4]",
+    "raw_citation": "OWASP Foundation. (2021). OWASP Top Ten. https://owasp.org/www-project-top-ten/",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "owasp.org",
+        "provider": "web_url_metadata",
+        "is_specification": true
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1201/9781003726692-8",
+          "title": "OWASP LLM Top Ten",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Paul",
+              "family": "Zenker",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.5136363636363637,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1201/9781003726692-8",
+          "publication_year": 2026,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 85.81546
+          }
+        },
+        {
+          "doi": "10.7717/peerj-cs.2821/table-10",
+          "title": "Table A1: OWASP top 10:2021 list (OWASP, 2021).",
+          "authors": [],
+          "abstract": null,
+          "match_score": 0.4242730720606827,
+          "source_kind": "other",
+          "canonical_url": "https://doi.org/10.7717/peerj-cs.2821/table-10",
+          "publication_year": null,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "component",
+            "crossref_score": 91.72766
+          }
+        },
+        {
+          "doi": "10.48009/1_iis_2026_147",
+          "title": "AUDITING WEB APPLICATION VULNERABILITIES USING THE OPEN WORLDWIDE APPLICATION SECURITY PROJECT (OWASP) TOP TEN",
+          "authors": [],
+          "abstract": null,
+          "match_score": 0.1475504941985389,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.48009/1_iis_2026_147",
+          "publication_year": 2026,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 84.96451
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b6"
+    },
+    "document_id": "e17a0b8c-37e3-4fdd-b890-d1da507ace59",
+    "doi": null,
+    "title": "OWASP Top 10 | OWASP Foundation",
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "publication_year": 2021,
+    "canonical_url": "https://owasp.org/www-project-top-ten/",
+    "doc_metadata": {
+      "domain": "owasp.org",
+      "abstract": "The OWASP Top 10 is the reference standard for the most critical web application security risks. Adopting the OWASP Top 10 is perhaps the most effective first step towards changing your software…",
+      "provider": "web_url_metadata",
+      "is_specification": true,
+      "resolver_match_score": 0.95
+    }
+  },
+  {
+    "reference_id": "dbb931e6-c0bb-45d9-8b47-e87e4d93683f",
+    "marker": "[5]",
+    "raw_citation": "Spring Framework Documentation. https://spring.io/projects/spring-boot",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "provider": "crossref",
+        "crossref_type": "book-chapter",
+        "crossref_score": 57.80788
+      },
+      "source_block_external_id": "p36-b7"
+    },
+    "document_id": "70dba021-d0ee-489c-9d74-977de1414fb3",
+    "doi": "10.1007/978-1-4842-6144-6_15",
+    "title": "Spring Boot",
+    "authors": [
+      {
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ],
+        "given": "Adam L.",
+        "family": "Davis",
+        "sequence": "first",
+        "affiliation": []
+      }
+    ],
+    "publication_year": 2020,
+    "canonical_url": "https://doi.org/10.1007/978-1-4842-6144-6_15",
+    "doc_metadata": {
+      "abstract": "Spring Boot enables developer productivity by removing the need for tons of boilerplate associated with building a Spring application. It uses conventions and “starter” dependencies, in addition to plain old Spring features like annotation scanning, to greatly simplify developing applications.",
+      "provider": "crossref",
+      "crossref_type": "book-chapter",
+      "crossref_score": 57.80788,
+      "resolver_match_score": 0.8564102564102565
+    }
+  },
+  {
+    "reference_id": "128174bd-cc98-44c4-a585-f90fb1165f9c",
+    "marker": "[6]",
+    "raw_citation": "React Documentation. https://react.dev/",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "react.dev",
+        "provider": "web_url_metadata",
+        "is_specification": false
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1007/978-1-4842-8294-6_9",
+          "title": "React Back",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Hari",
+              "family": "Narayn",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.47111111111111115,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-8294-6_9",
+          "publication_year": 2022,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 34.50534
+          }
+        },
+        {
+          "doi": "10.1007/978-1-4842-8294-6_4",
+          "title": "Think React",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Hari",
+              "family": "Narayn",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.46956521739130436,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-8294-6_4",
+          "publication_year": 2022,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 34.497192
+          }
+        },
+        {
+          "doi": "10.1007/978-1-4842-8294-6_6",
+          "title": "React to Bugs",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Hari",
+              "family": "Narayn",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.35,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-8294-6_6",
+          "publication_year": 2022,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 34.360943
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b8"
+    },
+    "document_id": "e0932125-16b3-4b02-a00a-c499757e70a6",
+    "doi": null,
+    "title": "React",
+    "authors": [
+      {
+        "name": "Meta / React Core Team"
+      }
+    ],
+    "publication_year": null,
+    "canonical_url": "https://react.dev/",
+    "doc_metadata": {
+      "domain": "react.dev",
+      "abstract": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+      "provider": "web_url_metadata",
+      "is_specification": false,
+      "resolver_match_score": 0.95
+    }
+  },
+  {
+    "reference_id": "478f1a22-a5fd-4b59-8530-6fe5117a35b3",
+    "marker": "[7]",
+    "raw_citation": "Next.js Documentation. https://nextjs.org/docs",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "nextjs.org",
+        "provider": "web_url_metadata",
+        "is_specification": false
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.1007/978-1-4842-9328-7_11",
+          "title": "Prioritize Documentation Requests",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Alejandra",
+              "family": "Quetzalli",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.36140350877192984,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-9328-7_11",
+          "publication_year": 2023,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 26.329107
+          }
+        },
+        {
+          "doi": "10.1007/978-1-4842-9328-7_9",
+          "title": "Managing OSS Docs Contributions",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Alejandra",
+              "family": "Quetzalli",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.2756756756756757,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-9328-7_9",
+          "publication_year": 2023,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 26.937435
+          }
+        },
+        {
+          "doi": "10.1007/978-1-4842-9328-7_7",
+          "title": "Integrating Docs into CI/CD Pipelines",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Alejandra",
+              "family": "Quetzalli",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.19333333333333333,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4842-9328-7_7",
+          "publication_year": 2023,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 26.357758
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b9"
+    },
+    "document_id": "1e4d4a57-af00-4c6d-9e24-511930cb6ca9",
+    "doi": null,
+    "title": "Next.js Docs",
+    "authors": [
+      {
+        "name": "Vercel"
+      }
+    ],
+    "publication_year": null,
+    "canonical_url": "https://nextjs.org/docs",
+    "doc_metadata": {
+      "domain": "nextjs.org",
+      "abstract": "Welcome to the Next.js Documentation.",
+      "provider": "web_url_metadata",
+      "is_specification": false,
+      "resolver_match_score": 0.95
+    }
+  },
+  {
+    "reference_id": "20bf2328-5d2b-489b-a164-0b19a236060b",
+    "marker": "[8]",
+    "raw_citation": "Redis Documentation. https://redis.io/docs/",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "redis.io",
+        "provider": "web_url_metadata",
+        "is_specification": false
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.21747/21833958/red17a8",
+          "title": "https://ojs.letras.up.pt/index.php/re/article/view/15582",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "ORCID": "https://orcid.org/0000-0002-3155-3762",
+              "given": "Isabelle Simões",
+              "family": "Marques",
+              "sequence": "first",
+              "affiliation": [],
+              "authenticated-orcid": false
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.11143695014662758,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.21747/21833958/red17a8",
+          "publication_year": 2025,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 42.9656
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b10"
+    },
+    "document_id": "dc9873d7-d789-4cc0-a164-70c84049180c",
+    "doi": null,
+    "title": "Docs",
+    "authors": [
+      {
+        "name": "Redis Ltd."
+      }
+    ],
+    "publication_year": null,
+    "canonical_url": "https://redis.io/docs/",
+    "doc_metadata": {
+      "domain": "redis.io",
+      "abstract": "Tài liệu chính thức 'Docs' tại nguồn redis.io phục vụ tham khảo kỹ thuật trong đồ án.",
+      "provider": "web_url_metadata",
+      "is_specification": false,
+      "resolver_match_score": 0.95
+    }
+  },
+  {
+    "reference_id": "18a98d4b-55a2-4028-953c-f203b0f18fba",
+    "marker": "[9]",
+    "raw_citation": "MySQL Documentation. https://dev.mysql.com/doc/",
+    "resolver_status": "resolved",
+    "resolver_version": "multi-tier-1",
+    "ref_metadata": {
+      "resolver": {
+        "domain": "dev.mysql.com",
+        "provider": "web_url_metadata",
+        "is_specification": false
+      },
+      "resolver_reason": "candidate_score_below_threshold",
+      "resolver_candidates": [
+        {
+          "doi": "10.46430/phpt0025",
+          "title": "Introdução ao MySQL com R",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Jeff",
+              "family": "Blackadar",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": "Esta lição ajudará a armazenar grandes quantidades de dados históricos de maneira estruturada, pesquisar e filtrar esses dados e visualizar alguns dos dados como um gráfico.",
+          "match_score": 0.40823529411764714,
+          "source_kind": "paper",
+          "canonical_url": "https://doi.org/10.46430/phpt0025",
+          "publication_year": 2021,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "journal-article",
+            "crossref_score": 40.158512
+          }
+        },
+        {
+          "doi": "10.1007/978-1-4302-0048-2_4",
+          "title": "MySQL System Architecture",
+          "authors": [],
+          "abstract": null,
+          "match_score": 0.33725490196078434,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.1007/978-1-4302-0048-2_4",
+          "publication_year": null,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 40.759544
+          }
+        },
+        {
+          "doi": "10.22533/at.ed.8042225072",
+          "title": "PERSISTÊNCIA DE DADOS NO MYSQL COM ARDUINO: UMA PROPOSTA UTILIZANDO MYSQL CONNECTOR / ARDUINO",
+          "authors": [
+            {
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ],
+              "given": "Alexandre Aprato Ferreira da",
+              "family": "Costa",
+              "sequence": "first",
+              "affiliation": []
+            }
+          ],
+          "abstract": null,
+          "match_score": 0.2025974025974026,
+          "source_kind": "book",
+          "canonical_url": "https://doi.org/10.22533/at.ed.8042225072",
+          "publication_year": 2022,
+          "provider_metadata": {
+            "provider": "crossref",
+            "crossref_type": "book-chapter",
+            "crossref_score": 40.94928
+          }
+        }
+      ],
+      "source_block_external_id": "p36-b11"
+    },
+    "document_id": "2dcd1134-8001-4aca-b8cd-f7aecfc2cdbd",
+    "doi": null,
+    "title": "MySQL :: MySQL Documentation",
+    "authors": [
+      {
+        "name": "dev.mysql.com"
+      }
+    ],
+    "publication_year": null,
+    "canonical_url": "https://dev.mysql.com/doc/",
+    "doc_metadata": {
+      "domain": "dev.mysql.com",
+      "abstract": "Tài liệu chính thức 'MySQL :: MySQL Documentation' tại nguồn dev.mysql.com phục vụ tham khảo kỹ thuật trong đồ án.",
+      "provider": "web_url_metadata",
+      "is_specification": false,
+      "resolver_match_score": 0.95
+    }
+  }
+]

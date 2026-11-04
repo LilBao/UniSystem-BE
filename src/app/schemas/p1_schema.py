@@ -44,11 +44,13 @@ class SingleScoreRun(BaseModel):
     run_index: int = Field(ge=1)
     raw_score: float
     normalized_score: float = Field(ge=0.0, le=1.0)
+    quality_band: str | None = None
     cot_steps: list[str] = Field(default_factory=list)
     rationale: str = Field(min_length=1)
     strengths: list[str] = Field(default_factory=list)
     weaknesses: list[str] = Field(default_factory=list)
     cited_evidence: list[str] = Field(default_factory=list)
+    improvement_suggestions: list[str] = Field(default_factory=list)
 
 
 class CriterionScoringResult(BaseModel):
@@ -62,12 +64,14 @@ class CriterionScoringResult(BaseModel):
     runs: list[SingleScoreRun] = Field(default_factory=list)
     mean_raw_score: float
     mean_normalized_score: float = Field(ge=0.0, le=1.0)
+    quality_band: str | None = None
     variance: float = Field(default=0.0, ge=0.0)
     std_dev: float = Field(default=0.0, ge=0.0)
     uncertainty_flag: bool = False
     consensus_rationale: str
     strengths: list[str] = Field(default_factory=list)
     weaknesses: list[str] = Field(default_factory=list)
+    cited_evidence: list[str] = Field(default_factory=list)
     improvement_suggestions: list[str] = Field(default_factory=list)
 
 

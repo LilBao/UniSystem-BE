@@ -1,0 +1,20 @@
+{
+  "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
+  "pipeline_run_id": "eaaf13fd-320a-4de7-85c3-51b198ab7d23",
+  "pipeline": "P3",
+  "status": "requires_review",
+  "model_version": "qwen2.5:7b",
+  "prompt_version": "code-term-expansion-1+code-judge-2",
+  "started_at": "2026-11-04 09:44:43.275969+00:00",
+  "finished_at": "2026-11-04 09:47:09.035764+00:00",
+  "metrics": {
+    "total_claims": 17,
+    "consistent_count": 11,
+    "inconsistent_count": 0,
+    "partial_count": 0,
+    "nei_count": 6,
+    "requires_review_count": 6,
+    "mismatches_found": 0,
+    "important_highlights_count": 15
+  }
+}

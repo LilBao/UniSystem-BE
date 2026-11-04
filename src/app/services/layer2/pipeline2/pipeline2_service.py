@@ -11,6 +11,7 @@ from app.repositories.submission_repository import SubmissionRepository
 from app.schemas.p2_schema import (
     CitationResultStatus,
     CitationVerificationResult,
+    Pipeline2DetailResult,
     VerificationStage,
 )
 from app.schemas.pipeline_schema import PipelineRunResponse
@@ -50,7 +51,7 @@ class Pipeline2Service:
         input_fingerprint = self._fingerprint(
             {
                 "layer1_output_fingerprint": layer1_run.output_fingerprint,
-                "verification_version": "p2-2",
+                "verification_version": "p2-3",
                 "judge_version": self.citation_verifier.judge.version,
                 "confidence_threshold": (
                     self.citation_verifier.settings.citation_judge_confidence_threshold
@@ -74,7 +75,7 @@ class Pipeline2Service:
                 "pipeline": "P2",
                 "status": "running",
                 "attempt_no": attempt_no,
-                "code_version": "p2-2",
+                "code_version": "p2-3",
                 "model_version": self.citation_verifier.judge.model or None,
                 "prompt_version": self.citation_verifier.judge.prompt_version,
                 "schema_version": "1.0",
@@ -140,6 +141,10 @@ class Pipeline2Service:
             metrics=metrics,
         )
         return PipelineRunResponse.model_validate(run, from_attributes=True)
+
+    async def get_results(self, submission_id: UUID) -> Pipeline2DetailResult | None:
+        """Lấy kết quả đánh giá chi tiết Pipeline 2."""
+        return await self.p2_repository.get_latest_detail_result(submission_id)
 
     @staticmethod
     def _run_status(results: list[CitationVerificationResult]) -> str:

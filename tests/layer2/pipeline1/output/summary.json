@@ -1,13 +1,14 @@
 {
   "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
   "pipeline_run": {
-    "id": "94594f16-262d-44e4-8af1-994e2202caf0",
+    "id": "858e4eac-560a-4961-bf55-f8871a91e467",
     "status": "requires_review",
     "code_version": "p1-geval-1",
     "model_version": "qwen2.5:7b",
-    "prompt_version": "qwen2.5:7b:geval-cot-2",
-    "started_at": "2026-10-30 09:45:52.097593+00:00",
-    "finished_at": "2026-10-30 09:47:59.325232+00:00",
+    "prompt_version": "qwen2.5:7b:geval-cot-6",
+    "started_at": "2026-11-04 09:30:20.674048+00:00",
+    "finished_at": "2026-11-04 09:35:54.666022+00:00",
+    "duration_seconds": 333.99,
     "config": {
       "num_runs": 3,
       "temperature": 0.3,
@@ -17,17 +18,17 @@
   },
   "evaluation_summary": {
     "scoring_method": "geval",
-    "total_raw_score": 7.417,
+    "total_raw_score": 7.102,
     "total_max_score": 10.0,
-    "total_normalized_score": 0.7417,
-    "mean_variance": 0.0667,
+    "total_normalized_score": 0.7102,
+    "mean_variance": 0.2143,
     "requires_human_review": true,
     "status": "requires_review"
   },
-  "executive_summary": "Đánh giá tổng quan học thuật toàn diện về bài nộp ĐỖ ĐẦN TỔNG HỢP HƯƠNG CNPM - CO3013 cho thấy bài nộp đã thể hiện sự cố gắng đáng kể trong việc trình bày thông tin chi tiết về hệ thống quản lý rạp chiếu phim. Trong phần Đặt vấn đề & Mục tiêu đề tài, bài nộp đã cung cấp thông tin về bối cảnh nghiên cứu, lý do chọn đề tài, mục tiêu tài liệu và phạm vi hệ thống, nhưng mục tiêu nghiên cứu và phạm vi đề tài còn thiếu sự cụ thể và rõ ràng. Phần Tổng quan tài liệu & Cơ sở lý thuyết đã nêu rõ mục tiêu tài liệu và tổng quan hệ thống, nhưng thiếu trích dẫn từ các công trình liên quan. Kiến trúc hệ thống & Phương pháp giải quyết đã đề cập đến các chức năng chính của hệ thống và chiến lược kiểm thử, nhưng thiếu minh họa sơ đồ hoặc mô hình. Hiện thực hóa & Đánh giá thực nghiệm đã cung cấp thông tin đầy đủ về triển khai mã nguồn và kết quả thử nghiệm, nhưng chưa đề cập đến kết quả thử nghiệm thực tế hoặc so sánh với baseline. Trình bày & Văn phong học thuật đã trình bày các bảng API, quy trình nghiệp vụ và phân công nhiệm vụ theo đúng chuẩn học thuật, nhưng có một số lỗi chính tả và định dạng không chuẩn mực. Tổng thể, bài nộp đã thể hiện sự cố gắng trong việc xây dựng một hệ thống quản lý rạp chiếu phim toàn diện, nhưng cần cải thiện về sự cụ thể và rõ ràng của mục tiêu nghiên cứu, trích dẫn từ các công trình liên quan, minh họa sơ đồ hoặc mô hình, và chi tiết về kết quả thử nghiệm thực tế.",
+  "executive_summary": "Đánh giá tổng quan học thuật toàn diện về đề án 'Đỗ Đàn Tổng hợp Hương CNPM - CO3013' cho thấy, đề án đã trình bày rõ bối cảnh và lý do chọn đề tài, với các mục tiêu và phạm vi đề tài được nêu rõ. Tuy nhiên, chưa đi sâu phân tích tính cấp thiết thực tiễn của bài toán. Các yêu cầu chức năng và phi chức năng được cung cấp thông tin chi tiết, nhưng một số luồng ngoại lệ và ràng buộc nghiệp vụ chưa được chi tiết. Thiết kế kiến trúc hệ thống được trình bày khá đầy đủ, nhưng chưa chi tiết về sơ đồ triển khai và phân tích đánh đổi. Thiết kế chi tiết cơ sở dữ liệu, luồng xử lý và API chưa đầy đủ. Công nghệ và thư viện được sử dụng đã được nêu rõ, nhưng phần giải thích cách cài đặt và tích hợp kỹ thuật công nghệ phức tạp chưa sâu. Kiểm thử phần mềm và đánh giá thực nghiệm chưa có thông tin về quy trình kiểm thử hoặc kịch bản Test Case. Hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy đề cập đến một số yêu cầu bảo mật như xác thực, phân quyền, kiểm soát giao dịch đồng thời, nhưng thiếu thông tin về các biện pháp bảo mật kỹ thuật cụ thể. Kết luận đã nêu rõ kết quả đạt được và hướng phát triển tương lai, nhưng phần phân tích hạn chế kỹ thuật còn ngắn gọn. Báo cáo có cấu trúc mạch lạc, văn phong học thuật và trình bày các bảng biểu rõ ràng, nhưng vẫn còn một số lỗi chính tả và thiếu đồng nhất trong định dạng trích dẫn. Tổng thể, đề án đạt mức trung bình với điểm số 6.95, cần cải thiện về độ sâu và mạch lạc của văn phong, đồng thời hoàn thiện các phần còn thiếu để nâng cao chất lượng học thuật.",
   "statistics": {
-    "total_criteria_evaluated": 5,
-    "total_score_runs": 15,
-    "total_evidence_items": 75
+    "total_criteria_evaluated": 10,
+    "total_score_runs": 30,
+    "total_evidence_items": 88
   }
 }

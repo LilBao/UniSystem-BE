@@ -187,3 +187,170 @@ def test_section_understanding_evidence_pack_builder() -> None:
     top_item = pack.evidence_items[0]
     assert "Transformer" in top_item.text or "NLP" in top_item.text
     assert "BẰNG CHỨNG" in pack.synthesized_context
+
+
+def test_section_understanding_toc_filter_quota_and_char_limit() -> None:
+    service = SectionUnderstandingService(max_evidence_items=5, max_input_chars=24000)
+
+    criterion = RubricCriterion(
+        id=uuid4(),
+        rubric_version_id=uuid4(),
+        code="CRIT-3",
+        title="Kiến trúc hệ thống & Thiết kế API",
+        description="Mô tả kiến trúc hệ thống, cơ sở dữ liệu và thiết kế API",
+        weight=0.3,
+        min_score=0.0,
+        max_score=10.0,
+        ordinal=3,
+        grading_rules={},
+    )
+
+    art_id = uuid4()
+    toc_sec_id = uuid4()
+    arch_sec_id = uuid4()
+
+    toc_section = DocumentSection(
+        id=toc_sec_id,
+        artifact_id=art_id,
+        title="Mục lục",
+        level=1,
+        ordinal=1,
+        page_start=2,
+        page_end=3,
+        section_path=["Mục lục"],
+    )
+    arch_section = DocumentSection(
+        id=arch_sec_id,
+        artifact_id=art_id,
+        title="3. Kiến trúc hệ thống và thiết kế API",
+        level=1,
+        ordinal=2,
+        page_start=4,
+        page_end=10,
+        section_path=["3. Kiến trúc hệ thống và thiết kế API"],
+    )
+
+    # Block 1: Mục lục chứa nhiều từ khóa nhưng phải bị lọc bỏ
+    toc_block = DocumentBlock(
+        id=uuid4(),
+        artifact_id=art_id,
+        section_id=toc_sec_id,
+        block_type="text",
+        page_no=2,
+        reading_order=1,
+        text_content=(
+            "1. Giới thiệu..... 4\n"
+            "2. Kiến trúc hệ thống..... 8\n"
+            "3. Thiết kế cơ sở dữ liệu..... 12\n"
+            "4. Thiết kế API..... 16"
+        ),
+        bbox={},
+        parser_version="test",
+    )
+
+    blocks = [toc_block]
+    for i in range(6):
+        blocks.append(
+            DocumentBlock(
+                id=uuid4(),
+                artifact_id=art_id,
+                section_id=arch_sec_id,
+                block_type="text",
+                page_no=4 + i,
+                reading_order=i + 1,
+                text_content=(
+                    f"Đoạn {i + 1}: Kiến trúc hệ thống sử dụng thiết kế API RESTful "
+                    f"kết nối với cơ sở dữ liệu quan hệ PostgreSQL."
+                ),
+                bbox={},
+                parser_version="test",
+            )
+        )
+
+    claim = Claim(
+        id=uuid4(),
+        submission_id=uuid4(),
+        source_block_id=blocks[1].id,
+        claim_type="implementation",
+        text_content="Kiến trúc hệ thống tách biệt tầng thiết kế API và cơ sở dữ liệu.",
+        is_atomic=True,
+        qualifiers={},
+        source_span={},
+        extractor_version="test",
+    )
+
+    pack = service.build_single_pack(
+        criterion=criterion,
+        blocks=blocks,
+        section_map={toc_sec_id: toc_section, arch_sec_id: arch_section},
+        claims=[claim],
+    )
+
+    # 1. Khối Mục lục không được xuất hiện trong evidence_items
+    assert all(item.section_title != "Mục lục" for item in pack.evidence_items)
+    # 2. Nhờ Quota Split (4 blocks + 1 claim), Claim vẫn được giữ lại dù có 6 blocks điểm cao
+    assert len(pack.evidence_items) == 5
+    assert any(item.block_type == "claim" for item in pack.evidence_items)
+
+    # 3. Kiểm tra trần ký tự max_input_chars=500
+    tight_service = SectionUnderstandingService(max_evidence_items=5, max_input_chars=500)
+    tight_pack = tight_service.build_single_pack(
+        criterion=criterion,
+        blocks=blocks,
+        section_map={toc_sec_id: toc_section, arch_sec_id: arch_section},
+        claims=[claim],
+    )
+    assert len(tight_pack.synthesized_context) <= 500
+    assert len(tight_pack.evidence_items) < 5
+
+
+def test_geval_consensus_rationale_and_suggestions_aggregation() -> None:
+    runs = [
+        SingleScoreRun(
+            run_index=1,
+            raw_score=5.0,
+            normalized_score=0.5,
+            rationale="Lượt 1 chấm quá khắt khe (5.0).",
+            weaknesses=["Thiếu sơ đồ sequence"],
+            improvement_suggestions=["Bổ sung sơ đồ Sequence Diagram tại Mục 3.2"],
+        ),
+        SingleScoreRun(
+            run_index=2,
+            raw_score=7.5,
+            normalized_score=0.75,
+            rationale="Lượt 2 sát với điểm trung bình 7.17 nhất (7.5).",
+            weaknesses=["Thiếu kiểm thử tải"],
+            improvement_suggestions=["Thực hiện thêm kịch bản stress test với JMeter"],
+        ),
+        SingleScoreRun(
+            run_index=3,
+            raw_score=9.0,
+            normalized_score=0.9,
+            rationale="Lượt 3 chấm quá rộng tay (9.0).",
+            weaknesses=["Thiếu sơ đồ sequence"],
+            improvement_suggestions=["Bổ sung sơ đồ Sequence Diagram tại Mục 3.2"],
+        ),
+    ]
+    mean_score = (5.0 + 7.5 + 9.0) / 3  # 7.1667
+
+    consensus = GEvalScoringService._synthesize_consensus_rationale(runs, mean_score, variance=4.083)
+    # Phải chọn rationale của lượt 2 (7.5 gần 7.17 nhất), không lấy cứng lượt 1 (5.0)
+    assert "Lượt 2 sát với điểm trung bình 7.17 nhất (7.5)." in consensus
+
+    suggestions = GEvalScoringService._aggregate_suggestions(runs)
+    # Phải ưu tiên lấy trực tiếp improvement_suggestions của LLM thay vì copy weaknesses
+    assert suggestions == [
+        "Bổ sung sơ đồ Sequence Diagram tại Mục 3.2",
+        "Thực hiện thêm kịch bản stress test với JMeter",
+    ]
+
+    # Kiểm tra lọc trùng lặp ngữ nghĩa (Jaccard + chuẩn hóa tiền tố/dấu câu)
+    near_dup_strengths = [
+        ["Cung cấp một số thông tin về bối cảnh nghiên cứu và lý do chọn đề tài"],
+        ["Bài nộp đã cung cấp một số thông tin về bối cảnh nghiên cứu và lý do chọn đề tài."],
+        ["Trình bày rõ ràng kiến trúc phân tầng và cơ sở dữ liệu"],
+    ]
+    deduped = GEvalScoringService._aggregate_unique_items(near_dup_strengths)
+    assert len(deduped) == 2
+    assert deduped[0] == "Cung cấp một số thông tin về bối cảnh nghiên cứu và lý do chọn đề tài"
+    assert deduped[1] == "Trình bày rõ ràng kiến trúc phân tầng và cơ sở dữ liệu"

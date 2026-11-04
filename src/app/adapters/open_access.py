@@ -78,9 +78,12 @@ class OpenAccessAdapter:
 
     async def _fetch_openalex_by_doi(self, doi: str) -> str | None:
         url = f"https://api.openalex.org/works/https://doi.org/{quote(doi, safe='')}"
+        params = {}
+        if self.settings.contact_email:
+            params["mailto"] = self.settings.contact_email
         try:
             async with httpx.AsyncClient(timeout=8.0) as client:
-                response = await client.get(url)
+                response = await client.get(url, params=params)
                 if response.status_code == 200:
                     data = response.json()
                     inverted = data.get("abstract_inverted_index")

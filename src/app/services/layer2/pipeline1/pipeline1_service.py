@@ -131,7 +131,13 @@ class Pipeline1Service:
 
         # 8. Chấm điểm từng tiêu chí với G-EVAL / Baseline
         criteria_results: list[CriterionScoringResult] = []
-        for pack in evidence_packs:
+        total_packs = len(evidence_packs)
+        for idx, pack in enumerate(evidence_packs, start=1):
+            print(
+                f"[Pipeline 1] ({idx}/{total_packs}) Đang chấm {pack.criterion_code} - "
+                f"{pack.criterion_title} (model={self.evaluator.model}, chars={len(pack.synthesized_context)})...",
+                flush=True,
+            )
             result = await self.scoring_service.score_criterion(
                 pack=pack,
                 method=scoring_config.scoring_method,

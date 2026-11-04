@@ -106,6 +106,16 @@ class ReferenceRepository:
 
         return (await self.session.scalars(statement)).one_or_none()
 
+    async def find_document_by_canonical_url(
+        self,
+        canonical_url: str,
+    ) -> ReferenceDocument | None:
+        statement = select(ReferenceDocument).where(
+            ReferenceDocument.canonical_url == canonical_url
+        )
+
+        return (await self.session.scalars(statement)).first()
+
     async def create_reference_document(
         self,
         candidate: ReferenceCandidate,

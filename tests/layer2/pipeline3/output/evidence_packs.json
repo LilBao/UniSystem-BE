@@ -1,0 +1,3794 @@
+[
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "90628fa2-2053-4d12-9a10-1a14258c087d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "dd86df04-c81a-4450-9032-9b76f7f4299f",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+      "end_line": 9,
+      "start_line": 9
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "30eae0f9-4739-4b03-a2fb-0eaf6515a9fd",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "64acb860-ed3f-412c-a655-aec258bc5ac7",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f1bffd77-d820-47df-80f0-652c3323e586",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "030b7b8a-c2f5-49ab-87f9-5a590050db83",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 15,
+      "start_line": 15
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "61f8fabf-0eaf-4f01-bc06-7dae794940be",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 16,
+      "start_line": 16
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1133aeba-713b-4c92-b852-7832d1537888",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 14,
+      "start_line": 14
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "25ac937a-c525-4de8-815b-cb9287152ed7",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "c6baa135-5f27-45af-b020-f9b13f5fe994",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+      "end_line": 11,
+      "start_line": 11
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "c838b4cd-92f9-4a9e-b363-25a6b39ef6d6",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+      "end_line": 9,
+      "start_line": 9
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1f76b513-a5e3-4441-811d-6874fd4363a4",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "279cfe4b-3d00-471c-b88c-84bb900ea969",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "5a154b29-7100-4b4c-8314-733e24a47a2b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 72,
+      "start_line": 72
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b6ba2a13-f4be-428c-af5e-82efa416e74b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 112,
+      "start_line": 112
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "584ececa-7f79-48f5-871b-73580aac70ef",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 35,
+      "start_line": 35
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ae59f69f-9a88-4a70-8886-73c3c65fcb79",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 60,
+      "start_line": 60
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "690792cb-365d-4a81-aff1-52457c7e1fcf",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 48,
+      "start_line": 48
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ef826c28-63c8-4589-bfaf-296733dcbdb6",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 18,
+      "start_line": 18
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "a86e98d8-7eae-4f17-940b-f21dc33d8285",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 46,
+      "start_line": 46
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e70ffd38-dda9-4da5-9067-90c5eb3a5d4e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 44,
+      "start_line": 44
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b1dddc21-5d45-4ea0-adc0-f2afe2ef0f85",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 38,
+      "start_line": 38
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "389ffaf5-6f7a-4391-840c-6a1473d3f76b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 83,
+      "start_line": 83
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "bcbe52d0-59f4-4dac-aa4c-be1ea0abd7dc",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 21,
+      "start_line": 21
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2835d3be-463a-41f4-8ca7-0a97db6ec88e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d8ebe0c0-28c8-4b9b-b8f3-c838ae530661",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 19,
+      "start_line": 19
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "574f6e55-f75e-479b-91e4-0589b8200b1f",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 86,
+      "start_line": 86
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b9772a26-b9f5-4949-b5de-5eb3a919b461",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 39,
+      "start_line": 39
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "5ed905ad-577f-4f68-aa3f-d9a0e3152786",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 31,
+      "start_line": 31
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "a95c2639-bbcf-4db4-bf30-c731a73d8b3a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 55,
+      "start_line": 55
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "0f702c9f-a30b-48d6-8485-ed0d46f9b4bd",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 73,
+      "start_line": 73
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "9971ccf0-f66b-47d4-95b2-69add9905c2c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 27,
+      "start_line": 27
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "07141986-cf96-4996-9023-c54a82e5670e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 47,
+      "start_line": 47
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "94ba93e1-85e5-4ca7-8128-b2d121bb4377",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 62,
+      "start_line": 62
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d748fb32-5133-466a-be59-c4e2a48cee65",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/cinema/SystemSetting.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/cinema/SystemSetting.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ea84291f-392b-40f3-8008-9406e2d86dbe",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/cinema/SystemSetting.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/cinema/SystemSetting.java",
+      "end_line": 6,
+      "start_line": 6
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2b2348b2-63c7-422d-ac75-775b6f236901",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/cinema/SystemSettingRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/cinema/SystemSettingRepository.java",
+      "end_line": 7,
+      "start_line": 7
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "6004285c-96a6-44dc-bacd-538869dd016c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/cinema/SystemSettingRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/cinema/SystemSettingRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "8f3c96cf-84be-4043-b858-aeb961f89768",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 163,
+      "start_line": 163
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ddb8908c-8661-4779-abbe-b0752a214900",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 54,
+      "start_line": 54
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "53653429-044f-4511-9bc4-99a8eb40aaa0",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 133,
+      "start_line": 133
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1aeff878-4d62-41df-9cf6-d499cc8a0ecb",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 71,
+      "start_line": 71
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "67243cb3-22ea-45c4-b502-790009d41fe8",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 120,
+      "start_line": 120
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "507ecf48-a297-483f-95b1-db09551a1869",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b8965cf0-4931-478b-8a2a-d5ad2d22629a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 63,
+      "start_line": 63
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1d168851-1a08-42d6-9ae5-7357ec0e3e8c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 30,
+      "start_line": 30
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "c859924e-cfc7-4e70-9116-b3033a1a0438",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 97,
+      "start_line": 97
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "9f4cda82-841a-41ea-8c49-fe3950974968",
+    "claim_id": "c1c11870-116f-4f49-bfd6-0d24097fdc0d",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 48,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "311f4c5e-8228-48e2-bf4b-f9e4d23e2322",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/SeatServiceImpl.java",
+      "end_line": 41,
+      "start_line": 41
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "16a6f80a-2ed0-4615-b434-0f6dd165250c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "cbb9a102-7bab-4bda-8064-aa4d31174938",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/enums/ERType.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/enums/ERType.java",
+      "end_line": 36,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "cf3d96c0-8da6-422e-b182-c532570afd8a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+      "end_line": 99,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "70163149-63c4-4f03-9dd1-6aa96f96bc63",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+      "end_line": 13,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1ba00164-cacd-4116-bf74-12e4edeaf2c8",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+      "end_line": 72,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ad6d677c-74e3-432b-a114-ee2965a81473",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/sse/SSEServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/sse/SSEServiceImpl.java",
+      "end_line": 25,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7a0ab16b-5c6d-4dad-9750-808a2b938aa1",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/user/UserServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/user/UserServiceImpl.java",
+      "end_line": 22,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "99ba5835-b18a-4cfb-bbab-c225c121368d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+      "end_line": 40,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "f02a79e9-2bb2-4311-9ef9-d855d978e224",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "51038455-1781-4c72-9648-490c34447dad",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/system/SystemSettingServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/system/SystemSettingServiceImpl.java",
+      "end_line": 47,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "3597d7aa-65b5-4fb2-8912-a7bb8ff283ac",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "05035d5e-3110-4d78-ab6d-6fd7223e32c0",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/CmsApplication.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/CmsApplication.java",
+      "end_line": 17,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f025084d-1c7e-4163-a36e-e99bd9d99f56",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+      "end_line": 13,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "fb676876-70a3-480c-b79f-a13d8f932607",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 36,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "3c4d4790-0fe0-4205-8479-acf8adbc3700",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/email/EmailServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/email/EmailServiceImpl.java",
+      "end_line": 110,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "52b2fd06-b150-4626-860c-cfc6b44af31e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+      "end_line": 14,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2fffd652-df07-4aa5-8a7d-f13404ed5138",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+      "end_line": 10,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7476e74b-d54f-447d-b3e8-3b2c27379e1a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+      "end_line": 99,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "2e00bbb4-53aa-49e7-a65a-a7d89a027117",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 8,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "bf3106f1-2b7f-4592-8170-9199ed5514fd",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/products/FoodDrinkRepository.java",
+      "end_line": 12,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "776c480a-58ff-4f5f-b8a5-3305766de049",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1e831605-b8fb-48d5-b9b2-f5d89a20056e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "0ce8f5cc-dca2-46b9-831c-eed08f1a60a4",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "3bbfccbe-cc15-4c46-bfc4-5332bb1cc0bb",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/OrderRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "aa7fd280-0bbd-4fdd-a6ef-511feb3da5a3",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/payment/PaymentServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/payment/PaymentServiceImpl.java",
+      "end_line": 195,
+      "start_line": 195
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "767d2ec5-094b-4428-af5d-681b57eb7d9d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/CustomerController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/CustomerController.java",
+      "end_line": 60,
+      "start_line": 60
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "d53fb6a6-f120-41d8-871a-e871bc0de942",
+    "claim_id": "b9731258-cae8-4e95-a332-9a16c8575685",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "6e2582c3-6bc1-4b5d-a645-9cf5c9393b9c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/products/FoodDrinkServiceImpl.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "7f851717-2aa8-4209-a7d8-431b8a4c2fb5",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "0c4f094e-121c-42f8-b1e9-a4094144d69c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 30,
+      "start_line": 30
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b19cb947-5ceb-4018-abbd-83afb3b7f63d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 15,
+      "start_line": 15
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "0fe189d8-7946-43f9-9231-feba4cd62593",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 33,
+      "start_line": 33
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "80eec879-1a1e-443c-96e0-6ccd7c52656d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 20,
+      "start_line": 20
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "88e1f76f-0184-4e20-a9bc-dae7ac527379",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 17,
+      "start_line": 17
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e8cbcde2-9ef7-4c3d-afab-a3b012426796",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "fe234374-03b3-4a5a-9941-5943ba3bb2b0",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 23,
+      "start_line": 23
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "c8ad7aa4-9132-4e98-8e5d-9e4694f07d38",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/movie/MovieRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ed56b994-245a-4869-82b2-0e7dc9e23103",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "147757ee-0400-4396-bc6f-257577201e68",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+      "end_line": 9,
+      "start_line": 9
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "90cde274-77da-4503-b61e-bdc6864cbfe0",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+      "end_line": 8,
+      "start_line": 8
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "153910f1-ef41-4b59-ac5b-7c14b0d6df5d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileService.java",
+      "end_line": 10,
+      "start_line": 10
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "fc00dcc8-1c6b-4188-800e-53373bf52b14",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+      "end_line": 14,
+      "start_line": 14
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "dcdbb92a-34c6-4a0e-bf90-08e57601877a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+      "end_line": 40,
+      "start_line": 40
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "a15e3ced-530a-493c-9365-66be15c2be73",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "14ebf01a-c931-4fc0-92cd-c63fdc4f3292",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/file/FileServiceImpl.java",
+      "end_line": 19,
+      "start_line": 19
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "17ca59b9-8feb-4b6a-b192-0e04d4e13a2a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 17,
+      "start_line": 17
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "af86edaf-93ac-4e91-b879-23f0adb88da4",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e4f8f211-9b49-4c40-9c55-68b5a13cca31",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 24,
+      "start_line": 24
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "6e2215fb-153e-4d38-a556-445ce5130ba4",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 43,
+      "start_line": 43
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "917be527-b038-44df-8249-1e965345705a",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/booking/Order.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/booking/Order.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "36c2d895-2857-425d-bbaf-0cc3a163733e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/booking/Order.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/booking/Order.java",
+      "end_line": 21,
+      "start_line": 21
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "6d363de5-ff43-4dc1-81f7-49f360761e04",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/booking/Payment.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/booking/Payment.java",
+      "end_line": 18,
+      "start_line": 18
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1429e799-856e-47bf-bb9a-212935a58691",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/booking/Payment.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/booking/Payment.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2abb5cf8-603f-4c58-bce0-ac6ae98b62ef",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/staff/Employee.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/staff/Employee.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "39d72d9f-bbd5-4b2e-8cf5-ce1deddd9329",
+    "claim_id": "18b8f68d-8c8c-4756-88f3-0c6d5fb42b78",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 26,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "76d00378-4ad9-47c6-9965-b23e72315d46",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/staff/Employee.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/staff/Employee.java",
+      "end_line": 21,
+      "start_line": 21
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "a3113a78-59e0-4fcb-9f6c-301fceab64cd",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "05e73625-ec33-4c03-8bd3-e42589f94e0d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+      "end_line": 14,
+      "start_line": 14
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "bcfd974b-0b7d-49a4-9e3c-a3f2328c24bb",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/common/response/ApiResponse.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/common/response/ApiResponse.java",
+      "end_line": 54,
+      "start_line": 54
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f132bb27-4688-47d4-a66d-7840e4d28db6",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+      "end_line": 67,
+      "start_line": 67
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "66ea9400-c72a-48fa-a4c0-582c4c24129b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 28,
+      "start_line": 28
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "4ade80e9-c4f9-42c6-8c3a-39fe82554601",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/payment/MomoStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/payment/MomoStrategy.java",
+      "end_line": 110,
+      "start_line": 110
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f464fda7-b7b2-46b6-a06e-9123099cb037",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 17,
+      "start_line": 17
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "292dc2a8-e75c-45f5-a0b7-76665b855b12",
+    "claim_id": "1b3edaf4-edd5-49bb-9975-f4ec9445873f",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e61a42c3-e9fd-46b4-ab7b-0ca2996ff1ce",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/StatisticsController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/StatisticsController.java",
+      "end_line": 34,
+      "start_line": 34
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b17ccfa-85b0-4bc4-b2af-0ed4af525a1b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "206a522e-c716-4495-af00-75c22a051e8b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/customer/MembershipRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "017466d2-de39-48a5-a3f6-4b1797faa606",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/cinema/BranchRepository.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "5d9e0d30-0a5a-41df-af8d-ed9c9da51c86",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/repository/booking/PaymentRepository.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7fd05181-785c-49f9-9c90-4f30e20c0a9e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/BranchService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/BranchService.java",
+      "end_line": 13,
+      "start_line": 13
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "fda84f4c-d9e8-42fc-9d83-841be5ce3e49",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/cinema/BranchServiceImpl.java",
+      "end_line": 30,
+      "start_line": 30
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "a539aef2-6f5a-4d93-8ee6-458947bebe93",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/cinema/Branch.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/cinema/Branch.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e8ec62e4-3143-491e-b81f-2a99b9c6bcfd",
+    "claim_id": "cf70314e-3502-4523-aee0-5119f5bd09b6",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 7,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "bfea4cd7-3c00-42d8-8bf5-c2e9700fd5e1",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/entity/cinema/Seat.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/entity/cinema/Seat.java",
+      "end_line": 12,
+      "start_line": 12
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "b40c9d61-9acd-4699-a1c4-449367babd6c",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e7106925-e7f3-414a-adf2-60b50c15dbd5",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/common/response/ApiResponse.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/common/response/ApiResponse.java",
+      "end_line": 54,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d6af3631-a8aa-4a07-acae-bacb9c747c4b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+      "end_line": 14,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "820d20df-4089-470d-9565-7e86bbe3bf91",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+      "end_line": 89,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "9c37241d-e958-4b3f-a59b-44645b937a30",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 36,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "31df47a1-eb27-4fd2-bb6e-b860180fb60e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/FileController.java",
+      "end_line": 43,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "e1a9d9f0-ab7f-4a48-b855-47a20048aa2b",
+    "claim_id": "e5f96452-6035-4a5a-a7b8-17c6fbe491c4",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "4e0771c2-c8ce-46e5-a83a-310cf264a8b4",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/controller/StatisticsController.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/controller/StatisticsController.java",
+      "end_line": 110,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "66111724-37db-4fda-831e-b74463a6db0b",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "0590ad4d-c465-454a-88d0-e37cd1eb2b53",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/SwaggerConfig.java",
+      "end_line": 14,
+      "start_line": 14
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "cdff3847-03a2-4e76-a98b-3012216d0152",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 21,
+      "start_line": 21
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f0767c18-3e20-451c-a021-057954108f82",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+      "end_line": 67,
+      "start_line": 67
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "85ca25af-e00b-4d01-9402-2e8871520e7c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/service/movie/MovieServiceImplTest.java",
+      "end_line": 53,
+      "start_line": 53
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "fb3c4592-3619-4deb-a4cd-3334356a78be",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 28,
+      "start_line": 28
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "82127d5d-11d7-4b94-8feb-44b71a1fbf9d",
+    "claim_id": "8994ceef-4181-4717-a46e-094990037b6b",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 6,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "9ed577c6-51ef-4bc5-b787-1aa189192cdf",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+    "location": {
+      "path": "cms-backend/src/test/java/com/cms/controller/MovieControllerIT.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "524fbeac-288c-4dd1-9537-47eee1a0da9a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7440cc3e-69b6-4332-9f16-69440e8f46bc",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+      "end_line": 60,
+      "start_line": 60
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "4a4f63bc-1504-414b-bbde-5fcf1d99bd87",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+      "end_line": 28,
+      "start_line": 28
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7fa1fa2a-7bba-49b4-989b-a258a91b845f",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenBlacklist.java",
+      "end_line": 46,
+      "start_line": 46
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "90181794-990f-471a-b1ed-608fcbfe9efe",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 86,
+      "start_line": 86
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "b9b8b78d-ee54-4f9e-9ea7-b3d71c13f563",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7337b1f6-3e64-4752-976d-12f179d4836b",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 112,
+      "start_line": 112
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d1151cb9-c212-4a94-932c-2e0f65b72845",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 142,
+      "start_line": 142
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7b2548fd-7f31-4c88-8ad5-77153cb16638",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 18,
+      "start_line": 18
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "34864956-0e55-4bd8-9fda-9284c9700a7d",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 44,
+      "start_line": 44
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "68d2b5ca-6796-4f12-852a-ccb8898ed316",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 35,
+      "start_line": 35
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "be9fc7c7-32d2-4fc4-a700-46d62d753fcf",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 154,
+      "start_line": 154
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "db955140-5a25-47fb-bf1c-319a6cabe042",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 68,
+      "start_line": 68
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2685c8eb-e238-42b7-abe4-1d9b39c22d78",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 98,
+      "start_line": 98
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7a2823c4-3f3a-42d2-a490-c4b9f7b17935",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 121,
+      "start_line": 121
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1d1de905-92e1-42ad-a7fd-ee017f966932",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtTokenProvider.java",
+      "end_line": 105,
+      "start_line": 105
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "13189a2b-91ee-4460-ba85-720c0c883d39",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+      "end_line": 65,
+      "start_line": 65
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "8e5c929a-f8d3-462b-9b8a-4921202b2b4e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+      "end_line": 125,
+      "start_line": 125
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "a2e47230-99f1-47fe-aa99-50e0644ad498",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "f4793339-43d6-456b-a481-7f79a559b236",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+      "end_line": 160,
+      "start_line": 160
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "67238c01-e3e1-4626-b3e7-c04de3b81b72",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/service/AuthService.java",
+      "end_line": 55,
+      "start_line": 55
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "5dd4403b-4448-4b5d-a5d4-53f3a1aba1fe",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+      "end_line": 23,
+      "start_line": 23
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "395cb8bb-5e71-4883-9d0b-ecc0a24f5676",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+      "end_line": 1,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "50f3adf6-3e6b-4e54-9066-dc291da6bc0c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+      "end_line": 146,
+      "start_line": 146
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d0e6c335-6d5a-4d7c-9d6e-de576ddbd075",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+      "end_line": 110,
+      "start_line": 110
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "1b6c36d8-e2a1-42d3-8862-62d477e56980",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+      "end_line": 56,
+      "start_line": 56
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "e4de3c59-6b7b-4aaa-99be-ad48bd74727e",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+      "end_line": 51,
+      "start_line": 51
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2fd09b8a-1f78-4ddd-9837-fc5ae5735e36",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/LocalAuthStrategy.java",
+      "end_line": 84,
+      "start_line": 84
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "6f882ecf-173b-4df5-b1a8-6eba98319ca8",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+      "end_line": 181,
+      "start_line": 181
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "9fd83c6e-1b2c-47b6-aee0-d8927c9b7389",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+      "end_line": 141,
+      "start_line": 141
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "d212425a-4256-4a82-b98b-3aa4b2becf72",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/strategy/GoogleAuthStrategy.java",
+      "end_line": 40,
+      "start_line": 40
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "ebcfdebe-c828-4988-8d19-e648535a6050",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+      "end_line": 10,
+      "start_line": 10
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "88382351-780b-4302-ad43-50d3cf285a6b",
+    "claim_id": "cbaeeecf-991d-48c7-9ad3-4846a36922a5",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 32,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "db90d7c7-2c8e-487e-a720-1e8e96cf0729",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/auth/dto/JwtResponse.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/auth/dto/JwtResponse.java",
+      "end_line": 9,
+      "start_line": 9
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "6b651740-70b0-4198-aa87-fcb4b4e6c36d",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "03c2e074-6f9e-45cc-a9fa-de783aebced5",
+    "claim_id": "4c9c4d58-d45f-454c-9814-d5e5413ea376",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 4,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "bc7d74f8-5da8-44dc-9a1b-67c395a04bfc",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/SecurityConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/SecurityConfig.java",
+      "end_line": 156,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "d85eee0f-1189-42d7-bd9f-5f3186f9392a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "03c2e074-6f9e-45cc-a9fa-de783aebced5",
+    "claim_id": "4c9c4d58-d45f-454c-9814-d5e5413ea376",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 4,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "293b3af9-b5ba-4463-b905-6520c4525e2c",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/config/JwtConfig.java",
+      "end_line": 10,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "d85eee0f-1189-42d7-bd9f-5f3186f9392a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "03c2e074-6f9e-45cc-a9fa-de783aebced5",
+    "claim_id": "4c9c4d58-d45f-454c-9814-d5e5413ea376",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 4,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "2837dbb2-284a-480d-afcb-5ef6ee7c91f1",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/security/jwt/JwtAuthenticationFilter.java",
+      "end_line": 72,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "d85eee0f-1189-42d7-bd9f-5f3186f9392a",
+    "usage": "support"
+  },
+  {
+    "evidence_pack_id": "03c2e074-6f9e-45cc-a9fa-de783aebced5",
+    "claim_id": "4c9c4d58-d45f-454c-9814-d5e5413ea376",
+    "coverage": {
+      "stages": [
+        "STRUCTURAL",
+        "SEMANTIC"
+      ],
+      "evidence_count": 4,
+      "mismatch_count": 0,
+      "verification_stage": "SEMANTIC"
+    },
+    "evidence_item_id": "7c9a7558-570d-4fba-984e-a87c8efeb694",
+    "source_type": "code_node",
+    "source_uri": "cms-backend/src/main/java/com/cms/service/payment/PaymentServiceImpl.java",
+    "location": {
+      "path": "cms-backend/src/main/java/com/cms/service/payment/PaymentServiceImpl.java",
+      "end_line": 225,
+      "start_line": 1
+    },
+    "retrieval_score": 0.95,
+    "pipeline_result_id": "d85eee0f-1189-42d7-bd9f-5f3186f9392a",
+    "usage": "support"
+  }
+]

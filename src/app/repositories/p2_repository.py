@@ -14,6 +14,7 @@ from app.models.evaluation_model import (
     PipelineResultEvidence,
 )
 from app.models.layer1_model import Claim
+from app.models.pipeline_model import PipelineRun
 from app.models.reference_model import (
     ReferenceDocument,
     ReferencePassage,
@@ -24,6 +25,9 @@ from app.schemas.p2_schema import (
     CitationVerificationInput,
     CitationVerificationResult,
     CitationWorkItem,
+    ClaimCitationDetail,
+    Pipeline2DetailResult,
+    ResolvedReferenceDetail,
 )
 
 
@@ -248,3 +252,97 @@ class P2Repository:
             )
 
         await self.session.flush()
+
+    async def get_latest_detail_result(self, submission_id: UUID) -> Pipeline2DetailResult | None:
+        """Truy vấn kết quả Pipeline 2 chi tiết mới nhất của submission."""
+        run_stmt = (
+            select(PipelineRun)
+            .where(
+                PipelineRun.submission_id == submission_id,
+                PipelineRun.pipeline == "P2",
+            )
+            .order_by(PipelineRun.started_at.desc())
+        )
+        run = (await self.session.scalars(run_stmt)).first()
+        if not run:
+            return None
+
+        # 1. Danh sách References đã đối soát
+        ref_stmt = (
+            select(SubmissionReference, ReferenceDocument)
+            .outerjoin(
+                ReferenceDocument,
+                ReferenceDocument.id == SubmissionReference.reference_document_id,
+            )
+            .where(SubmissionReference.submission_id == submission_id)
+            .order_by(SubmissionReference.marker)
+        )
+        ref_rows = list((await self.session.execute(ref_stmt)).all())
+        ref_details: list[ResolvedReferenceDetail] = []
+        for sub_ref, ref_doc in ref_rows:
+            meta = ref_doc.metadata_json if ref_doc and ref_doc.metadata_json else {}
+            ref_details.append(
+                ResolvedReferenceDetail(
+                    id=sub_ref.id,
+                    marker=sub_ref.marker,
+                    raw_citation=sub_ref.raw_citation,
+                    resolved_status=sub_ref.resolver_status,
+                    doi=ref_doc.doi if ref_doc else None,
+                    title=ref_doc.title if ref_doc else None,
+                    authors=ref_doc.authors if ref_doc else [],
+                    publication_year=ref_doc.publication_year if ref_doc else None,
+                    abstract=meta.get("abstract") if isinstance(meta, dict) else None,
+                )
+            )
+
+        # 2. Danh sách Citations / Claims đã thẩm định
+        crit_stmt = (
+            select(PipelineResult, Claim)
+            .join(Claim, Claim.id == PipelineResult.subject_id)
+            .where(
+                PipelineResult.pipeline_run_id == run.id,
+                PipelineResult.subject_type == "claim",
+            )
+            .order_by(PipelineResult.created_at)
+        )
+        res_rows = list((await self.session.execute(crit_stmt)).all())
+        citations: list[ClaimCitationDetail] = []
+        for pr, claim in res_rows:
+            res_dict = pr.result if isinstance(pr.result, dict) else {}
+            citations.append(
+                ClaimCitationDetail(
+                    claim_id=claim.id,
+                    claim_text=claim.text_content,
+                    citation_marker=res_dict.get("citation_marker", ""),
+                    submission_reference_id=(
+                        UUID(res_dict["submission_reference_id"])
+                        if res_dict.get("submission_reference_id")
+                        else None
+                    ),
+                    reference_document_id=(
+                        UUID(res_dict["reference_document_id"])
+                        if res_dict.get("reference_document_id")
+                        else None
+                    ),
+                    verdict=pr.verdict,
+                    confidence=float(pr.confidence) if pr.confidence is not None else None,
+                    status=pr.status,
+                    verification_stage=res_dict.get("verification_stage", "LOCAL"),
+                    stage_history=res_dict.get("verification_stages", []),
+                    requires_review=res_dict.get("requires_review", False),
+                    reason_codes=pr.reason_codes or [],
+                    rationale=res_dict.get("rationale"),
+                    atomic_claims=res_dict.get("atomic_claims", []),
+                    atom_assessments=res_dict.get("atom_assessments", []),
+                )
+            )
+
+        return Pipeline2DetailResult(
+            submission_id=submission_id,
+            pipeline_run_id=run.id,
+            status=run.status,
+            metrics=run.metrics or {},
+            references=ref_details,
+            citations=citations,
+            created_at=run.started_at,
+        )

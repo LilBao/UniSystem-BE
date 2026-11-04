@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     app_env: str = "local"
     database_url: str = "postgresql+asyncpg://dacn:dacn@localhost:5432/dacn"
     redis_url: str = "redis://localhost:6379/0"
-    parser_timeout_seconds: float = 120
+    parser_timeout_seconds: float = 300
     parser_max_response_bytes: int = 32 * 1024 * 1024
     artifact_download_timeout_seconds: float = 120
     source_extract_max_files: int = 10_000
@@ -41,6 +41,13 @@ class Settings(BaseSettings):
     ocr_device: str = "cpu"
     ocr_pipeline_version: Literal["v1", "v1.5", "v1.6"] = "v1.5"
     ocr_max_output_bytes: int = 32 * 1024 * 1024
+    llm_provider: Literal["local", "colab"] = "local"
+    llm_local_url: str = ""
+    llm_local_model: str = ""
+    llm_local_api_key: str = "ollama"
+    llm_colab_url: str = ""
+    llm_colab_model: str = ""
+    llm_colab_api_key: str = "ollama"
     claim_llm_url: str = ""
     claim_llm_api_key: str = ""
     claim_llm_model: str = ""
@@ -62,8 +69,10 @@ class Settings(BaseSettings):
     rubric_llm_model: str = ""
     rubric_geval_runs: int = 3
     rubric_variance_threshold: float = 0.15
-    rubric_max_evidence_blocks: int = 15
-    rubric_judge_max_input_chars: int = 24000
+    rubric_max_evidence_blocks: int = 10
+    rubric_judge_max_input_chars: int = 6000
+    rubric_max_item_chars: int = 800
+    rubric_ollama_num_ctx: int = 0
     cache_dir: Path = Path(".cache")
     cache_ttl_days: int = 7
     graphify_version: str = "0.9.55"
@@ -79,6 +88,7 @@ class Settings(BaseSettings):
     max_report_bytes: int = 50 * 1024 * 1024
     max_source_bytes: int = 200 * 1024 * 1024
 
+    academic_contact_email: str = ""
     crossref_base_url: str = "https://api.crossref.org"
     crossref_mailto: str = ""
     reference_resolver_timeout_seconds: float = 20
@@ -86,7 +96,20 @@ class Settings(BaseSettings):
     reference_resolver_match_threshold: float = 0.85
     reference_resolver_margin_threshold: float = 0.10
     reference_resolver_concurrency: int = 4
-    reference_resolver_version: str = "crossref-1"
+    reference_resolver_version: str = "multi-tier-1"
+
+    enable_web_resolver: bool = True
+    web_resolver_timeout_seconds: float = 8.0
+
+    enable_book_resolver: bool = True
+    open_library_base_url: str = "https://openlibrary.org"
+    book_resolver_timeout_seconds: float = 10.0
+
+    enable_open_access_enrichment: bool = True
+
+    @property
+    def contact_email(self) -> str:
+        return self.academic_contact_email or self.crossref_mailto
 
     @model_validator(mode="after")
     def validate_processing_limits(self) -> "Settings":
@@ -130,6 +153,8 @@ class Settings(BaseSettings):
             "reference_resolver_match_threshold",
             "reference_resolver_margin_threshold",
             "reference_resolver_concurrency",
+            "web_resolver_timeout_seconds",
+            "book_resolver_timeout_seconds",
         ):
             value = float(getattr(self, name))
             if not 0 < value < float("inf"):
@@ -140,6 +165,30 @@ class Settings(BaseSettings):
             raise ValueError("reference_resolver_margin_threshold must be at most 1")
         if self.citation_judge_confidence_threshold > 1:
             raise ValueError("citation_judge_confidence_threshold must be at most 1")
+
+        if self.llm_provider == "colab":
+            provider_url = self.llm_colab_url
+            provider_model = self.llm_colab_model
+            provider_key = self.llm_colab_api_key
+        else:
+            provider_url = self.llm_local_url
+            provider_model = self.llm_local_model
+            provider_key = self.llm_local_api_key
+
+        if provider_url:
+            stripped = provider_url.rstrip("/")
+            if not stripped.endswith("/v1"):
+                provider_url = f"{stripped}/v1/"
+            else:
+                provider_url = f"{stripped}/"
+
+        if not self.claim_llm_url and provider_url:
+            self.claim_llm_url = provider_url
+        if not self.claim_llm_model and provider_model:
+            self.claim_llm_model = provider_model
+        if not self.claim_llm_api_key and provider_key:
+            self.claim_llm_api_key = provider_key
+
         return self
 
 

@@ -4,7 +4,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Query
 
 from app.dependencies import get_pipeline3_service
-from app.schemas.p3_schema import VisualGraphResponse
+from app.schemas.p3_schema import Pipeline3DetailResult, VisualGraphResponse
 from app.schemas.pipeline_schema import PipelineRunResponse
 from app.services.layer2.pipeline3.pipeline3_service import Pipeline3Service
 
@@ -18,6 +18,18 @@ async def run_pipeline3(
 ) -> PipelineRunResponse:
     """Kích hoạt Pipeline 3: Code-Report Consistency Verification."""
     return await service.run(submission_id)
+
+
+@router.get(
+    "/{submission_id}/pipelines/p3/results",
+    response_model=Pipeline3DetailResult | None,
+)
+async def get_pipeline3_results(
+    submission_id: UUID,
+    service: Annotated[Pipeline3Service, Depends(get_pipeline3_service)],
+) -> Pipeline3DetailResult | None:
+    """Lấy chi tiết kết quả thẩm định tính nhất quán mã nguồn Pipeline 3 (verdicts, highlights, mismatches)."""
+    return await service.get_results(submission_id)
 
 
 @router.get("/{submission_id}/pipelines/p3/graph", response_model=VisualGraphResponse)

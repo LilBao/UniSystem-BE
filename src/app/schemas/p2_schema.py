@@ -81,3 +81,44 @@ class CitationVerificationResult(BaseModel):
 class CitationWorkItem(BaseModel):
     input: CitationVerificationInput
     evidence: list[CitationEvidence] = Field(default_factory=list)
+
+
+class ClaimCitationDetail(BaseModel):
+    claim_id: UUID
+    claim_text: str
+    citation_marker: str
+    submission_reference_id: UUID | None = None
+    reference_document_id: UUID | None = None
+    verdict: str | None = None
+    confidence: float | None = None
+    status: str
+    verification_stage: str
+    stage_history: list[str] = Field(default_factory=list)
+    requires_review: bool = False
+    reason_codes: list[str] = Field(default_factory=list)
+    rationale: str | None = None
+    atomic_claims: list[dict[str, Any]] = Field(default_factory=list)
+    atom_assessments: list[dict[str, Any]] = Field(default_factory=list)
+
+
+class ResolvedReferenceDetail(BaseModel):
+    id: UUID
+    marker: str
+    raw_citation: str
+    resolved_status: str | None = None
+    doi: str | None = None
+    title: str | None = None
+    authors: list[Any] = Field(default_factory=list)
+    publication_year: int | None = None
+    abstract: str | None = None
+
+
+class Pipeline2DetailResult(BaseModel):
+    submission_id: UUID
+    pipeline_run_id: UUID
+    status: str
+    metrics: dict[str, Any] = Field(default_factory=dict)
+    references: list[ResolvedReferenceDetail] = Field(default_factory=list)
+    citations: list[ClaimCitationDetail] = Field(default_factory=list)
+    created_at: Any = None
+

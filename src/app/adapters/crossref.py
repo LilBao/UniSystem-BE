@@ -124,7 +124,8 @@ class CrossrefAdapter:
         ]
 
     def _client(self) -> httpx.AsyncClient:
-        headers = {"User-Agent": (f"UniSystem/0.1 (mailto:{self.settings.crossref_mailto})")}
+        contact_email = self.settings.contact_email
+        headers = {"User-Agent": (f"UniSystem/0.1 (mailto:{contact_email})")}
 
         return httpx.AsyncClient(
             base_url=self.settings.crossref_base_url,
