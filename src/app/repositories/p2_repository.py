@@ -291,6 +291,7 @@ class P2Repository:
                     title=ref_doc.title if ref_doc else None,
                     authors=ref_doc.authors if ref_doc else [],
                     publication_year=ref_doc.publication_year if ref_doc else None,
+                    canonical_url=ref_doc.canonical_url if ref_doc else None,
                     abstract=meta.get("abstract") if isinstance(meta, dict) else None,
                 )
             )
@@ -337,10 +338,20 @@ class P2Repository:
                 )
             )
 
+        duration_seconds = (
+            round((run.finished_at - run.started_at).total_seconds(), 2)
+            if (run.started_at and run.finished_at)
+            else None
+        )
+
         return Pipeline2DetailResult(
             submission_id=submission_id,
             pipeline_run_id=run.id,
             status=run.status,
+            model_version=run.model_version,
+            started_at=run.started_at,
+            finished_at=run.finished_at,
+            duration_seconds=duration_seconds,
             metrics=run.metrics or {},
             references=ref_details,
             citations=citations,

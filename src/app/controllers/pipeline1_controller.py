@@ -1,3 +1,4 @@
+import logging
 from typing import Annotated
 from uuid import UUID
 
@@ -7,6 +8,8 @@ from app.dependencies import get_pipeline1_service
 from app.schemas.p1_schema import Pipeline1Config, Pipeline1DetailResult
 from app.schemas.pipeline_schema import PipelineRunResponse
 from app.services.layer2.pipeline1.pipeline1_service import Pipeline1Service
+
+logger = logging.getLogger("uvicorn.error")
 
 router = APIRouter(prefix="/api/v1/submissions", tags=["Pipeline 1"])
 
@@ -18,6 +21,7 @@ async def run_pipeline1(
     config: Pipeline1Config | None = None,
 ) -> PipelineRunResponse:
     """Kích hoạt chạy Pipeline 1: Tóm tắt & Đánh giá theo Rubric (G-EVAL CoT / Baseline)."""
+    logger.info("Pipeline 1 request received: submission_id=%s, config=%s", submission_id, config)
     return await service.run(submission_id, config=config)
 
 

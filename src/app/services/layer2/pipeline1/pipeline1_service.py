@@ -56,6 +56,12 @@ class Pipeline1Service:
             variance_threshold=self.settings.rubric_variance_threshold,
         )
 
+        print(
+            f"[Pipeline 1] 🚀 Nhận lệnh thực thi cho submission_id={submission_id} "
+            f"(method={scoring_config.scoring_method.value}, runs={scoring_config.num_runs}, force={scoring_config.force_rerun})",
+            flush=True,
+        )
+
         submission = await self.submission_repository.get(submission_id)
         if submission is None:
             raise AppError(ErrorCode.SUBMISSION_NOT_FOUND)
@@ -88,12 +94,20 @@ class Pipeline1Service:
             }
         )
 
-        # 4. Kiểm tra xem đã có run thành công với cùng fingerprint chưa
-        reusable = await self.pipeline_repository.find_reusable_run(
-            submission_id, "P1", input_fingerprint
-        )
-        if reusable is not None:
-            return PipelineRunResponse.model_validate(reusable, from_attributes=True)
+        # 4. Kiểm tra xem đã có run thành công với cùng fingerprint chưa (nếu không force rerun)
+        if not scoring_config.force_rerun:
+            reusable = await self.pipeline_repository.find_reusable_run(
+                submission_id, "P1", input_fingerprint
+            )
+            if reusable is not None:
+                print(
+                    f"[Pipeline 1] ⚡ Tái sử dụng kết quả PipelineRun có sẵn: run_id={reusable.id}, "
+                    f"status={reusable.status} (bỏ qua chấm lại LLM do Idempotency).",
+                    flush=True,
+                )
+                return PipelineRunResponse.model_validate(reusable, from_attributes=True)
+        else:
+            print("[Pipeline 1] 🔄 Chế độ force_rerun=True: Bỏ qua kết quả cũ, chấm lại mới hoàn toàn.", flush=True)
 
         # 5. Khởi tạo PipelineRun
         attempt_no = await self.pipeline_repository.next_attempt_no(
@@ -115,11 +129,16 @@ class Pipeline1Service:
                 "started_at": datetime.now(UTC),
             }
         )
+        print(f"[Pipeline 1] 📝 Đã tạo PipelineRun mới (attempt={attempt_no}, run_id={run.id})", flush=True)
 
         # 6. Thu thập blocks, sections, claims từ Layer 1
         blocks = await self.p1_repository.list_document_blocks(submission_id)
         sections = await self.p1_repository.list_document_sections(submission_id)
         claims = await self.p1_repository.list_claims(submission_id)
+        print(
+            f"[Pipeline 1] 📥 Dữ liệu nạp từ Layer 1: {len(blocks)} blocks, {len(sections)} sections, {len(claims)} claims.",
+            flush=True,
+        )
 
         # 7. Section Understanding & Evidence Synthesis
         evidence_packs = self.section_service.build_evidence_packs(
@@ -128,6 +147,7 @@ class Pipeline1Service:
             sections=sections,
             claims=claims,
         )
+        print(f"[Pipeline 1] 📦 Đã tổng hợp xong {len(evidence_packs)} gói bằng chứng cho {len(criteria)} tiêu chí.", flush=True)
 
         # 8. Chấm điểm từng tiêu chí với G-EVAL / Baseline
         criteria_results: list[CriterionScoringResult] = []
@@ -188,6 +208,13 @@ class Pipeline1Service:
         )
 
         # 11. Lưu kết quả chi tiết tổng thể
+        finished_at = datetime.now(UTC)
+        duration_seconds = (
+            round((finished_at - run.started_at).total_seconds(), 2)
+            if run.started_at
+            else None
+        )
+
         detail_result = Pipeline1DetailResult(
             submission_id=submission_id,
             rubric_version_id=submission.rubric_version_id,
@@ -200,6 +227,10 @@ class Pipeline1Service:
             mean_variance=round(mean_variance, 4),
             requires_human_review=requires_human_review,
             executive_summary=executive_summary,
+            model_version=self.evaluator.model or None,
+            started_at=run.started_at,
+            finished_at=finished_at,
+            duration_seconds=duration_seconds,
             criteria_results=criteria_results,
         )
         await self.p1_repository.save_overall_result(submission_id, run.id, detail_result)

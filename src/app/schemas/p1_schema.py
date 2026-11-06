@@ -1,3 +1,4 @@
+from datetime import datetime
 from enum import StrEnum
 from typing import Any
 from uuid import UUID
@@ -61,6 +62,7 @@ class CriterionScoringResult(BaseModel):
     min_score: float
     max_score: float
     scoring_method: ScoringMethod
+    verdict: str = "PASS"
     runs: list[SingleScoreRun] = Field(default_factory=list)
     mean_raw_score: float
     mean_normalized_score: float = Field(ge=0.0, le=1.0)
@@ -87,6 +89,10 @@ class Pipeline1DetailResult(BaseModel):
     mean_variance: float = Field(default=0.0, ge=0.0)
     requires_human_review: bool = False
     executive_summary: str
+    model_version: str | None = None
+    started_at: datetime | None = None
+    finished_at: datetime | None = None
+    duration_seconds: float | None = None
     criteria_results: list[CriterionScoringResult] = Field(default_factory=list)
 
 
@@ -95,3 +101,4 @@ class Pipeline1Config(BaseModel):
     num_runs: int = Field(default=3, ge=1, le=10)
     variance_threshold: float = Field(default=0.15, ge=0.0)
     temperature: float = Field(default=0.3, ge=0.0, le=2.0)
+    force_rerun: bool = False

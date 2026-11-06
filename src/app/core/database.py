@@ -219,46 +219,6 @@ _LOCAL_SEED_STATEMENTS: tuple[str, ...] = (
     )
     ON CONFLICT (id) DO NOTHING
     """,
-    """
-    INSERT INTO rubric_criteria (
-        id, rubric_version_id, code, title, description, weight, min_score, max_score, ordinal
-    )
-    VALUES
-        (
-            '00000000-0000-4000-8000-000000000021',
-            '00000000-0000-4000-8000-000000000005',
-            'C1',
-            'Cấu trúc báo cáo & Trích dẫn học thuật',
-            'Trình bày rõ ràng, đầy đủ căn cứ lý thuyết và trích dẫn chính xác.',
-            0.300000,
-            0.000,
-            10.000,
-            1
-        ),
-        (
-            '00000000-0000-4000-8000-000000000022',
-            '00000000-0000-4000-8000-000000000005',
-            'C2',
-            'Kiến trúc hệ thống & Độ nhất quán Code - Báo cáo',
-            'Thiết kế kiến trúc hợp lý, mã nguồn khớp với các tuyên bố trong báo cáo.',
-            0.400000,
-            0.000,
-            10.000,
-            2
-        ),
-        (
-            '00000000-0000-4000-8000-000000000023',
-            '00000000-0000-4000-8000-000000000005',
-            'C3',
-            'Thực nghiệm, Kiểm thử & Đánh giá kết quả',
-            'Có kịch bản kiểm thử, số liệu thực nghiệm minh bạch và phân tích kết quả.',
-            0.300000,
-            0.000,
-            10.000,
-            3
-        )
-    ON CONFLICT (id) DO NOTHING
-    """,
 )
 
 

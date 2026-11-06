@@ -91,6 +91,7 @@ class GEvalScoringService:
         cited_evidence = self._aggregate_unique_items([r.cited_evidence for r in runs])
         suggestions = self._aggregate_suggestions(runs)
         quality_band = LLMRubricEvaluator._infer_quality_band(normalized_mean)
+        verdict = "PASS" if normalized_mean >= 0.5 else "FAIL"
 
         return CriterionScoringResult(
             criterion_id=pack.criterion_id,
@@ -100,6 +101,7 @@ class GEvalScoringService:
             min_score=pack.min_score,
             max_score=pack.max_score,
             scoring_method=method,
+            verdict=verdict,
             runs=runs,
             mean_raw_score=round(mean_raw, 3),
             mean_normalized_score=round(normalized_mean, 4),

@@ -1,16 +1,17 @@
 {
   "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
   "pipeline_run": {
-    "id": "858e4eac-560a-4961-bf55-f8871a91e467",
+    "id": "66c041b9-e83b-4429-a145-c20e91c825f7",
     "status": "requires_review",
     "code_version": "p1-geval-1",
     "model_version": "qwen2.5:7b",
     "prompt_version": "qwen2.5:7b:geval-cot-6",
-    "started_at": "2026-11-04 09:30:20.674048+00:00",
-    "finished_at": "2026-11-04 09:35:54.666022+00:00",
-    "duration_seconds": 333.99,
+    "started_at": "2026-11-05 10:02:43.530727+00:00",
+    "finished_at": "2026-11-05 10:08:35.254669+00:00",
+    "duration_seconds": 351.72,
     "config": {
       "num_runs": 3,
+      "force_rerun": true,
       "temperature": 0.3,
       "scoring_method": "geval",
       "variance_threshold": 0.15
@@ -18,14 +19,14 @@
   },
   "evaluation_summary": {
     "scoring_method": "geval",
-    "total_raw_score": 7.102,
+    "total_raw_score": 7.145,
     "total_max_score": 10.0,
-    "total_normalized_score": 0.7102,
-    "mean_variance": 0.2143,
+    "total_normalized_score": 0.7145,
+    "mean_variance": 0.3273,
     "requires_human_review": true,
     "status": "requires_review"
   },
-  "executive_summary": "Đánh giá tổng quan học thuật toàn diện về đề án 'Đỗ Đàn Tổng hợp Hương CNPM - CO3013' cho thấy, đề án đã trình bày rõ bối cảnh và lý do chọn đề tài, với các mục tiêu và phạm vi đề tài được nêu rõ. Tuy nhiên, chưa đi sâu phân tích tính cấp thiết thực tiễn của bài toán. Các yêu cầu chức năng và phi chức năng được cung cấp thông tin chi tiết, nhưng một số luồng ngoại lệ và ràng buộc nghiệp vụ chưa được chi tiết. Thiết kế kiến trúc hệ thống được trình bày khá đầy đủ, nhưng chưa chi tiết về sơ đồ triển khai và phân tích đánh đổi. Thiết kế chi tiết cơ sở dữ liệu, luồng xử lý và API chưa đầy đủ. Công nghệ và thư viện được sử dụng đã được nêu rõ, nhưng phần giải thích cách cài đặt và tích hợp kỹ thuật công nghệ phức tạp chưa sâu. Kiểm thử phần mềm và đánh giá thực nghiệm chưa có thông tin về quy trình kiểm thử hoặc kịch bản Test Case. Hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy đề cập đến một số yêu cầu bảo mật như xác thực, phân quyền, kiểm soát giao dịch đồng thời, nhưng thiếu thông tin về các biện pháp bảo mật kỹ thuật cụ thể. Kết luận đã nêu rõ kết quả đạt được và hướng phát triển tương lai, nhưng phần phân tích hạn chế kỹ thuật còn ngắn gọn. Báo cáo có cấu trúc mạch lạc, văn phong học thuật và trình bày các bảng biểu rõ ràng, nhưng vẫn còn một số lỗi chính tả và thiếu đồng nhất trong định dạng trích dẫn. Tổng thể, đề án đạt mức trung bình với điểm số 6.95, cần cải thiện về độ sâu và mạch lạc của văn phong, đồng thời hoàn thiện các phần còn thiếu để nâng cao chất lượng học thuật.",
+  "executive_summary": "Đánh giá tổng quan học thuật toàn diện về báo cáo đề tài 'Đỗ Đàn Tổng hợp Hương CNPM - CO3013' cho thấy, báo cáo đã trình bày rõ ràng về bối cảnh nghiên cứu, lý do chọn đề tài, mục tiêu và phạm vi hệ thống. Tuy nhiên, các phân tích về tính cấp thiết thực tiễn của đề tài và thách thức thực tế chưa thật sự sâu sắc. Báo cáo đã nêu rõ các hạn chế trong quản lý rạp chiếu phim truyền thống, cũng như một số hạn chế của hệ thống quản lý hiện tại. Tuy nhiên, nội dung khảo sát liên quan và cơ sở lý thuyết chưa được trình bày chi tiết và sâu rộng. Các use-case và luồng nghiệp vụ được đặc tả chi tiết, nhưng một số luồng ngoại lệ hoặc ràng buộc nghiệp vụ chưa chi tiết. Kiến trúc tổng thể và mô hình hệ thống được trình bày đầy đủ, nhưng thiếu phân tích đánh đổi (trade-off) hoặc sơ đồ triển khai chi tiết. Thiết kế chi tiết về cơ sở dữ liệu, luồng xử lý và API chưa được cung cấp đầy đủ. Hiện thực hóa, công nghệ và triển khai mã nguồn đã được nêu rõ, nhưng thiếu giải thích kỹ thuật về cách cài đặt công nghệ. Kiểm thử phần mềm và đánh giá thực nghiệm chưa đầy đủ, thiếu kế hoạch kiểm thử và kịch bản kiểm thử. Báo cáo đã đề xuất các hướng phát triển tương lai, nhưng phần đề xuất còn ngắn gọn và thiếu các ý tưởng cụ thể. Báo cáo có cấu trúc mạch lạc và văn phong học thuật, nhưng vẫn còn một số lỗi chính tả nhỏ và thiếu đồng nhất trong định dạng trích dẫn.",
   "statistics": {
     "total_criteria_evaluated": 10,
     "total_score_runs": 30,

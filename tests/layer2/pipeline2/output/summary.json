@@ -1,13 +1,14 @@
 {
   "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
-  "pipeline_run_id": "ceafeae3-f016-4275-ba67-c393bc0088bf",
+  "pipeline_run_id": "398660e8-d5ef-4dc6-a236-cdae12ecf389",
   "pipeline": "P2",
   "status": "requires_review",
   "attempt_no": 1,
   "model_version": "qwen2.5:7b",
   "prompt_version": "citation-decomposition-1+citation-judge-2",
-  "started_at": "2026-11-04 09:41:37.259050+00:00",
-  "finished_at": "2026-11-04 09:41:59.764798+00:00",
+  "started_at": "2026-11-05 11:14:39.046510+00:00",
+  "finished_at": "2026-11-05 11:15:01.745972+00:00",
+  "duration_seconds": 22.7,
   "metrics": {
     "nei": 2,
     "failed": 0,

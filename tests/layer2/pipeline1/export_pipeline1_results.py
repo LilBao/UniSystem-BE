@@ -235,6 +235,20 @@ async def export_pipeline1(target_submission_id: str | None = None) -> None:
     # File 4: evidence_packs.json (Các bằng chứng trích xuất làm căn cứ chấm điểm)
     save_json(OUTPUT_DIR / "evidence_packs.json", evidence_rows)
 
+    # File 5: output.json (Dữ liệu đầy đủ cho Frontend tương ứng GET /pipelines/p1/results)
+    output_full = dict(detail_result)
+    output_full["model_version"] = output_full.get("model_version") or run_data.get("model_version")
+    output_full["started_at"] = output_full.get("started_at") or started_at
+    output_full["finished_at"] = output_full.get("finished_at") or finished_at
+    output_full["duration_seconds"] = output_full.get("duration_seconds") or duration_seconds
+
+    for crit in output_full.get("criteria_results", []):
+        if not crit.get("verdict"):
+            norm_s = crit.get("mean_normalized_score", 0.0)
+            crit["verdict"] = "PASS" if norm_s >= 0.5 else "FAIL"
+
+    save_json(OUTPUT_DIR / "output.json", output_full)
+
     print("\n" + "=" * 75)
     print(f"[HOÀN TẤT] TẤT CẢ DỮ LIỆU ĐÃ ĐƯỢC XUẤT RA: {OUTPUT_DIR.resolve()}")
     print("=" * 75)

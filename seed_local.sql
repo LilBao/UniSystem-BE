@@ -192,7 +192,7 @@ VALUES
         10.000,
         3
     )
-ON CONFLICT (id) DO NOTHING;
+ON CONFLICT (rubric_version_id, ordinal) DO NOTHING;
 
 -- ── 8. Rubric Criteria (10 Tiêu chí chấm điểm đề tài đồ án chuẩn học thuật) ──
 INSERT INTO rubric_criteria (id, rubric_version_id, code, title, description, weight, min_score, max_score, ordinal, grading_rules)

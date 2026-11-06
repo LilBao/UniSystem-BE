@@ -1,12 +1,15 @@
+import logging
 from typing import Annotated
 from uuid import UUID
 
 from fastapi import APIRouter, Depends
 
 from app.dependencies import get_pipeline2_service
-from app.schemas.p2_schema import Pipeline2DetailResult
+from app.schemas.p2_schema import Pipeline2Config, Pipeline2DetailResult
 from app.schemas.pipeline_schema import PipelineRunResponse
 from app.services.layer2.pipeline2.pipeline2_service import Pipeline2Service
+
+logger = logging.getLogger("uvicorn.error")
 
 router = APIRouter(prefix="/api/v1/submissions", tags=["Pipeline 2"])
 
@@ -15,9 +18,11 @@ router = APIRouter(prefix="/api/v1/submissions", tags=["Pipeline 2"])
 async def run_pipeline2(
     submission_id: UUID,
     service: Annotated[Pipeline2Service, Depends(get_pipeline2_service)],
+    config: Pipeline2Config | None = None,
 ) -> PipelineRunResponse:
     """Kích hoạt Pipeline 2: Thẩm định trích dẫn tài liệu tham khảo (Citation Verification)."""
-    return await service.run(submission_id)
+    logger.info("Pipeline 2 request received: submission_id=%s, config=%s", submission_id, config)
+    return await service.run(submission_id, config=config)
 
 
 @router.get(

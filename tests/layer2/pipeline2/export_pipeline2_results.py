@@ -199,7 +199,13 @@ async def export_pipeline2(target_submission_id: str | None = None) -> None:
                 })
         evidence_packs = list(packs_map.values())
 
-        # 7. Tạo summary tổng hợp
+        # 7. Tạo summary tổng hợp & fe_output
+        duration_seconds = (
+            round((run_data["finished_at"] - run_data["started_at"]).total_seconds(), 2)
+            if (run_data.get("started_at") and run_data.get("finished_at"))
+            else None
+        )
+
         summary = {
             "submission_id": submission_id,
             "pipeline_run_id": run_id,
@@ -210,16 +216,66 @@ async def export_pipeline2(target_submission_id: str | None = None) -> None:
             "prompt_version": run_data.get("prompt_version"),
             "started_at": run_data.get("started_at"),
             "finished_at": run_data.get("finished_at"),
+            "duration_seconds": duration_seconds,
             "metrics": run_data.get("metrics") or {},
             "total_references": len(resolved_references),
             "total_citation_pairs_verified": len(citation_verdicts),
             "total_evidence_packs": len(evidence_packs),
         }
 
+        # Cấu trúc output.json chuẩn theo schema Pipeline2DetailResult dành cho FE
+        fe_output = {
+            "submission_id": submission_id,
+            "pipeline_run_id": run_id,
+            "status": run_data.get("status"),
+            "model_version": run_data.get("model_version"),
+            "started_at": run_data.get("started_at"),
+            "finished_at": run_data.get("finished_at"),
+            "duration_seconds": duration_seconds,
+            "metrics": run_data.get("metrics") or {},
+            "references": [
+                {
+                    "id": ref["reference_id"],
+                    "marker": ref["marker"],
+                    "raw_citation": ref["raw_citation"],
+                    "resolved_status": ref["resolver_status"],
+                    "doi": ref.get("doi"),
+                    "title": ref.get("title"),
+                    "authors": ref.get("authors") or [],
+                    "publication_year": ref.get("publication_year"),
+                    "canonical_url": ref.get("canonical_url"),
+                    "abstract": (ref.get("doc_metadata") or {}).get("abstract") if isinstance(ref.get("doc_metadata"), dict) else None,
+                }
+                for ref in resolved_references
+            ],
+            "citations": [
+                {
+                    "claim_id": cv["claim_id"],
+                    "claim_text": cv["claim_text"],
+                    "citation_marker": (cv.get("verification_detail") or {}).get("citation_marker", ""),
+                    "submission_reference_id": (cv.get("verification_detail") or {}).get("submission_reference_id"),
+                    "reference_document_id": (cv.get("verification_detail") or {}).get("reference_document_id"),
+                    "verdict": cv.get("verdict"),
+                    "confidence": cv.get("confidence"),
+                    "status": cv.get("status"),
+                    "verification_stage": (cv.get("verification_detail") or {}).get("verification_stage", "LOCAL"),
+                    "stage_history": (cv.get("verification_detail") or {}).get("verification_stages", []),
+                    "requires_review": (cv.get("verification_detail") or {}).get("requires_review", False),
+                    "reason_codes": cv.get("reason_codes") or [],
+                    "rationale": (cv.get("verification_detail") or {}).get("rationale"),
+                    "atomic_claims": (cv.get("verification_detail") or {}).get("atomic_claims", []),
+                    "atom_assessments": (cv.get("verification_detail") or {}).get("atom_assessments", []),
+                }
+                for cv in citation_verdicts
+            ],
+            "created_at": run_data.get("started_at"),
+        }
+
         # Lưu các file ra thư mục output
         OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
         print("\n>> Đang ghi các file JSON ra thư mục tests/layer2/pipeline2/output/:")
         save_json(OUTPUT_DIR / "summary.json", summary)
+        save_json(OUTPUT_DIR / "output.json", fe_output)
         save_json(OUTPUT_DIR / "resolved_references.json", resolved_references)
         save_json(OUTPUT_DIR / "citation_verdicts.json", citation_verdicts)
         save_json(OUTPUT_DIR / "atomic_claims.json", atomic_claims_list)

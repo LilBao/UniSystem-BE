@@ -1,3 +1,4 @@
+from datetime import datetime
 from enum import StrEnum
 from typing import Any
 from uuid import UUID
@@ -111,6 +112,7 @@ class ResolvedReferenceDetail(BaseModel):
     authors: list[Any] = Field(default_factory=list)
     publication_year: int | None = None
     abstract: str | None = None
+    canonical_url: str | None = None
 
 
 class Pipeline2DetailResult(BaseModel):
@@ -120,5 +122,13 @@ class Pipeline2DetailResult(BaseModel):
     metrics: dict[str, Any] = Field(default_factory=dict)
     references: list[ResolvedReferenceDetail] = Field(default_factory=list)
     citations: list[ClaimCitationDetail] = Field(default_factory=list)
+    model_version: str | None = None
+    started_at: datetime | None = None
+    finished_at: datetime | None = None
+    duration_seconds: float | None = None
     created_at: Any = None
+
+
+class Pipeline2Config(BaseModel):
+    force_rerun: bool = False
 

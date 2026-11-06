@@ -1,72 +1,6 @@
 [
   {
-    "pack_id": "d14acebc-0778-43b2-864c-c84bbbea0048",
-    "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
-    "coverage": {
-      "citation_marker": "[10]",
-      "atomic_claim_count": 1,
-      "verification_stage": "ABSTRACT",
-      "used_evidence_count": 1,
-      "verification_stages": [
-        "ABSTRACT"
-      ],
-      "available_evidence_count": 1
-    },
-    "created_by": "pipeline-p2",
-    "created_at": "2026-11-04 09:41:10.024179+00:00",
-    "evidence_items": [
-      {
-        "item_id": "070c116b-9992-4281-9a7b-8d1f06ab9cfd",
-        "source_type": "other",
-        "source_id": "c3a850bc-8462-4634-a141-434f4ba2e38d",
-        "text_snapshot": "In the last chapter, you saw what containers are and the differences between them and virtual machines (VMs). You also read about some of the advantages of containers and the challenges of using them.",
-        "location": {
-          "field": "abstract",
-          "original_source_type": "reference_abstract"
-        },
-        "provenance": "parsed",
-        "retrieval_score": null,
-        "supports_atoms": [],
-        "contradicts_atoms": [],
-        "access_status": "abstract"
-      }
-    ]
-  },
-  {
-    "pack_id": "cb5f970f-1e72-4300-a67b-7c2b60a9e099",
-    "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
-    "coverage": {
-      "citation_marker": "[8]",
-      "atomic_claim_count": 1,
-      "verification_stage": "ABSTRACT",
-      "used_evidence_count": 1,
-      "verification_stages": [
-        "ABSTRACT"
-      ],
-      "available_evidence_count": 1
-    },
-    "created_by": "pipeline-p2",
-    "created_at": "2026-11-04 09:41:10.024179+00:00",
-    "evidence_items": [
-      {
-        "item_id": "253f6008-9992-446b-86aa-26560fd5c5b9",
-        "source_type": "other",
-        "source_id": "dc9873d7-d789-4cc0-a164-70c84049180c",
-        "text_snapshot": "Tài liệu chính thức 'Docs' tại nguồn redis.io phục vụ tham khảo kỹ thuật trong đồ án.",
-        "location": {
-          "field": "abstract",
-          "original_source_type": "reference_abstract"
-        },
-        "provenance": "parsed",
-        "retrieval_score": null,
-        "supports_atoms": [],
-        "contradicts_atoms": [],
-        "access_status": "abstract"
-      }
-    ]
-  },
-  {
-    "pack_id": "c3204a34-b06b-4589-a344-c455f09c8a33",
+    "pack_id": "84cbff9f-752d-4275-9e61-b5cd2c7491a1",
     "claim_id": "eb05ec52-3400-4cf5-ad7c-a561b0033c50",
     "coverage": {
       "citation_marker": "[6]",
@@ -79,12 +13,12 @@
       "available_evidence_count": 1
     },
     "created_by": "pipeline-p2",
-    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "created_at": "2026-11-05 11:14:14.042572+00:00",
     "evidence_items": [
       {
-        "item_id": "7145dcb8-bcf0-4f22-bd7d-0ac7fff74071",
+        "item_id": "1f7ea822-44aa-4661-9e0c-dd9247582a39",
         "source_type": "other",
-        "source_id": "e0932125-16b3-4b02-a00a-c499757e70a6",
+        "source_id": "e9060188-b9ad-4d83-816d-c2c66a43981f",
         "text_snapshot": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
         "location": {
           "field": "abstract",
@@ -101,10 +35,10 @@
     ]
   },
   {
-    "pack_id": "2d295422-a390-4ecb-8b83-c2637f072958",
-    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "pack_id": "86333ad2-ed2a-4fa2-9142-b49d97163a65",
+    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
     "coverage": {
-      "citation_marker": "[1]",
+      "citation_marker": "[5]",
       "atomic_claim_count": 1,
       "verification_stage": "ABSTRACT",
       "used_evidence_count": 1,
@@ -114,13 +48,13 @@
       "available_evidence_count": 1
     },
     "created_by": "pipeline-p2",
-    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "created_at": "2026-11-05 11:14:14.042572+00:00",
     "evidence_items": [
       {
-        "item_id": "7529a906-ca2e-4658-846b-d46094d22947",
+        "item_id": "26a58822-412b-4ff4-b91c-8b5740bde380",
         "source_type": "other",
-        "source_id": "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8",
-        "text_snapshot": "Sách chuyên khảo 'Software engineering' của tác giả Ian Sommerville, Sommerville, Ian., Ian Sommerville (xuất bản năm 1982), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
+        "source_id": "de940742-d9f3-4847-9371-4f595c55bca7",
+        "text_snapshot": "Spring Boot enables developer productivity by removing the need for tons of boilerplate associated with building a Spring application. It uses conventions and “starter” dependencies, in addition to plain old Spring features like annotation scanning, to greatly simplify developing applications.",
         "location": {
           "field": "abstract",
           "original_source_type": "reference_abstract"
@@ -136,10 +70,10 @@
     ]
   },
   {
-    "pack_id": "ee9b7d8e-533b-491a-9d53-fe4f1419f5c7",
-    "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
+    "pack_id": "27f4f73a-b49b-4fce-aad3-b671cf4da309",
+    "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
     "coverage": {
-      "citation_marker": "[5]",
+      "citation_marker": "[10]",
       "atomic_claim_count": 1,
       "verification_stage": "ABSTRACT",
       "used_evidence_count": 1,
@@ -149,13 +83,79 @@
       "available_evidence_count": 1
     },
     "created_by": "pipeline-p2",
-    "created_at": "2026-11-04 09:41:10.024179+00:00",
+    "created_at": "2026-11-05 11:14:14.042572+00:00",
     "evidence_items": [
       {
-        "item_id": "c70607fe-74a0-46e5-a438-f83d24199217",
+        "item_id": "48396433-e49e-47eb-8022-a5533899cb6a",
         "source_type": "other",
-        "source_id": "70dba021-d0ee-489c-9d74-977de1414fb3",
-        "text_snapshot": "Spring Boot enables developer productivity by removing the need for tons of boilerplate associated with building a Spring application. It uses conventions and “starter” dependencies, in addition to plain old Spring features like annotation scanning, to greatly simplify developing applications.",
+        "source_id": "22712e51-6327-443d-9a53-443166481b63",
+        "text_snapshot": "In the last chapter, you saw what containers are and the differences between them and virtual machines (VMs). You also read about some of the advantages of containers and the challenges of using them.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "d1a59ea1-a307-40db-af54-3ae8dae60495",
+    "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
+    "coverage": {
+      "citation_marker": "[8]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-05 11:14:14.042572+00:00",
+    "evidence_items": [
+      {
+        "item_id": "68c7c9b7-260f-4e55-9aea-d5a0c122f5cb",
+        "source_type": "other",
+        "source_id": "4bf7a6c4-628b-4794-ae3b-870a42e45971",
+        "text_snapshot": "Tài liệu chính thức 'Docs' tại nguồn redis.io phục vụ tham khảo kỹ thuật trong đồ án.",
+        "location": {
+          "field": "abstract",
+          "original_source_type": "reference_abstract"
+        },
+        "provenance": "parsed",
+        "retrieval_score": null,
+        "supports_atoms": [],
+        "contradicts_atoms": [],
+        "access_status": "abstract"
+      }
+    ]
+  },
+  {
+    "pack_id": "2e0bee2d-fce0-47bb-8885-0725a3507063",
+    "claim_id": "205d8d19-1736-4ce1-a19b-b35cd11b6d35",
+    "coverage": {
+      "citation_marker": "[1]",
+      "atomic_claim_count": 1,
+      "verification_stage": "ABSTRACT",
+      "used_evidence_count": 1,
+      "verification_stages": [
+        "ABSTRACT"
+      ],
+      "available_evidence_count": 1
+    },
+    "created_by": "pipeline-p2",
+    "created_at": "2026-11-05 11:14:14.042572+00:00",
+    "evidence_items": [
+      {
+        "item_id": "8280020b-cf61-4cc5-99aa-c0f5aa573afa",
+        "source_type": "other",
+        "source_id": "0491434b-ea16-4d77-9fba-496ff0252409",
+        "text_snapshot": "Sách chuyên khảo 'Software engineering' của tác giả Ian Sommerville, Sommerville, Ian., Ian Sommerville (xuất bản năm 1982), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library.",
         "location": {
           "field": "abstract",
           "original_source_type": "reference_abstract"

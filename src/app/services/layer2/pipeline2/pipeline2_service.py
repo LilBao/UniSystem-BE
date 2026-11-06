@@ -11,6 +11,7 @@ from app.repositories.submission_repository import SubmissionRepository
 from app.schemas.p2_schema import (
     CitationResultStatus,
     CitationVerificationResult,
+    Pipeline2Config,
     Pipeline2DetailResult,
     VerificationStage,
 )
@@ -34,7 +35,17 @@ class Pipeline2Service:
         self.reference_resolver = reference_resolver
         self.citation_verifier = citation_verifier
 
-    async def run(self, submission_id: UUID) -> PipelineRunResponse:
+    async def run(
+        self,
+        submission_id: UUID,
+        config: Pipeline2Config | None = None,
+    ) -> PipelineRunResponse:
+        cfg = config or Pipeline2Config()
+        print(
+            f"[Pipeline 2] 🚀 Nhận lệnh thực thi cho submission_id={submission_id} (force={cfg.force_rerun})",
+            flush=True,
+        )
+
         submission = await self.submission_repository.get(submission_id)
         if submission is None:
             raise AppError(ErrorCode.SUBMISSION_NOT_FOUND)
@@ -60,11 +71,19 @@ class Pipeline2Service:
             }
         )
 
-        reusable = await self.pipeline_repository.find_reusable_run(
-            submission_id, "P2", input_fingerprint
-        )
-        if reusable is not None:
-            return PipelineRunResponse.model_validate(reusable, from_attributes=True)
+        if not cfg.force_rerun:
+            reusable = await self.pipeline_repository.find_reusable_run(
+                submission_id, "P2", input_fingerprint
+            )
+            if reusable is not None:
+                print(
+                    f"[Pipeline 2] ⚡ Tái sử dụng kết quả PipelineRun có sẵn: run_id={reusable.id}, "
+                    f"status={reusable.status} (bỏ qua thẩm định lại do Idempotency).",
+                    flush=True,
+                )
+                return PipelineRunResponse.model_validate(reusable, from_attributes=True)
+        else:
+            print("[Pipeline 2] 🔄 Chế độ force_rerun=True: Bỏ qua kết quả cũ, thẩm định lại mới hoàn toàn.", flush=True)
 
         attempt_no = await self.pipeline_repository.next_attempt_no(
             submission_id, "P2", input_fingerprint
@@ -87,9 +106,20 @@ class Pipeline2Service:
                 "started_at": datetime.now(UTC),
             }
         )
+        print(f"[Pipeline 2] 📝 Đã tạo PipelineRun mới (attempt={attempt_no}, run_id={run.id})", flush=True)
+        print(
+            f"[Pipeline 2] 📚 Phân giải tài liệu tham khảo: {resolution_metrics.get('resolved', 0)}/{resolution_metrics.get('total', 0)} resolved. "
+            f"Tìm thấy {len(work_items)} cặp khẳng định-trích dẫn cần đối soát.",
+            flush=True,
+        )
 
         results: list[CitationVerificationResult] = []
-        for work_item in work_items:
+        for idx, work_item in enumerate(work_items, start=1):
+            print(
+                f"[Pipeline 2] ({idx}/{len(work_items)}) Đang thẩm định Claim '{work_item.input.text_content[:40]}...' "
+                f"với Marker {work_item.input.citation_marker} (model={self.citation_verifier.judge.model})...",
+                flush=True,
+            )
             try:
                 result = await self.citation_verifier.verify(work_item.input, work_item.evidence)
             except AppError as exc:
@@ -139,6 +169,11 @@ class Pipeline2Service:
             status=status,
             output_fingerprint=output_fingerprint,
             metrics=metrics,
+        )
+        print(
+            f"[Pipeline 2] ✅ Hoàn tất Pipeline 2 (Run ID: {run.id}, Status: {status}). "
+            f"Metrics: {metrics.get('support', 0)} SUPPORT, {metrics.get('nei', 0)} NEI, {metrics.get('refute', 0)} REFUTE.",
+            flush=True,
         )
         return PipelineRunResponse.model_validate(run, from_attributes=True)
 

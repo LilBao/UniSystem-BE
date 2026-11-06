@@ -65,7 +65,7 @@ def get_latest_submission_id() -> str | None:
         return None
 
 
-def run_pipeline1(session: requests.Session, submission_id: str, method: str = "geval", runs: int = 3) -> dict:
+def run_pipeline1(session: requests.Session, submission_id: str, method: str = "geval", runs: int = 3, force: bool = False) -> dict:
     print_step(f"1. Gửi lệnh thực thi Pipeline 1 (submission_id={submission_id})")
     url = f"{BASE_URL}/api/v1/submissions/{submission_id}/pipelines/p1"
     payload = {
@@ -73,7 +73,13 @@ def run_pipeline1(session: requests.Session, submission_id: str, method: str = "
         "num_runs": runs,
         "variance_threshold": 0.15,
         "temperature": 0.3,
+        "force_rerun": force,
     }
+    if force:
+        print("[i] Đang gửi request với --force=True (bỏ qua cache, yêu cầu AI chấm mới lại toàn bộ)...")
+    else:
+        print("[i] Đang gửi request tới Backend (Nếu bài này đã chấm xong trước đó, Backend sẽ tái sử dụng kết quả và trả về ngay; nếu chấm mới, AI sẽ chạy 3-5 phút)...")
+
     t0 = time.perf_counter()
     resp = session.post(url, json=payload, timeout=1200)
     elapsed = round(time.perf_counter() - t0, 2)
@@ -105,6 +111,8 @@ def get_pipeline1_results(session: requests.Session, submission_id: str) -> dict
     print("                     BÁO CÁO ĐÁNH GIÁ ĐỀ ÁN (PIPELINE 1)")
     print("=" * 75)
     print(f"Submission ID:          {result['submission_id']}")
+    print(f"Model AI:               {result.get('model_version', 'N/A')}")
+    print(f"Thời gian chạy:         {result.get('duration_seconds', 'N/A')}s (Hoàn tất: {result.get('finished_at', 'N/A')})")
     print(f"Phương pháp chấm:       {result['scoring_method'].upper()}")
     print(f"Tổng điểm (Raw):        {result['total_raw_score']:.2f} / {result['total_max_score']}")
     print(f"Điểm chuẩn hoá (Norm):  {result['total_normalized_score'] * 100:.1f}%")
@@ -116,18 +124,19 @@ def get_pipeline1_results(session: requests.Session, submission_id: str) -> dict
     print("-" * 75)
 
     print("BẢNG TỔNG HỢP ĐIỂM TIÊU CHÍ RUBRIC:")
-    print(f"{'Mã':<8} {'Tiêu chí':<42} {'Trọng số':<10} {'Điểm':<12} {'Phương sai':<12}")
-    print("-" * 88)
+    print(f"{'Mã':<8} {'Tiêu chí':<36} {'Trọng số':<9} {'Điểm':<10} {'Kết luận':<10} {'Phương sai':<12}")
+    print("-" * 90)
     for crit in result.get("criteria_results", []):
         code = crit["criterion_code"]
-        title = crit["criterion_title"][:40]
+        title = crit["criterion_title"][:34]
         score = f"{crit['mean_raw_score']:.2f}/10"
         weight = f"{crit['weight']*100:.0f}%"
+        verdict = crit.get("verdict", "PASS")
         var = f"{crit['variance']:.3f}"
         if crit.get("uncertainty_flag"):
             var += " (!)"
-        print(f"{code:<8} {title:<42} {weight:<10} {score:<12} {var:<12}")
-    print("=" * 88)
+        print(f"{code:<8} {title:<36} {weight:<9} {score:<10} {verdict:<10} {var:<12}")
+    print("=" * 90)
 
     # 1. Lưu output.json trực tiếp từ response
     output_dir = Path("tests/layer2/pipeline1/output")
@@ -155,6 +164,7 @@ def main() -> None:
     parser.add_argument("--submission-id", type=str, help="UUID của submission cần đánh giá")
     parser.add_argument("--method", type=str, default="geval", choices=["geval", "zero_shot", "few_shot"], help="Phương pháp chấm")
     parser.add_argument("--runs", type=int, default=3, help="Số lần chạy Self-Consistency cho G-EVAL")
+    parser.add_argument("--force", action="store_true", help="Bắt buộc chạy chấm điểm lại từ đầu, bỏ qua cache tái sử dụng")
     args = parser.parse_args()
 
     sub_id = args.submission_id
@@ -168,7 +178,7 @@ def main() -> None:
         print_success(f"Tìm thấy submission_id gần nhất: {sub_id}")
 
     session = requests.Session()
-    run_pipeline1(session, sub_id, method=args.method, runs=args.runs)
+    run_pipeline1(session, sub_id, method=args.method, runs=args.runs, force=args.force)
     get_pipeline1_results(session, sub_id)
 
 

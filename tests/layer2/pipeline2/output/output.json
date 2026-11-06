@@ -1,7 +1,11 @@
 {
   "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
-  "pipeline_run_id": "ceafeae3-f016-4275-ba67-c393bc0088bf",
+  "pipeline_run_id": "398660e8-d5ef-4dc6-a236-cdae12ecf389",
   "status": "requires_review",
+  "model_version": "qwen2.5:7b",
+  "started_at": "2026-11-05 11:14:39.046510+00:00",
+  "finished_at": "2026-11-05 11:15:01.745972+00:00",
+  "duration_seconds": 22.7,
   "metrics": {
     "nei": 2,
     "failed": 0,
@@ -45,6 +49,7 @@
         }
       ],
       "publication_year": 2018,
+      "canonical_url": "https://doi.org/10.1007/978-1-4842-3936-0_2",
       "abstract": "In the last chapter, you saw what containers are and the differences between them and virtual machines (VMs). You also read about some of the advantages of containers and the challenges of using them."
     },
     {
@@ -60,6 +65,7 @@
         }
       ],
       "publication_year": null,
+      "canonical_url": "https://datatracker.ietf.org/doc/html/rfc6455",
       "abstract": "The WebSocket Protocol (RFC 6455, )"
     },
     {
@@ -81,6 +87,7 @@
         }
       ],
       "publication_year": 1982,
+      "canonical_url": "https://openlibrary.org/works/OL2960016W",
       "abstract": "Sách chuyên khảo 'Software engineering' của tác giả Ian Sommerville, Sommerville, Ian., Ian Sommerville (xuất bản năm 1982), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library."
     },
     {
@@ -96,6 +103,7 @@
         }
       ],
       "publication_year": 2008,
+      "canonical_url": "https://openlibrary.org/works/OL17618370W",
       "abstract": "Sách chuyên khảo 'Clean Code' của tác giả Robert C. Martin (xuất bản năm 2008), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library."
     },
     {
@@ -111,6 +119,7 @@
         }
       ],
       "publication_year": 1999,
+      "canonical_url": "https://openlibrary.org/works/OL16551230W",
       "abstract": "Sách chuyên khảo 'Refactoring' của tác giả Martin Fowler (xuất bản năm 1999), nguồn tài liệu chuẩn mực thuộc cơ sở dữ liệu Open Library."
     },
     {
@@ -126,6 +135,7 @@
         }
       ],
       "publication_year": 2021,
+      "canonical_url": "https://owasp.org/www-project-top-ten/",
       "abstract": "The OWASP Top 10 is the reference standard for the most critical web application security risks. Adopting the OWASP Top 10 is perhaps the most effective first step towards changing your software…"
     },
     {
@@ -150,6 +160,7 @@
         }
       ],
       "publication_year": 2020,
+      "canonical_url": "https://doi.org/10.1007/978-1-4842-6144-6_15",
       "abstract": "Spring Boot enables developer productivity by removing the need for tons of boilerplate associated with building a Spring application. It uses conventions and “starter” dependencies, in addition to plain old Spring features like annotation scanning, to greatly simplify developing applications."
     },
     {
@@ -165,6 +176,7 @@
         }
       ],
       "publication_year": null,
+      "canonical_url": "https://react.dev/",
       "abstract": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations."
     },
     {
@@ -180,6 +192,7 @@
         }
       ],
       "publication_year": null,
+      "canonical_url": "https://nextjs.org/docs",
       "abstract": "Welcome to the Next.js Documentation."
     },
     {
@@ -195,6 +208,7 @@
         }
       ],
       "publication_year": null,
+      "canonical_url": "https://redis.io/docs/",
       "abstract": "Tài liệu chính thức 'Docs' tại nguồn redis.io phục vụ tham khảo kỹ thuật trong đồ án."
     },
     {
@@ -210,6 +224,7 @@
         }
       ],
       "publication_year": null,
+      "canonical_url": "https://dev.mysql.com/doc/",
       "abstract": "Tài liệu chính thức 'MySQL :: MySQL Documentation' tại nguồn dev.mysql.com phục vụ tham khảo kỹ thuật trong đồ án."
     }
   ],
@@ -219,7 +234,7 @@
       "claim_text": "Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai.",
       "citation_marker": "[1]",
       "submission_reference_id": "9dfdeb13-2fbd-44ce-b4c1-036bcd04040b",
-      "reference_document_id": "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8",
+      "reference_document_id": "0491434b-ea16-4d77-9fba-496ff0252409",
       "verdict": "SUPPORT",
       "confidence": 0.9,
       "status": "succeeded",
@@ -231,7 +246,7 @@
       "reason_codes": [
         "CITATION_SUPPORTED"
       ],
-      "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+      "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai, do đó cung cấp cơ sở cho các giai đoạn này.",
       "atomic_claims": [
         {
           "atom_id": "atom-1",
@@ -243,10 +258,10 @@
         {
           "atom_id": "atom-1",
           "verdict": "SUPPORT",
-          "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+          "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai, do đó cung cấp cơ sở cho các giai đoạn này.",
           "confidence": 0.9,
           "supporting_evidence_ids": [
-            "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8"
+            "0491434b-ea16-4d77-9fba-496ff0252409"
           ],
           "contradicting_evidence_ids": []
         }
@@ -257,7 +272,7 @@
       "claim_text": "Database: RDBMS (ACID) + Cache (Redis).",
       "citation_marker": "[8]",
       "submission_reference_id": "20bf2328-5d2b-489b-a164-0b19a236060b",
-      "reference_document_id": "dc9873d7-d789-4cc0-a164-70c84049180c",
+      "reference_document_id": "4bf7a6c4-628b-4794-ae3b-870a42e45971",
       "verdict": "NEI",
       "confidence": 0.7,
       "status": "requires_review",
@@ -270,7 +285,7 @@
         "CITATION_INSUFFICIENT_EVIDENCE",
         "LOW_CONFIDENCE"
       ],
-      "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+      "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu chính thức tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hay ACID properties.",
       "atomic_claims": [
         {
           "atom_id": "atom-1",
@@ -282,7 +297,7 @@
         {
           "atom_id": "atom-1",
           "verdict": "NEI",
-          "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+          "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu chính thức tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hay ACID properties.",
           "confidence": 0.7,
           "supporting_evidence_ids": [],
           "contradicting_evidence_ids": []
@@ -294,7 +309,7 @@
       "claim_text": "Backend: RESTful API, Spring boot, xǔ lý nghiệp vụ và concurrency.",
       "citation_marker": "[5]",
       "submission_reference_id": "dbb931e6-c0bb-45d9-8b47-e87e4d93683f",
-      "reference_document_id": "70dba021-d0ee-489c-9d74-977de1414fb3",
+      "reference_document_id": "de940742-d9f3-4847-9371-4f595c55bca7",
       "verdict": "SUPPORT",
       "confidence": 0.9,
       "status": "succeeded",
@@ -306,7 +321,7 @@
       "reason_codes": [
         "CITATION_SUPPORTED"
       ],
-      "rationale": "atom-1: Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+      "rationale": "atom-1: Spring Boot được mô tả trong bằng chứng là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
       "atomic_claims": [
         {
           "atom_id": "atom-1",
@@ -318,10 +333,10 @@
         {
           "atom_id": "atom-1",
           "verdict": "SUPPORT",
-          "rationale": "Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+          "rationale": "Spring Boot được mô tả trong bằng chứng là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
           "confidence": 0.9,
           "supporting_evidence_ids": [
-            "70dba021-d0ee-489c-9d74-977de1414fb3"
+            "de940742-d9f3-4847-9371-4f595c55bca7"
           ],
           "contradicting_evidence_ids": []
         }
@@ -332,9 +347,9 @@
       "claim_text": "• Horizontal Scaling (Docker/K8s).",
       "citation_marker": "[10]",
       "submission_reference_id": "ed53dad9-d0f5-4d23-9fb5-2e51832d7ae8",
-      "reference_document_id": "c3a850bc-8462-4634-a141-434f4ba2e38d",
+      "reference_document_id": "22712e51-6327-443d-9a53-443166481b63",
       "verdict": "NEI",
-      "confidence": 0.5,
+      "confidence": 0.7,
       "status": "requires_review",
       "verification_stage": "ABSTRACT",
       "stage_history": [
@@ -345,7 +360,7 @@
         "CITATION_INSUFFICIENT_EVIDENCE",
         "LOW_CONFIDENCE"
       ],
-      "rationale": "atom-1: Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
+      "rationale": "atom-1: Giá trị cung cấp trong đoạn trích không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes. Do đó, không có đủ thông tin để xác nhận hoặc phủ định tuyên bố.",
       "atomic_claims": [
         {
           "atom_id": "atom-1",
@@ -357,8 +372,8 @@
         {
           "atom_id": "atom-1",
           "verdict": "NEI",
-          "rationale": "Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
-          "confidence": 0.5,
+          "rationale": "Giá trị cung cấp trong đoạn trích không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes. Do đó, không có đủ thông tin để xác nhận hoặc phủ định tuyên bố.",
+          "confidence": 0.7,
           "supporting_evidence_ids": [],
           "contradicting_evidence_ids": []
         }
@@ -369,7 +384,7 @@
       "claim_text": "Frontend: React.js / Next.js (TypeScript), SPA, Responsive UI.",
       "citation_marker": "[6]",
       "submission_reference_id": "128174bd-cc98-44c4-a585-f90fb1165f9c",
-      "reference_document_id": "e0932125-16b3-4b02-a00a-c499757e70a6",
+      "reference_document_id": "e9060188-b9ad-4d83-816d-c2c66a43981f",
       "verdict": "SUPPORT",
       "confidence": 0.9,
       "status": "succeeded",
@@ -396,12 +411,12 @@
           "rationale": "Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript).",
           "confidence": 0.9,
           "supporting_evidence_ids": [
-            "e0932125-16b3-4b02-a00a-c499757e70a6"
+            "e9060188-b9ad-4d83-816d-c2c66a43981f"
           ],
           "contradicting_evidence_ids": []
         }
       ]
     }
   ],
-  "created_at": "2026-11-04T09:41:37.259050Z"
+  "created_at": "2026-11-05 11:14:39.046510+00:00"
 }

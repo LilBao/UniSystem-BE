@@ -355,8 +355,16 @@ Mỗi câu khẳng định trong báo cáo có gắn trích dẫn (`claim_id`) l
 ### 3.1. Các Endpoint Kết Nối Giữa FE & BE Cho Pipeline 2
 1. **Kích hoạt thẩm định trích dẫn Pipeline 2:**
    - **Endpoint:** `POST /api/v1/submissions/{submission_id}/pipelines/p2`
+   - **Request Body (tuỳ chọn):**
+     ```json
+     {
+       "force_rerun": true
+     }
+     ```
+     *(Mặc định `force_rerun: false` áp dụng cơ chế idempotent - nếu submission đã chạy P2 thành công trước đó sẽ trả về kết quả ngay lập tức; khi cần thẩm định lại từ đầu thì truyền `true`).*
 2. **Lấy kết quả thẩm định (`output.json`):**
    - **Endpoint:** `GET /api/v1/submissions/{submission_id}/pipelines/p2/results`
+   - **Response Format:** Chuẩn `Pipeline2ResultResponse` bao gồm đầy đủ metadata (`model_version`, `started_at`, `finished_at`, `duration_seconds`), `metrics`, danh sách tài liệu tham khảo (`references`) và các trích dẫn kèm phán quyết (`citations`).
 
 ### 3.2. TypeScript Interfaces Gợi Ý Cho Frontend (React / Next.js)
 
@@ -364,6 +372,70 @@ Mỗi câu khẳng định trong báo cáo có gắn trích dẫn (`claim_id`) l
 export type CitationVerdictType = "SUPPORT" | "REFUTE" | "NEI";
 export type ResolverStatus = "resolved" | "ambiguous" | "not_found" | "unresolved";
 export type VerificationStage = "ABSTRACT" | "FULL_TEXT" | "LOCAL";
+
+export interface Pipeline2ResultResponse {
+  submission_id: string;
+  pipeline_run_id: string;
+  status: "succeeded" | "failed" | "running" | "requires_review";
+  model_version?: string | null;          // "qwen2.5:7b"
+  started_at?: string | null;             // ISO datetime
+  finished_at?: string | null;            // ISO datetime
+  duration_seconds?: number | null;       // Thời gian thực thi: ví dụ 16.93s
+  metrics: {
+    total_pairs: number;
+    total_atomic_claims: number;
+    support: number;
+    nei: number;
+    refute: number;
+    requires_review: number;
+    succeeded: number;
+    failed: number;
+    abstract_only_exits: number;
+    full_text_escalations: number;
+    low_confidence_escalations: number;
+    reference_resolution: {
+      total: number;
+      resolved: number;
+      ambiguous: number;
+      not_found: number;
+      retryable_error: number;
+    };
+  };
+  references: ResolvedReferenceDetail[];
+  citations: ClaimCitationDetail[];
+  created_at?: string | null;
+}
+
+export interface ResolvedReferenceDetail {
+  id: string;
+  marker: string;                         // "[1]", "[2]", ...
+  raw_citation: string;
+  resolved_status: ResolverStatus;
+  doi?: string | null;
+  title?: string | null;
+  authors: AuthorItem[];
+  publication_year?: number | null;
+  canonical_url?: string | null;
+  abstract?: string | null;
+}
+
+export interface ClaimCitationDetail {
+  claim_id: string;
+  claim_text: string;
+  citation_marker: string;                // "[10]", "[5]", ...
+  submission_reference_id?: string | null;
+  reference_document_id?: string | null;
+  verdict?: CitationVerdictType | null;   // "SUPPORT" | "REFUTE" | "NEI"
+  confidence?: number | null;             // 0.0 -> 1.0
+  status: "succeeded" | "requires_review" | "failed";
+  verification_stage: VerificationStage;
+  stage_history: VerificationStage[];
+  requires_review: boolean;
+  reason_codes: string[];
+  rationale?: string | null;
+  atomic_claims: AtomicClaimItem[];
+  atom_assessments: AtomAssessmentItem[];
+}
 
 export interface AuthorItem {
   name?: string;

@@ -138,7 +138,7 @@ class P1Repository:
             subject_type="criterion",
             subject_id=result.criterion_id,
             status="requires_review" if result.uncertainty_flag else "succeeded",
-            verdict="PASS" if result.mean_normalized_score >= 0.5 else "FAIL",
+            verdict=result.verdict or ("PASS" if result.mean_normalized_score >= 0.5 else "FAIL"),
             confidence=confidence_val,
             reason_codes=reason_codes,
             escalation_history=[],
@@ -149,6 +149,7 @@ class P1Repository:
                 "min_score": result.min_score,
                 "max_score": result.max_score,
                 "scoring_method": result.scoring_method.value,
+                "verdict": result.verdict or ("PASS" if result.mean_normalized_score >= 0.5 else "FAIL"),
                 "mean_raw_score": result.mean_raw_score,
                 "mean_normalized_score": result.mean_normalized_score,
                 "quality_band": result.quality_band,
@@ -222,7 +223,7 @@ class P1Repository:
     async def get_latest_detail_result(self, submission_id: UUID) -> Pipeline1DetailResult | None:
         """Truy vấn kết quả Pipeline 1 chi tiết mới nhất của submission."""
         statement = (
-            select(PipelineResult)
+            select(PipelineResult, PipelineRun)
             .join(PipelineRun, PipelineRun.id == PipelineResult.pipeline_run_id)
             .where(
                 PipelineRun.submission_id == submission_id,
@@ -231,7 +232,37 @@ class P1Repository:
             )
             .order_by(PipelineResult.created_at.desc())
         )
-        row = (await self.session.scalars(statement)).first()
-        if not row or not row.result:
+        row = (await self.session.execute(statement)).first()
+        if not row:
             return None
-        return Pipeline1DetailResult.model_validate(row.result)
+        pipeline_result, pipeline_run = row
+        if not pipeline_result or not pipeline_result.result:
+            return None
+
+        result_data = dict(pipeline_result.result)
+
+        # Bổ sung/cập nhật thông tin từ PipelineRun nếu thiếu
+        if pipeline_run:
+            if not result_data.get("model_version") and pipeline_run.model_version:
+                result_data["model_version"] = pipeline_run.model_version
+            if not result_data.get("started_at") and pipeline_run.started_at:
+                result_data["started_at"] = pipeline_run.started_at
+            if not result_data.get("finished_at") and pipeline_run.finished_at:
+                result_data["finished_at"] = pipeline_run.finished_at
+            if (
+                result_data.get("duration_seconds") is None
+                and pipeline_run.started_at
+                and pipeline_run.finished_at
+            ):
+                result_data["duration_seconds"] = round(
+                    (pipeline_run.finished_at - pipeline_run.started_at).total_seconds(), 2
+                )
+
+        # Đảm bảo mỗi criterion có trường verdict
+        criteria = result_data.get("criteria_results", [])
+        for c in criteria:
+            if not c.get("verdict"):
+                norm_score = c.get("mean_normalized_score", 0.0)
+                c["verdict"] = "PASS" if norm_score >= 0.5 else "FAIL"
+
+        return Pipeline1DetailResult.model_validate(result_data)

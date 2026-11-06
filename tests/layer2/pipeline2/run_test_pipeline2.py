@@ -222,10 +222,13 @@ def ensure_sample_claim_references(submission_id: str) -> int:
         return 0
 
 
-def run_pipeline2(session: requests.Session, submission_id: str) -> dict:
-    print_step(f"1. Gửi lệnh thực thi Pipeline 2 (submission_id={submission_id})")
+def run_pipeline2(session: requests.Session, submission_id: str, force: bool = False) -> dict:
+    mode_str = " (FORCE RERUN - Chạy mới hoàn toàn)" if force else " (Idempotent - Tái sử dụng nếu đã chạy)"
+    print_step(f"1. Gửi lệnh thực thi Pipeline 2 (submission_id={submission_id}){mode_str}")
+    print("[INFO] Quá trình thẩm định có thể mất 15-30 giây (đang đối soát tài liệu và gọi AI thẩm định từng trích dẫn)...")
     url = f"{BASE_URL}/api/v1/submissions/{submission_id}/pipelines/p2"
-    resp = session.post(url, timeout=300)
+    payload = {"force_rerun": force}
+    resp = session.post(url, json=payload, timeout=300)
     if resp.status_code != 200:
         print_error(f"Gửi lệnh thất bại HTTP {resp.status_code}: {resp.text}")
         sys.exit(1)
@@ -257,6 +260,10 @@ def get_pipeline2_results(session: requests.Session, submission_id: str) -> dict
     print(f"Submission ID:          {result['submission_id']}")
     print(f"Pipeline Run ID:        {result['pipeline_run_id']}")
     print(f"Trạng thái Run:         {result['status'].upper()}")
+    print(f"Model AI:               {result.get('model_version') or 'N/A'}")
+    duration = result.get('duration_seconds')
+    print(f"Thời gian chạy:         {f'{duration:.2f}s' if duration is not None else 'N/A'}")
+    print(f"Hoàn tất lúc:           {result.get('finished_at') or 'N/A'}")
     print(f"Tổng số cặp trích dẫn:  {metrics.get('total_pairs', 0)}")
     print(f"Khẳng định nguyên tử:   {metrics.get('total_atomic_claims', 0)} (Atomic Claims)")
     print(f"Hỗ trợ (SUPPORT):       {metrics.get('support', 0)}")
@@ -273,9 +280,9 @@ def get_pipeline2_results(session: requests.Session, submission_id: str) -> dict
     for ref in references:
         marker = ref.get("marker", "N/A")
         status = ref.get("resolved_status") or "unresolved"
-        doi = (ref.get("doi") or "N/A")[:28]
+        doi_url = (ref.get("canonical_url") or ref.get("doi") or "N/A")[:28]
         title = (ref.get("title") or ref.get("raw_citation") or "N/A")[:30]
-        print(f"{marker:<8} {status:<14} {doi:<30} {title:<32}")
+        print(f"{marker:<8} {status:<14} {doi_url:<30} {title:<32}")
     print("-" * 88)
 
     # 2. Bảng thẩm định chi tiết từng trích dẫn
@@ -327,6 +334,12 @@ def main() -> None:
         action="store_true",
         help="Không tự động liên kết các claim kỹ thuật với danh mục tài liệu nếu chưa có liên kết",
     )
+    parser.add_argument(
+        "--force",
+        dest="force",
+        action="store_true",
+        help="Bắt buộc thẩm định lại từ đầu, bỏ qua cache tái sử dụng",
+    )
     args = parser.parse_args()
 
     submission_id = args.submission_id
@@ -350,7 +363,7 @@ def main() -> None:
     session = requests.Session()
 
     start_time = time.time()
-    run_pipeline2(session, submission_id)
+    run_pipeline2(session, submission_id, force=args.force)
     get_pipeline2_results(session, submission_id)
     elapsed = time.time() - start_time
     print_success(f"Kiểm thử Pipeline 2 hoàn tất trong {elapsed:.2f} giây!")

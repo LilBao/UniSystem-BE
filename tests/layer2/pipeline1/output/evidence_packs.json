@@ -1,6 +1,6 @@
 [
   {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
     "criterion_code": "CRIT-1",
     "coverage": {
@@ -9,92 +9,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5820
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "d7612da5-d9e3-431a-b9ae-f130ad8bcb37",
-    "source_type": "submission_block",
-    "text_snapshot": "Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vẻ thù công, quản lý lịch chiếu bằng bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực. Những vấn đề này dẫn đến sai sót vận hành, giảm trải nghiệm khác hàng và hạn chế khả năng mở rộng kinh doanh. Dự án Cinema Management System (CMS) được xây dựng nhằm phát triển một hệ thống phần mềm quản lý rập chiếu phim toàn diện, hiện đại, hỗ trợ vận hành đa cơ sở, tối ưu hóa quy trình nghiệp vụ và nâng cao trải nghiệm người dùng.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.4 Bối cảnh dự án"
-    },
-    "retrieval_score": 0.459
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "d9768315-47e9-4e8f-93da-98baf1466411",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm người dùng</td><td>Mô tả</td></tr><tr><td>Customer</td><td>Xem phim, đặt vé, thanh toán, quản lý tài khoản cá nhân</td></tr><tr><td>Staff</td><td>Bán vé, soát vé QR, bán bắp nước</td></tr><tr><td>Manager</td><td>Quản lý lịch chiếu, phim, báo cáo</td></tr><tr><td>Administrator</td><td>Quản trị hệ thống, phân quyền, cấu hình</td></tr></table>",
-    "location": {
-      "page_no": 5,
-      "block_type": "table",
-      "section_title": "2.2 Đối tượng sử dụng (Stakeholders & Users)"
-    },
-    "retrieval_score": 0.4246
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "b067e81d-da52-4b55-b6c2-4aab83c90b46",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
-    "location": {
-      "page_no": 31,
-      "block_type": "table",
-      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
-    },
-    "retrieval_score": 0.3948
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "82bafcc2-b61a-41aa-850a-b53a5487cb3b",
-    "source_type": "submission_block",
-    "text_snapshot": "Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.3 Phạm vi hệ thống"
-    },
-    "retrieval_score": 0.3843
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "2b2aaac2-f11e-403a-b591-c7094d63aa98",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "32c5fa24-68a6-4d09-a051-6da17467f1e4",
     "source_type": "submission_block",
     "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
     "location": {
@@ -105,7 +21,7 @@
     "retrieval_score": 0.3694
   },
   {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
     "criterion_code": "CRIT-1",
     "coverage": {
@@ -114,8 +30,50 @@
       "scoring_method": "geval",
       "synthesized_length": 5820
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "7ccb0708-5fb6-466f-869f-cc6a10aae8d6",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "bf92ad35-2cc5-4083-a96f-c76fdd174025",
+    "source_type": "submission_block",
+    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+    },
+    "retrieval_score": 0.3694
+  },
+  {
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
+    "coverage": {
+      "criterion_code": "CRIT-1",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5820
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b863b9bf-3bc5-4f0f-bd90-06586ce3ff3a",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Steps</td><td>1. Khách hàng chọn phim muốn xem.\n2. Hệ thống hiển thị danh sách suất chiếu (rạp, phòng, giở chiếu, định dạng).\n3. Khách hàng chọn suất chiếu.\n4. Hệ thống hiển thị sơ đồ ghế (Standard, VIP, Sweetbox) theo thời gian thực.\n5. Khách hàng chọn ghế và bấm &quot;Tiếp tục&quot;.\n6. Hệ thống hiển thị danh sách dịch vụ kèm theo (combo bắp nước, snack).\n7. Khách hàng chọn dịch vụ (tùy chọn) và áp dụng mã giảm giá (nếu có).\n8. Hệ thống tính tổng tiền và chuyển sang trang thanh toán.\n9. Khách hàng chọn phương thức thanh toán (VNPay, Momo, Za-loPay, thẻ tín dụng).\n10. Hệ thống xử lý giao dịch qua cổng thanh toán.\n11. Hệ thống xác nhận đặt vé thành công, sinh mã QR và gửi email xác nhận.</td></tr><tr><td>Post conditions</td><td>Vé được lưu trong hệ thống và gắn mã QR. Khách...",
+    "location": {
+      "page_no": 12,
+      "block_type": "table",
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+    },
+    "retrieval_score": 0.3687
+  },
+  {
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
+    "coverage": {
+      "criterion_code": "CRIT-1",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5820
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "08c1d145-08f6-4447-9a90-abbf53634b12",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
     "location": {
@@ -126,7 +84,7 @@
     "retrieval_score": 0.559
   },
   {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
     "criterion_code": "CRIT-1",
     "coverage": {
@@ -135,50 +93,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5820
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "a387cb54-b35a-41de-8384-238b151739d9",
-    "source_type": "submission_block",
-    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.3694
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "624b339f-5154-4cb6-8754-87457e96c9da",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Steps</td><td>1. Khách hàng chọn phim muốn xem.\n2. Hệ thống hiển thị danh sách suất chiếu (rạp, phòng, giở chiếu, định dạng).\n3. Khách hàng chọn suất chiếu.\n4. Hệ thống hiển thị sơ đồ ghế (Standard, VIP, Sweetbox) theo thời gian thực.\n5. Khách hàng chọn ghế và bấm &quot;Tiếp tục&quot;.\n6. Hệ thống hiển thị danh sách dịch vụ kèm theo (combo bắp nước, snack).\n7. Khách hàng chọn dịch vụ (tùy chọn) và áp dụng mã giảm giá (nếu có).\n8. Hệ thống tính tổng tiền và chuyển sang trang thanh toán.\n9. Khách hàng chọn phương thức thanh toán (VNPay, Momo, Za-loPay, thẻ tín dụng).\n10. Hệ thống xử lý giao dịch qua cổng thanh toán.\n11. Hệ thống xác nhận đặt vé thành công, sinh mã QR và gửi email xác nhận.</td></tr><tr><td>Post conditions</td><td>Vé được lưu trong hệ thống và gắn mã QR. Khách...",
-    "location": {
-      "page_no": 12,
-      "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
-    },
-    "retrieval_score": 0.3687
-  },
-  {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
-    "criterion_code": "CRIT-1",
-    "coverage": {
-      "criterion_code": "CRIT-1",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5820
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "4b2960ed-96b4-4929-8909-8e83c3c9dbf8",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "81e15a2d-cf67-4dc0-bdcf-4956e4a1ac3a",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
     "location": {
@@ -189,7 +105,7 @@
     "retrieval_score": 0.3687
   },
   {
-    "pack_id": "9a47398a-64af-4891-b0d6-d561b1aca21d",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
     "criterion_code": "CRIT-1",
     "coverage": {
@@ -198,8 +114,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5820
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "e39802a9-432c-4490-9058-70e59f3fc346",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e09725c0-442a-4d8d-af83-9340f75e8b4c",
     "source_type": "submission_block",
     "text_snapshot": "[Claim: factual] Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vé thù công, quản lý lịch chiếu bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực.",
     "location": {
@@ -210,91 +126,91 @@
     "retrieval_score": 0.1791
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
-    "criterion_code": "CRIT-2",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
     "coverage": {
-      "criterion_code": "CRIT-2",
+      "criterion_code": "CRIT-1",
       "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 4929
+      "synthesized_length": 5820
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "6b3bd6b2-1575-4043-bd45-24251d837237",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "d59485ac-75d8-423f-b019-e254695436e3",
     "source_type": "submission_block",
-    "text_snapshot": "[Claim: factual] Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
-    "location": {
-      "page_no": null,
-      "block_type": "claim",
-      "section_title": "Layer 1 Claim (factual)"
-    },
-    "retrieval_score": 0.1528
-  },
-  {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
-    "criterion_code": "CRIT-2",
-    "coverage": {
-      "criterion_code": "CRIT-2",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4929
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "c34fb180-d12d-4cca-bad9-6472d503f2ca",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
-    "location": {
-      "page_no": 14,
-      "block_type": "table",
-      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
-    },
-    "retrieval_score": 0.5722
-  },
-  {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
-    "criterion_code": "CRIT-2",
-    "coverage": {
-      "criterion_code": "CRIT-2",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4929
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "74dd117f-76d9-4c80-a2d5-494b3d48cc7a",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Giai đoạn</td><td>Nội dung công việc</td><td>Thời gian</td><td>Người thực hiện</td><td>Đóng góp</td></tr><tr><td>1</td><td>Phân tích yêu cầu, viết SRS, Use-case, phân tích nghiệp vụ</td><td>Tuần 1-3</td><td>Cả nhóm</td><td>100</td></tr><tr><td rowspan=\"2\">2</td><td rowspan=\"2\">Thiết kế Database</td><td rowspan=\"2\">Tuần 4-5</td><td>Nguyễn Vũ Mai Anh</td><td>80</td></tr><tr><td>Nguyễn Văn Bảo</td><td>20</td></tr><tr><td rowspan=\"3\">2</td><td>Thiết kế giao diện Customer Figma</td><td rowspan=\"3\">Tuần 5-6</td><td>Mai Trịnh Thiên Ấn</td><td>100</td></tr><tr><td rowspan=\"2\">Thiết kế giao diện Dashboard Figma</td><td>Nguyễn Vũ Mai Anh</td><td>20</td></tr><tr><td>Nguyễn Văn Bảo</td><td>80</td></tr><tr><td>3</td><td>Cài đặt môi trường Thực hiện Backend</td><td>Tuần 7-18</td><td>Nguyễ...",
-    "location": {
-      "page_no": 33,
-      "block_type": "table",
-      "section_title": "12.2 Tiến độ dự án và đóng góp"
-    },
-    "retrieval_score": 0.5167
-  },
-  {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
-    "criterion_code": "CRIT-2",
-    "coverage": {
-      "criterion_code": "CRIT-2",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4929
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "701f059f-a3ae-479f-b09c-911dd5d04237",
-    "source_type": "submission_block",
-    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
+    "text_snapshot": "Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vẻ thù công, quản lý lịch chiếu bằng bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực. Những vấn đề này dẫn đến sai sót vận hành, giảm trải nghiệm khác hàng và hạn chế khả năng mở rộng kinh doanh. Dự án Cinema Management System (CMS) được xây dựng nhằm phát triển một hệ thống phần mềm quản lý rập chiếu phim toàn diện, hiện đại, hỗ trợ vận hành đa cơ sở, tối ưu hóa quy trình nghiệp vụ và nâng cao trải nghiệm người dùng.",
     "location": {
       "page_no": 4,
       "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+      "section_title": "1.4 Bối cảnh dự án"
     },
-    "retrieval_score": 0.4028
+    "retrieval_score": 0.459
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
+    "coverage": {
+      "criterion_code": "CRIT-1",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5820
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "a0086082-134f-420d-97c8-aa51a011d0e8",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nhóm người dùng</td><td>Mô tả</td></tr><tr><td>Customer</td><td>Xem phim, đặt vé, thanh toán, quản lý tài khoản cá nhân</td></tr><tr><td>Staff</td><td>Bán vé, soát vé QR, bán bắp nước</td></tr><tr><td>Manager</td><td>Quản lý lịch chiếu, phim, báo cáo</td></tr><tr><td>Administrator</td><td>Quản trị hệ thống, phân quyền, cấu hình</td></tr></table>",
+    "location": {
+      "page_no": 5,
+      "block_type": "table",
+      "section_title": "2.2 Đối tượng sử dụng (Stakeholders & Users)"
+    },
+    "retrieval_score": 0.4246
+  },
+  {
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
+    "coverage": {
+      "criterion_code": "CRIT-1",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5820
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "ba8cf3f5-d82b-42a6-890d-d46f55f55c17",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
+    "location": {
+      "page_no": 31,
+      "block_type": "table",
+      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
+    },
+    "retrieval_score": 0.3948
+  },
+  {
+    "pack_id": "68c91c9f-7637-4430-94e4-f7f36a795695",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000011",
+    "criterion_code": "CRIT-1",
+    "coverage": {
+      "criterion_code": "CRIT-1",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5820
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "dd4108be-d64d-4181-acd4-788effed75a6",
+    "source_type": "submission_block",
+    "text_snapshot": "Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.3 Phạm vi hệ thống"
+    },
+    "retrieval_score": 0.3843
+  },
+  {
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
     "criterion_code": "CRIT-2",
     "coverage": {
@@ -303,8 +219,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "885ed948-c5a3-4926-982a-e643c9383ac2",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "8a67e438-b128-42e2-b605-33a9eb67c374",
     "source_type": "submission_block",
     "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
     "location": {
@@ -315,7 +231,7 @@
     "retrieval_score": 0.375
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
     "criterion_code": "CRIT-2",
     "coverage": {
@@ -324,29 +240,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "cf65063a-8e11-42ae-a44b-386f3a485d07",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
-    "location": {
-      "page_no": 31,
-      "block_type": "table",
-      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
-    },
-    "retrieval_score": 0.3639
-  },
-  {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
-    "criterion_code": "CRIT-2",
-    "coverage": {
-      "criterion_code": "CRIT-2",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4929
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "6e818659-9fef-4036-9f93-c67e48006ba4",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "57c7016f-70d8-4c11-bcbe-5e0c5934825a",
     "source_type": "submission_block",
     "text_snapshot": "Những hạn chế phổ biến bao gồm: khó kiểm soát số lượng ghế trống theo thời gian thực, dễ xảy ra trùng lịch chiếu, báo cáo doanh thu chậm và thiếu dữ liệu hỗ trợ ra quyết định. Điều này không chỉ làm giảm hiệu quả vận hành mà còn ảnh hưởng tiêu cực đến trải nghiệm khách hàng.",
     "location": {
@@ -357,7 +252,7 @@
     "retrieval_score": 0.3611
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
     "criterion_code": "CRIT-2",
     "coverage": {
@@ -366,8 +261,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "7a4e3a1d-c847-4a88-a1e5-c6781a5f845c",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "df2a9d2e-fac4-4392-83d6-8c5772a6ed70",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
     "location": {
@@ -378,7 +273,7 @@
     "retrieval_score": 0.35
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
     "criterion_code": "CRIT-2",
     "coverage": {
@@ -387,8 +282,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "3b66b9db-511a-4841-b8dd-c444f2f47e24",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "54b2bcf7-5068-445d-b591-480a69ea6025",
     "source_type": "submission_block",
     "text_snapshot": "Xây dựng một hệ thống quản lý rập chiếu phim ổn định, bảo mật, dễ sử dụng và có khả năng mở rộng, thay thế hoàn toàn các quy trình thủ công truyền thống.",
     "location": {
@@ -399,7 +294,7 @@
     "retrieval_score": 0.3472
   },
   {
-    "pack_id": "f4840055-6b4a-4b57-ae41-2fd7a9caff6b",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
     "criterion_code": "CRIT-2",
     "coverage": {
@@ -408,8 +303,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "981f6bcb-df4c-4a42-a01b-f7bfe0d42907",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "11e9a4e9-ed7b-4323-97c1-2f7f04465631",
     "source_type": "submission_block",
     "text_snapshot": "[Claim: factual] Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vé thù công, quản lý lịch chiếu bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực.",
     "location": {
@@ -420,38 +315,38 @@
     "retrieval_score": 0.1806
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
-    "criterion_code": "CRIT-3",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
+    "criterion_code": "CRIT-2",
     "coverage": {
-      "criterion_code": "CRIT-3",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-2",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "d6f416d1-469e-4e55-b949-07b1104bbff8",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "ce7d796c-46ad-485e-a758-2db9a385dda9",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Actors</td><td>Administrator (chính)</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập, hệ thống đã có sẵn các vai trò.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý phân quyền&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý phân quyền.\n2. Chọn người dùng cần gắn quyền.\n3. Hệ thống hiển thị các vai trò khả dụng.\n4. Admin chọn vai trò và lưu thay đổi.\n5. Hệ thống cấp nhất quyền và áp dụng ngay khi người dùng đăng nhập lại.</td></tr><tr><td>Post conditi...",
+    "text_snapshot": "[Claim: factual] Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
-      "page_no": 17,
-      "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+      "page_no": null,
+      "block_type": "claim",
+      "section_title": "Layer 1 Claim (factual)"
     },
-    "retrieval_score": 0.477
+    "retrieval_score": 0.1528
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
-    "criterion_code": "CRIT-3",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
+    "criterion_code": "CRIT-2",
     "coverage": {
-      "criterion_code": "CRIT-3",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-2",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "f3164ae4-8c66-46a0-aa3e-87270ad68950",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b13c08d3-2598-4bc6-81e9-8ada89429d5f",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
     "location": {
@@ -459,52 +354,73 @@
       "block_type": "table",
       "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
     },
-    "retrieval_score": 0.7151
+    "retrieval_score": 0.5722
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
-    "criterion_code": "CRIT-3",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
+    "criterion_code": "CRIT-2",
     "coverage": {
-      "criterion_code": "CRIT-3",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-2",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "9f1a2308-07ca-4a9a-977b-5f37836b23bd",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e9280c89-3ddd-4b49-a469-48d72c68dcda",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
+    "text_snapshot": "<table><tr><td>Giai đoạn</td><td>Nội dung công việc</td><td>Thời gian</td><td>Người thực hiện</td><td>Đóng góp</td></tr><tr><td>1</td><td>Phân tích yêu cầu, viết SRS, Use-case, phân tích nghiệp vụ</td><td>Tuần 1-3</td><td>Cả nhóm</td><td>100</td></tr><tr><td rowspan=\"2\">2</td><td rowspan=\"2\">Thiết kế Database</td><td rowspan=\"2\">Tuần 4-5</td><td>Nguyễn Vũ Mai Anh</td><td>80</td></tr><tr><td>Nguyễn Văn Bảo</td><td>20</td></tr><tr><td rowspan=\"3\">2</td><td>Thiết kế giao diện Customer Figma</td><td rowspan=\"3\">Tuần 5-6</td><td>Mai Trịnh Thiên Ấn</td><td>100</td></tr><tr><td rowspan=\"2\">Thiết kế giao diện Dashboard Figma</td><td>Nguyễn Vũ Mai Anh</td><td>20</td></tr><tr><td>Nguyễn Văn Bảo</td><td>80</td></tr><tr><td>3</td><td>Cài đặt môi trường Thực hiện Backend</td><td>Tuần 7-18</td><td>Nguyễ...",
     "location": {
-      "page_no": 23,
+      "page_no": 33,
       "block_type": "table",
-      "section_title": "9.3.2 Các nhóm API chính"
+      "section_title": "12.2 Tiến độ dự án và đóng góp"
     },
-    "retrieval_score": 0.6198
+    "retrieval_score": 0.5167
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
-    "criterion_code": "CRIT-3",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
+    "criterion_code": "CRIT-2",
     "coverage": {
-      "criterion_code": "CRIT-3",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-2",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4929
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "e520b24e-4510-4c51-a146-47e3ecd78f93",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "49ca08c4-c528-47ea-bda8-aaf6566a4fce",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-01</td></tr><tr><td>Use-case name</td><td>Quān lý nhân viên (U-ADM-01)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể tạo mối, cấp nhật, vô hiệu hóa hoặc xóa tài khoản nhân viên trong hệ thống.</td></tr><tr><td>Actors</td><td>Administrator (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Administrator đã đăng nhập với quyền quản trị.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý nhân viên&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý nhân viên.\n2. Hệ thống hiện thị danh sách nhân viên hiện có.\n3. Admin chọn &quot;Thêm mối&quot; / &quot;Chỉnh sửa&quot; / &quot;Vô hiệu hóa&quot;.\n4. Hệ thống hiển thị form thông tin (Họ tên, Email, SDT, Vai trò, Chỉ nhánh).\n5. Admin nhập/chỉnh sửa...",
+    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
-      "page_no": 16,
-      "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
     },
-    "retrieval_score": 0.5881
+    "retrieval_score": 0.4028
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
+    "pack_id": "acf72afb-96d2-4604-8c15-01a2d41fb039",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000012",
+    "criterion_code": "CRIT-2",
+    "coverage": {
+      "criterion_code": "CRIT-2",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4929
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e272b19c-195a-4518-a544-8ef6a62fc819",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
+    "location": {
+      "page_no": 31,
+      "block_type": "table",
+      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
+    },
+    "retrieval_score": 0.3639
+  },
+  {
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
     "criterion_code": "CRIT-3",
     "coverage": {
@@ -513,8 +429,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "36b05b21-e646-4606-9a98-48d4a25212b0",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "279005dc-4aae-4d4d-8b67-1c7852a34d42",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Preconditions</td><td>Manager đã đăng nhập. Phim và phòng chiếu đã được khởi tạo trong hệ thống.</td></tr><tr><td>Trigger</td><td>Manager truy cấp module &quot;Quản lý lịch chiếu&quot;.</td></tr><tr><td>Steps</td><td>1. Manager chọn chức năng &quot;Tạo suất chiếu mới&quot;.\\n2. Hệ thống hiển thị form gồm: Phim, Phòng chiếu, Ngày chiếu, Giờ bắt đầu, Định dạng (2D/3D/IMAX), Giá vé.\\n3. Manager nhập thông tin và lưu suất chiếu.\\n4. Hệ thống kiểm tra trùng phòng chiếu và thời gian chiếu.\\n5. Hệ thống ghi nhận và hiển thị suất chiếu trong lịch tổng.</td></tr><tr><td>Post conditions</td><td>Suất chiếu mới được lưu vào hệ thống và hiện thị cho khách hàng đặt vé.</td></tr><tr><td>Exception flow</td><td>EF5a: Xung đột lịch chiếu.\\n5a1. Hệ thống phát hiện trùng phòng/thời gian.\\n5a2....",
     "location": {
@@ -525,7 +441,7 @@
     "retrieval_score": 0.5722
   },
   {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
     "criterion_code": "CRIT-3",
     "coverage": {
@@ -534,29 +450,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "b1289555-c9c5-43b5-8914-3b41fe2448e2",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-03</td></tr><tr><td>Use-case name</td><td>Xem thống kê doanh thu (U-ADM-03)</td></tr><tr><td>Use-case overview</td><td>Administrator xem báo cáo, biểu đồ doanh thu theo phim, theo chính, theo khoảng thời gian.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập. Hệ thống có dữ liệu giao dịch.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Báo cáo / Dashboard&quot; để xem thống kê doanh thu.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Báo cáo / Dashboard.\\n2. Chọn bộ lọc (thời gian, chi nhánh, phim, định dạng).\\n3. Hệ thống truy vấn dữ liệu và hiện thị biểu đồ tổng quan, bằng chi tiết.\\n4. Admin có thể xuất báo cáo dạng PDF / Excel.</td></tr><tr><td>Post conditions</td><td>B...",
-    "location": {
-      "page_no": 17,
-      "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
-    },
-    "retrieval_score": 0.5722
-  },
-  {
-    "pack_id": "b5eb1f1d-0680-4140-97b7-e66ed65b3c04",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
-    "criterion_code": "CRIT-3",
-    "coverage": {
-      "criterion_code": "CRIT-3",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "7a597735-27a6-4890-bcd4-ed4035d8bba6",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "5e060510-1e56-44fa-b25d-df6c70e6cd35",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-04</td></tr><tr><td>Use-case name</td><td>Cấu hình hệ thống (U-ADM-04)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể cấu hình các tham số chung của hệ thống: thuế, phí dịch vụ, mức tích điểm, thời gian giữ ghế.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập với quyền cao nhất.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Cấu hình hệ thống&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Cấu hình hệ thống.\n2. Hệ thống hiển thị các tham số hiện hành.\n3. Admin cấp nhất giá trị mới (ví dụ: VAT 8%, phí dịch vụ 10.000đ, tỷ lệ tích điểm 5%).\n4. Hệ thống xác nhận và áp dụng cấu hình mới.</td></tr><tr><td>Post conditions</td><td>Tham số hệ thống được cấp n...",
     "location": {
@@ -567,7 +462,112 @@
     "retrieval_score": 0.5087
   },
   {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
+    "criterion_code": "CRIT-3",
+    "coverage": {
+      "criterion_code": "CRIT-3",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "2f5127c4-99cd-4766-8b43-e852eeb984a5",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Actors</td><td>Administrator (chính)</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập, hệ thống đã có sẵn các vai trò.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý phân quyền&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý phân quyền.\n2. Chọn người dùng cần gắn quyền.\n3. Hệ thống hiển thị các vai trò khả dụng.\n4. Admin chọn vai trò và lưu thay đổi.\n5. Hệ thống cấp nhất quyền và áp dụng ngay khi người dùng đăng nhập lại.</td></tr><tr><td>Post conditi...",
+    "location": {
+      "page_no": 17,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.477
+  },
+  {
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
+    "criterion_code": "CRIT-3",
+    "coverage": {
+      "criterion_code": "CRIT-3",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "5e59fa3b-c529-4a8c-b380-1bb90b5a843c",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
+    "location": {
+      "page_no": 14,
+      "block_type": "table",
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
+    },
+    "retrieval_score": 0.7151
+  },
+  {
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
+    "criterion_code": "CRIT-3",
+    "coverage": {
+      "criterion_code": "CRIT-3",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "fbd83986-4d1e-4073-8565-f26427d2ca9c",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
+    "location": {
+      "page_no": 23,
+      "block_type": "table",
+      "section_title": "9.3.2 Các nhóm API chính"
+    },
+    "retrieval_score": 0.6198
+  },
+  {
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
+    "criterion_code": "CRIT-3",
+    "coverage": {
+      "criterion_code": "CRIT-3",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "82d69235-f6d4-4db3-9488-9bbe5ecf9e42",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-01</td></tr><tr><td>Use-case name</td><td>Quān lý nhân viên (U-ADM-01)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể tạo mối, cấp nhật, vô hiệu hóa hoặc xóa tài khoản nhân viên trong hệ thống.</td></tr><tr><td>Actors</td><td>Administrator (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Administrator đã đăng nhập với quyền quản trị.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý nhân viên&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý nhân viên.\n2. Hệ thống hiện thị danh sách nhân viên hiện có.\n3. Admin chọn &quot;Thêm mối&quot; / &quot;Chỉnh sửa&quot; / &quot;Vô hiệu hóa&quot;.\n4. Hệ thống hiển thị form thông tin (Họ tên, Email, SDT, Vai trò, Chỉ nhánh).\n5. Admin nhập/chỉnh sửa...",
+    "location": {
+      "page_no": 16,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.5881
+  },
+  {
+    "pack_id": "3ee9de17-f6f6-497e-995a-66ea3fbc8b04",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000013",
+    "criterion_code": "CRIT-3",
+    "coverage": {
+      "criterion_code": "CRIT-3",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e35367be-cf4a-4898-90ce-5e4efd0fe021",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-03</td></tr><tr><td>Use-case name</td><td>Xem thống kê doanh thu (U-ADM-03)</td></tr><tr><td>Use-case overview</td><td>Administrator xem báo cáo, biểu đồ doanh thu theo phim, theo chính, theo khoảng thời gian.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập. Hệ thống có dữ liệu giao dịch.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Báo cáo / Dashboard&quot; để xem thống kê doanh thu.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Báo cáo / Dashboard.\\n2. Chọn bộ lọc (thời gian, chi nhánh, phim, định dạng).\\n3. Hệ thống truy vấn dữ liệu và hiện thị biểu đồ tổng quan, bằng chi tiết.\\n4. Admin có thể xuất báo cáo dạng PDF / Excel.</td></tr><tr><td>Post conditions</td><td>B...",
+    "location": {
+      "page_no": 17,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.5722
+  },
+  {
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
     "criterion_code": "CRIT-4",
     "coverage": {
@@ -576,8 +576,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "80eaeda3-f3a7-4cfe-9711-dda044248856",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "83f75815-97ab-4c34-9c10-cf86883e101c",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Loại kiểm thử</td><td>Phạm vi</td><td>Đề xuất công cụ</td></tr><tr><td>Unit Test</td><td>Service &amp; Repository</td><td>JUnit 5, Mockito</td></tr><tr><td>Integration Test</td><td>API Endpoints, DB</td><td>Spring Boot Test</td></tr><tr><td>Performance Test</td><td>Load &amp; Stress test</td><td>Apache JMeter</td></tr><tr><td>Security Test</td><td>OWASP Top 10</td><td>OWASP ZAP</td></tr></table>",
     "location": {
@@ -588,7 +588,7 @@
     "retrieval_score": 0.3628
   },
   {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
     "criterion_code": "CRIT-4",
     "coverage": {
@@ -597,176 +597,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "e8329a3c-48b4-4274-9204-fd725bd23558",
-    "source_type": "submission_block",
-    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
-    "location": {
-      "page_no": 35,
-      "block_type": "text",
-      "section_title": "15.1 Kết luận"
-    },
-    "retrieval_score": 0.5449
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "4c407647-636a-4676-a1fc-fd9b73c63cfc",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
-    "location": {
-      "page_no": 14,
-      "block_type": "table",
-      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
-    },
-    "retrieval_score": 0.4654
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "deb5965f-b2fe-47b5-9ac1-14435f0ef5f3",
-    "source_type": "submission_block",
-    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.4295
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "de5977ab-41d9-41df-9ae6-b6272a479ee9",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
-    "location": {
-      "page_no": 32,
-      "block_type": "table",
-      "section_title": "12.1 Phân công nhiệm vụ"
-    },
-    "retrieval_score": 0.4269
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "a2f45e56-fd65-4ea2-99b0-00844edd4a57",
-    "source_type": "submission_block",
-    "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.3782
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "8d95b7db-6d61-4891-8e59-e0cf32373cc9",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
-    "location": {
-      "page_no": 31,
-      "block_type": "table",
-      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
-    },
-    "retrieval_score": 0.3756
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "912f9302-215c-4c1e-abff-a8d352d83781",
-    "source_type": "submission_block",
-    "text_snapshot": "Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.3 Phạm vi hệ thống"
-    },
-    "retrieval_score": 0.3526
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "9c4bb05b-107d-40f0-8fd6-40e714db4ef5",
-    "source_type": "submission_block",
-    "text_snapshot": "Phần thiết kế dữ liệu được chia theo các phân hệ chính để dễ quản lý, mở rộng và triển khai độc lập giữa các nhóm chức năng.",
-    "location": {
-      "page_no": 18,
-      "block_type": "text",
-      "section_title": "9.2 Mô tả thực thể chi tiết"
-    },
-    "retrieval_score": 0.3526
-  },
-  {
-    "pack_id": "a8e26cf0-1694-4d04-bf16-92dd3369bc79",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
-    "criterion_code": "CRIT-4",
-    "coverage": {
-      "criterion_code": "CRIT-4",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4958
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "266f4f75-d700-485d-a146-eca3892e60ae",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "877f0e9d-e9d7-4040-86dc-6531260790eb",
     "source_type": "submission_block",
     "text_snapshot": "[Claim: factual] Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
@@ -777,38 +609,59 @@
     "retrieval_score": 0.1795
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
-    "criterion_code": "CRIT-5",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
     "coverage": {
-      "criterion_code": "CRIT-5",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "72414150-3566-44fa-8464-530c980faa6f",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "9f63e6f5-92cc-44b5-b1bb-9edb128ab54c",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
+    "text_snapshot": "Phần thiết kế dữ liệu được chia theo các phân hệ chính để dễ quản lý, mở rộng và triển khai độc lập giữa các nhóm chức năng.",
     "location": {
-      "page_no": 23,
-      "block_type": "table",
-      "section_title": "9.3.2 Các nhóm API chính"
+      "page_no": 18,
+      "block_type": "text",
+      "section_title": "9.2 Mô tả thực thể chi tiết"
     },
-    "retrieval_score": 0.536
+    "retrieval_score": 0.3526
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
-    "criterion_code": "CRIT-5",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
     "coverage": {
-      "criterion_code": "CRIT-5",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "eed50e24-61a1-439f-b8ea-d75943b2c3c9",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "05784b1d-4b81-4feb-82be-3022bf97dcbf",
+    "source_type": "submission_block",
+    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
+    "location": {
+      "page_no": 35,
+      "block_type": "text",
+      "section_title": "15.1 Kết luận"
+    },
+    "retrieval_score": 0.5449
+  },
+  {
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
+    "coverage": {
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4958
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e4463842-2260-4fbd-9ea0-322216efd1e8",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
     "location": {
@@ -816,52 +669,115 @@
       "block_type": "table",
       "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
     },
-    "retrieval_score": 0.5128
+    "retrieval_score": 0.4654
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
-    "criterion_code": "CRIT-5",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
     "coverage": {
-      "criterion_code": "CRIT-5",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "3f042517-3bbc-42f4-9615-ac8dc3e88c06",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "e7f3884f-c8d6-43b6-a842-78c1b8f8f427",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-01</td></tr><tr><td>Use-case name</td><td>Quān lý nhân viên (U-ADM-01)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể tạo mối, cấp nhật, vô hiệu hóa hoặc xóa tài khoản nhân viên trong hệ thống.</td></tr><tr><td>Actors</td><td>Administrator (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Administrator đã đăng nhập với quyền quản trị.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý nhân viên&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý nhân viên.\n2. Hệ thống hiện thị danh sách nhân viên hiện có.\n3. Admin chọn &quot;Thêm mối&quot; / &quot;Chỉnh sửa&quot; / &quot;Vô hiệu hóa&quot;.\n4. Hệ thống hiển thị form thông tin (Họ tên, Email, SDT, Vai trò, Chỉ nhánh).\n5. Admin nhập/chỉnh sửa...",
+    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
-      "page_no": 16,
-      "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
     },
-    "retrieval_score": 0.4779
+    "retrieval_score": 0.4295
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
-    "criterion_code": "CRIT-5",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
     "coverage": {
-      "criterion_code": "CRIT-5",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 4958
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "bf54234f-243c-46f8-ab90-341ec9878858",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "9652e9ec-977f-404f-9c5b-b75a7956c4ec",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-03</td></tr><tr><td>Use-case name</td><td>Xem thống kê doanh thu (U-ADM-03)</td></tr><tr><td>Use-case overview</td><td>Administrator xem báo cáo, biểu đồ doanh thu theo phim, theo chính, theo khoảng thời gian.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập. Hệ thống có dữ liệu giao dịch.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Báo cáo / Dashboard&quot; để xem thống kê doanh thu.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Báo cáo / Dashboard.\\n2. Chọn bộ lọc (thời gian, chi nhánh, phim, định dạng).\\n3. Hệ thống truy vấn dữ liệu và hiện thị biểu đồ tổng quan, bằng chi tiết.\\n4. Admin có thể xuất báo cáo dạng PDF / Excel.</td></tr><tr><td>Post conditions</td><td>B...",
+    "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
     "location": {
-      "page_no": 17,
+      "page_no": 32,
       "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+      "section_title": "12.1 Phân công nhiệm vụ"
     },
-    "retrieval_score": 0.4547
+    "retrieval_score": 0.4269
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
+    "coverage": {
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4958
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "81e5f2a9-3384-4e5d-afeb-be8fa13298b1",
+    "source_type": "submission_block",
+    "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+    },
+    "retrieval_score": 0.3782
+  },
+  {
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
+    "coverage": {
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4958
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "ff3ba340-01ef-49c9-bd43-c9f4447b60a5",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
+    "location": {
+      "page_no": 31,
+      "block_type": "table",
+      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
+    },
+    "retrieval_score": 0.3756
+  },
+  {
+    "pack_id": "44ec4a82-4bf3-44fd-b3ba-b8271ed1a90e",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000014",
+    "criterion_code": "CRIT-4",
+    "coverage": {
+      "criterion_code": "CRIT-4",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4958
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "dd0c51d2-0073-4832-ae9e-232dc7743b12",
+    "source_type": "submission_block",
+    "text_snapshot": "Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.3 Phạm vi hệ thống"
+    },
+    "retrieval_score": 0.3526
+  },
+  {
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
     "criterion_code": "CRIT-5",
     "coverage": {
@@ -870,8 +786,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "948adfa8-e15e-4fc4-89cc-391333c732fe",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "a7dc291f-ffc5-4749-8e24-00b0bdde30bc",
     "source_type": "submission_block",
     "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
     "location": {
@@ -882,7 +798,7 @@
     "retrieval_score": 0.4477
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
     "criterion_code": "CRIT-5",
     "coverage": {
@@ -891,8 +807,92 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "3a81f03f-c0a6-40dd-88fb-d11cec061a6b",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "7c5ff486-bd11-41cc-8747-b3b010f10548",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
+    "location": {
+      "page_no": 23,
+      "block_type": "table",
+      "section_title": "9.3.2 Các nhóm API chính"
+    },
+    "retrieval_score": 0.536
+  },
+  {
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
+    "criterion_code": "CRIT-5",
+    "coverage": {
+      "criterion_code": "CRIT-5",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "0df4ca92-7a38-4caa-9ca7-9c5d3ab49eba",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
+    "location": {
+      "page_no": 14,
+      "block_type": "table",
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
+    },
+    "retrieval_score": 0.5128
+  },
+  {
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
+    "criterion_code": "CRIT-5",
+    "coverage": {
+      "criterion_code": "CRIT-5",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b0441f1b-fc4c-42de-bf7b-178465ad07d8",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-01</td></tr><tr><td>Use-case name</td><td>Quān lý nhân viên (U-ADM-01)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể tạo mối, cấp nhật, vô hiệu hóa hoặc xóa tài khoản nhân viên trong hệ thống.</td></tr><tr><td>Actors</td><td>Administrator (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Administrator đã đăng nhập với quyền quản trị.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý nhân viên&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý nhân viên.\n2. Hệ thống hiện thị danh sách nhân viên hiện có.\n3. Admin chọn &quot;Thêm mối&quot; / &quot;Chỉnh sửa&quot; / &quot;Vô hiệu hóa&quot;.\n4. Hệ thống hiển thị form thông tin (Họ tên, Email, SDT, Vai trò, Chỉ nhánh).\n5. Admin nhập/chỉnh sửa...",
+    "location": {
+      "page_no": 16,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.4779
+  },
+  {
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
+    "criterion_code": "CRIT-5",
+    "coverage": {
+      "criterion_code": "CRIT-5",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "f6c2d56b-40f8-41f9-8244-b3314792bcdc",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-03</td></tr><tr><td>Use-case name</td><td>Xem thống kê doanh thu (U-ADM-03)</td></tr><tr><td>Use-case overview</td><td>Administrator xem báo cáo, biểu đồ doanh thu theo phim, theo chính, theo khoảng thời gian.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập. Hệ thống có dữ liệu giao dịch.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Báo cáo / Dashboard&quot; để xem thống kê doanh thu.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Báo cáo / Dashboard.\\n2. Chọn bộ lọc (thời gian, chi nhánh, phim, định dạng).\\n3. Hệ thống truy vấn dữ liệu và hiện thị biểu đồ tổng quan, bằng chi tiết.\\n4. Admin có thể xuất báo cáo dạng PDF / Excel.</td></tr><tr><td>Post conditions</td><td>B...",
+    "location": {
+      "page_no": 17,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.4547
+  },
+  {
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
+    "criterion_code": "CRIT-5",
+    "coverage": {
+      "criterion_code": "CRIT-5",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "cfa82ba6-97e3-4703-8650-cb4288bef805",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-04</td></tr><tr><td>Use-case name</td><td>Cấu hình hệ thống (U-ADM-04)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể cấu hình các tham số chung của hệ thống: thuế, phí dịch vụ, mức tích điểm, thời gian giữ ghế.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập với quyền cao nhất.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Cấu hình hệ thống&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Cấu hình hệ thống.\n2. Hệ thống hiển thị các tham số hiện hành.\n3. Admin cấp nhất giá trị mới (ví dụ: VAT 8%, phí dịch vụ 10.000đ, tỷ lệ tích điểm 5%).\n4. Hệ thống xác nhận và áp dụng cấu hình mới.</td></tr><tr><td>Post conditions</td><td>Tham số hệ thống được cấp n...",
     "location": {
@@ -903,7 +903,7 @@
     "retrieval_score": 0.4198
   },
   {
-    "pack_id": "88ccafe4-8772-4543-8838-7f263d4b5aba",
+    "pack_id": "b4abcff3-b81b-493d-a2e8-cc10ab018ab4",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000015",
     "criterion_code": "CRIT-5",
     "coverage": {
@@ -912,8 +912,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "b47484c5-b64b-4955-bf30-1038bcd25298",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "6a6a84af-82c5-47bf-821e-ab979bd15f1c",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Actors</td><td>Administrator (chính)</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập, hệ thống đã có sẵn các vai trò.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý phân quyền&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý phân quyền.\n2. Chọn người dùng cần gắn quyền.\n3. Hệ thống hiển thị các vai trò khả dụng.\n4. Admin chọn vai trò và lưu thay đổi.\n5. Hệ thống cấp nhất quyền và áp dụng ngay khi người dùng đăng nhập lại.</td></tr><tr><td>Post conditions</td><td>Vai trò và quyền hạn của người dùng được cấp nhất.</td></tr><tr><td>Exception flow</td><td...",
     "location": {
@@ -924,7 +924,7 @@
     "retrieval_score": 0.3965
   },
   {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
     "criterion_code": "CRIT-6",
     "coverage": {
@@ -933,134 +933,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5885
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "2a2ef006-de8d-4b08-8b79-b727ac63f54e",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
-    "location": {
-      "page_no": 23,
-      "block_type": "table",
-      "section_title": "9.3.2 Các nhóm API chính"
-    },
-    "retrieval_score": 0.5475
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "4552c948-ce5c-4acc-b381-b7604626bc2b",
-    "source_type": "submission_block",
-    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
-    "location": {
-      "page_no": 35,
-      "block_type": "text",
-      "section_title": "15.1 Kết luận"
-    },
-    "retrieval_score": 0.534
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "8cb38990-aab8-4f19-b654-0e8a8c36ac23",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
-    "location": {
-      "page_no": 14,
-      "block_type": "table",
-      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
-    },
-    "retrieval_score": 0.4858
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "782cb076-16b8-40ca-acc3-0d1cae163e69",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Rǔi ro</td><td>Biện pháp giảm thiểu</td></tr><tr><td>Race condition khi đặt ghế đồng thời</td><td>Sử dụng Redis distributed lock và transaction database.</td></tr><tr><td>Tấn công SQL Injection / XSS</td><td>Sử dụng prepared statement, validate input, thoát ký tự đầu ra.</td></tr><tr><td>Gián đoạn cổng thanh toán</td><td>Tích hợp nhiều cổng dự phòng (VNPay, Momo, ZaloPay), retry và rollback.</td></tr><tr><td>Trễ tiến độ phát triển</td><td>Áp dụng Scrum, theo dõi tiến độ qua Trello / Jira hàng tuần.</td></tr><tr><td>Mất dữ liệu</td><td>Backup hàng ngày, replication database, lưu trữ off-site.</td></tr></table>",
-    "location": {
-      "page_no": 32,
-      "block_type": "table",
-      "section_title": "Quản lý rủi ro"
-    },
-    "retrieval_score": 0.4611
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "04554c90-5c66-4ab9-8fb1-ea7633146a34",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm người dùng</td><td>Mô tả</td></tr><tr><td>Customer</td><td>Xem phim, đặt vé, thanh toán, quản lý tài khoản cá nhân</td></tr><tr><td>Staff</td><td>Bán vé, soát vé QR, bán bắp nước</td></tr><tr><td>Manager</td><td>Quản lý lịch chiếu, phim, báo cáo</td></tr><tr><td>Administrator</td><td>Quản trị hệ thống, phân quyền, cấu hình</td></tr></table>",
-    "location": {
-      "page_no": 5,
-      "block_type": "table",
-      "section_title": "2.2 Đối tượng sử dụng (Stakeholders & Users)"
-    },
-    "retrieval_score": 0.4117
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "8bbaa06e-9a2d-4d53-ac9b-5512a18121b4",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
-    "location": {
-      "page_no": 31,
-      "block_type": "table",
-      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
-    },
-    "retrieval_score": 0.3994
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "f827f9da-573d-4236-8f42-c40d58cdb701",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "02fe82fa-b4ee-4b1c-90c3-947f27a49eb1",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
     "location": {
@@ -1071,7 +945,7 @@
     "retrieval_score": 0.3994
   },
   {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
     "criterion_code": "CRIT-6",
     "coverage": {
@@ -1080,50 +954,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5885
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "2fce3613-5430-4a52-bbf0-142dda7da803",
-    "source_type": "submission_block",
-    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.3735
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "c3aee79d-c6cf-43a5-91de-92ff42bd35db",
-    "source_type": "submission_block",
-    "text_snapshot": "Đồng bộ hóa hạ tầng: Quy trình quản lý phụ thuộc vào cấu trúc phòng chiếu và sơ đồ ghế đã được thiết lập sẵn, bảo đảm mọi suất chiếu đều có không gian vật lý tương ứng.",
-    "location": {
-      "page_no": 15,
-      "block_type": "text",
-      "section_title": "8.2.1 Phân tích quy trình vận hành"
-    },
-    "retrieval_score": 0.3735
-  },
-  {
-    "pack_id": "7a088d6c-4d9b-4315-854e-994839e23758",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
-    "criterion_code": "CRIT-6",
-    "coverage": {
-      "criterion_code": "CRIT-6",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5885
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "112896fc-57da-4ceb-9853-8cd5031c7cf7",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "98e61666-f6b3-4c89-ba68-585506ee2ab2",
     "source_type": "submission_block",
     "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
     "location": {
@@ -1134,17 +966,59 @@
     "retrieval_score": 0.3611
   },
   {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
-    "criterion_code": "CRIT-7",
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
     "coverage": {
-      "criterion_code": "CRIT-7",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 5885
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "40fc370b-5cc4-476e-88ab-38975de91904",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "73c27af9-e3ab-42cd-a219-8d943f888df2",
+    "source_type": "submission_block",
+    "text_snapshot": "Đồng bộ hóa hạ tầng: Quy trình quản lý phụ thuộc vào cấu trúc phòng chiếu và sơ đồ ghế đã được thiết lập sẵn, bảo đảm mọi suất chiếu đều có không gian vật lý tương ứng.",
+    "location": {
+      "page_no": 15,
+      "block_type": "text",
+      "section_title": "8.2.1 Phân tích quy trình vận hành"
+    },
+    "retrieval_score": 0.3735
+  },
+  {
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b1a73594-f36f-44f0-be4c-b3c62bc515a5",
+    "source_type": "submission_block",
+    "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+    },
+    "retrieval_score": 0.3735
+  },
+  {
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "fb02aa90-7156-4a57-9f2b-1c8080806d7c",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
     "location": {
@@ -1152,62 +1026,20 @@
       "block_type": "table",
       "section_title": "9.3.2 Các nhóm API chính"
     },
-    "retrieval_score": 0.5966
+    "retrieval_score": 0.5475
   },
   {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
-    "criterion_code": "CRIT-7",
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
     "coverage": {
-      "criterion_code": "CRIT-7",
-      "evidence_count": 7,
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 6003
+      "synthesized_length": 5885
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "c88b4d9a-ca4d-48e6-8878-2cf966167f14",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
-    "location": {
-      "page_no": 14,
-      "block_type": "table",
-      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
-    },
-    "retrieval_score": 0.5418
-  },
-  {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
-    "criterion_code": "CRIT-7",
-    "coverage": {
-      "criterion_code": "CRIT-7",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "111b8be1-b603-489b-aab3-8d6dc629c7c1",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Preconditions</td><td>Manager đã đăng nhập. Phim và phòng chiếu đã được khởi tạo trong hệ thống.</td></tr><tr><td>Trigger</td><td>Manager truy cấp module &quot;Quản lý lịch chiếu&quot;.</td></tr><tr><td>Steps</td><td>1. Manager chọn chức năng &quot;Tạo suất chiếu mới&quot;.\\n2. Hệ thống hiển thị form gồm: Phim, Phòng chiếu, Ngày chiếu, Giờ bắt đầu, Định dạng (2D/3D/IMAX), Giá vé.\\n3. Manager nhập thông tin và lưu suất chiếu.\\n4. Hệ thống kiểm tra trùng phòng chiếu và thời gian chiếu.\\n5. Hệ thống ghi nhận và hiển thị suất chiếu trong lịch tổng.</td></tr><tr><td>Post conditions</td><td>Suất chiếu mới được lưu vào hệ thống và hiện thị cho khách hàng đặt vé.</td></tr><tr><td>Exception flow</td><td>EF5a: Xung đột lịch chiếu.\\n5a1. Hệ thống phát hiện trùng phòng/thời gian.\\n5a2....",
-    "location": {
-      "page_no": 15,
-      "block_type": "table",
-      "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager"
-    },
-    "retrieval_score": 0.5281
-  },
-  {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
-    "criterion_code": "CRIT-7",
-    "coverage": {
-      "criterion_code": "CRIT-7",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "85b5ff46-3fd0-4fe3-97e1-d3e645b84654",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "8c07f135-4928-4b51-8662-9a2d810b7745",
     "source_type": "submission_block",
     "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
     "location": {
@@ -1215,10 +1047,94 @@
       "block_type": "text",
       "section_title": "15.1 Kết luận"
     },
-    "retrieval_score": 0.524
+    "retrieval_score": 0.534
   },
   {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "39cdd51c-682b-4425-806e-613ab17891ab",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
+    "location": {
+      "page_no": 14,
+      "block_type": "table",
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
+    },
+    "retrieval_score": 0.4858
+  },
+  {
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "9d36852b-65d6-4710-adac-f10df98a94f6",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Rǔi ro</td><td>Biện pháp giảm thiểu</td></tr><tr><td>Race condition khi đặt ghế đồng thời</td><td>Sử dụng Redis distributed lock và transaction database.</td></tr><tr><td>Tấn công SQL Injection / XSS</td><td>Sử dụng prepared statement, validate input, thoát ký tự đầu ra.</td></tr><tr><td>Gián đoạn cổng thanh toán</td><td>Tích hợp nhiều cổng dự phòng (VNPay, Momo, ZaloPay), retry và rollback.</td></tr><tr><td>Trễ tiến độ phát triển</td><td>Áp dụng Scrum, theo dõi tiến độ qua Trello / Jira hàng tuần.</td></tr><tr><td>Mất dữ liệu</td><td>Backup hàng ngày, replication database, lưu trữ off-site.</td></tr></table>",
+    "location": {
+      "page_no": 32,
+      "block_type": "table",
+      "section_title": "Quản lý rủi ro"
+    },
+    "retrieval_score": 0.4611
+  },
+  {
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "35734a23-adeb-4729-823e-afa0bd164d02",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nhóm người dùng</td><td>Mô tả</td></tr><tr><td>Customer</td><td>Xem phim, đặt vé, thanh toán, quản lý tài khoản cá nhân</td></tr><tr><td>Staff</td><td>Bán vé, soát vé QR, bán bắp nước</td></tr><tr><td>Manager</td><td>Quản lý lịch chiếu, phim, báo cáo</td></tr><tr><td>Administrator</td><td>Quản trị hệ thống, phân quyền, cấu hình</td></tr></table>",
+    "location": {
+      "page_no": 5,
+      "block_type": "table",
+      "section_title": "2.2 Đối tượng sử dụng (Stakeholders & Users)"
+    },
+    "retrieval_score": 0.4117
+  },
+  {
+    "pack_id": "77aec725-dbc0-40dd-9773-9ba8af747594",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000016",
+    "criterion_code": "CRIT-6",
+    "coverage": {
+      "criterion_code": "CRIT-6",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5885
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "dce23086-9a0c-4e16-a9a0-ce5839f17d92",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>TC ID</td><td>Mô tả</td><td>Kết quả mong đợi</td><td>Trạng thái</td></tr><tr><td>TC-INTEG-01</td><td>GET /api/v1/movies</td><td>Trả về 200 OK và JSON hợp lệ</td><td>Pass</td></tr><tr><td>TC-INTEG-02</td><td>POST /api/v1/movies (Admin)</td><td>Trả về 201 Created</td><td>Pass</td></tr><tr><td>TC-INTEG-03</td><td>Truy cấp API bảo mật không token</td><td>Trả về 401 Unauthorized</td><td>Pass</td></tr></table>",
+    "location": {
+      "page_no": 31,
+      "block_type": "table",
+      "section_title": "10.2.2 Integration Test (Kiểm thử tích hợp)"
+    },
+    "retrieval_score": 0.3994
+  },
+  {
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
     "criterion_code": "CRIT-7",
     "coverage": {
@@ -1227,8 +1143,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "7f81f97f-6ad5-4818-82c8-92ed7380905d",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "99a4d433-59ff-4a8b-b121-2cd68a5772f0",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-03</td></tr><tr><td>Use-case name</td><td>Xem thống kê doanh thu (U-ADM-03)</td></tr><tr><td>Use-case overview</td><td>Administrator xem báo cáo, biểu đồ doanh thu theo phim, theo chính, theo khoảng thời gian.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập. Hệ thống có dữ liệu giao dịch.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Báo cáo / Dashboard&quot; để xem thống kê doanh thu.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Báo cáo / Dashboard.\\n2. Chọn bộ lọc (thời gian, chi nhánh, phim, định dạng).\\n3. Hệ thống truy vấn dữ liệu và hiện thị biểu đồ tổng quan, bằng chi tiết.\\n4. Admin có thể xuất báo cáo dạng PDF / Excel.</td></tr><tr><td>Post conditions</td><td>B...",
     "location": {
@@ -1239,7 +1155,7 @@
     "retrieval_score": 0.5007
   },
   {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
     "criterion_code": "CRIT-7",
     "coverage": {
@@ -1248,29 +1164,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "7314b959-6f1a-45aa-aa67-e4b215e8ce62",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-04</td></tr><tr><td>Use-case name</td><td>Cấu hình hệ thống (U-ADM-04)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể cấu hình các tham số chung của hệ thống: thuế, phí dịch vụ, mức tích điểm, thời gian giữ ghế.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập với quyền cao nhất.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Cấu hình hệ thống&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Cấu hình hệ thống.\n2. Hệ thống hiển thị các tham số hiện hành.\n3. Admin cấp nhất giá trị mới (ví dụ: VAT 8%, phí dịch vụ 10.000đ, tỷ lệ tích điểm 5%).\n4. Hệ thống xác nhận và áp dụng cấu hình mới.</td></tr><tr><td>Post conditions</td><td>Tham số hệ thống được cấp n...",
-    "location": {
-      "page_no": 17,
-      "block_type": "table",
-      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
-    },
-    "retrieval_score": 0.5007
-  },
-  {
-    "pack_id": "3bed8771-efdd-4e0e-a200-6fb3d2bf8da5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
-    "criterion_code": "CRIT-7",
-    "coverage": {
-      "criterion_code": "CRIT-7",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "c50561f8-47d4-4b5b-bc00-9a102f3513c9",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "aa66d1e6-5cd7-47f4-a072-8205d486d48f",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-01</td></tr><tr><td>Use-case name</td><td>Quān lý nhân viên (U-ADM-01)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể tạo mối, cấp nhật, vô hiệu hóa hoặc xóa tài khoản nhân viên trong hệ thống.</td></tr><tr><td>Actors</td><td>Administrator (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Administrator đã đăng nhập với quyền quản trị.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Quản lý nhân viên&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Quản lý nhân viên.\n2. Hệ thống hiện thị danh sách nhân viên hiện có.\n3...",
     "location": {
@@ -1281,80 +1176,38 @@
     "retrieval_score": 0.487
   },
   {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
+    "criterion_code": "CRIT-7",
     "coverage": {
-      "criterion_code": "CRIT-8",
+      "criterion_code": "CRIT-7",
       "evidence_count": 7,
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "269bba28-0a76-4568-9216-5e016fd0ec72",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "64723330-caf6-47d4-8848-7210da0b6234",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-01</td></tr><tr><td>Use-case name</td><td>Đăng ký tài khoản</td></tr><tr><td>Use-case overview</td><td>Là người dùng mới, tôi muốn tạo tài khoản để có thể truy cập và sử dụng các dịch vụ của hệ thống.</td></tr><tr><td>Actors</td><td>Khách hàng (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Người dùng chưa có tài khoản. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn nút “Đăng ký” trên giao diện chính.</td></tr><tr><td>Steps</td><td>1. Người dùng truy cập vào trang đăng ký.\\n2. Hệ thống hiển thị form đăng ký chứa các trường dữ liệu (Họ tên, Email, Số điện thoại, Mất khẩu, Xác nhận mặt khẩu,...).\\n3. Người dùng nhập thông tin và tick vào ô đồng ý với các điều khoản, chính sách.\\n4. Hệ thống kiểm tra định dạng các...",
+    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
     "location": {
-      "page_no": 9,
+      "page_no": 23,
       "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+      "section_title": "9.3.2 Các nhóm API chính"
     },
-    "retrieval_score": 0.5735
+    "retrieval_score": 0.5966
   },
   {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
+    "criterion_code": "CRIT-7",
     "coverage": {
-      "criterion_code": "CRIT-8",
+      "criterion_code": "CRIT-7",
       "evidence_count": 7,
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "b67e8ecc-aa22-4a9e-8bdc-618cf9e4a494",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Steps</td><td>1. Khách hàng chọn phim muốn xem.\n2. Hệ thống hiển thị danh sách suất chiếu (rạp, phòng, giở chiếu, định dạng).\n3. Khách hàng chọn suất chiếu.\n4. Hệ thống hiển thị sơ đồ ghế (Standard, VIP, Sweetbox) theo thời gian thực.\n5. Khách hàng chọn ghế và bấm &quot;Tiếp tục&quot;.\n6. Hệ thống hiển thị danh sách dịch vụ kèm theo (combo bắp nước, snack).\n7. Khách hàng chọn dịch vụ (tùy chọn) và áp dụng mã giảm giá (nếu có).\n8. Hệ thống tính tổng tiền và chuyển sang trang thanh toán.\n9. Khách hàng chọn phương thức thanh toán (VNPay, Momo, Za-loPay, thẻ tín dụng).\n10. Hệ thống xử lý giao dịch qua cổng thanh toán.\n11. Hệ thống xác nhận đặt vé thành công, sinh mã QR và gửi email xác nhận.</td></tr><tr><td>Post conditions</td><td>Vé được lưu trong hệ thống và gắn mã QR. Khách...",
-    "location": {
-      "page_no": 12,
-      "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
-    },
-    "retrieval_score": 0.5265
-  },
-  {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
-    "coverage": {
-      "criterion_code": "CRIT-8",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "fec94ba2-a40f-4318-a7a5-81287fe9af73",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-03</td></tr><tr><td>Use-case name</td><td>Đăng xuất</td></tr><tr><td>Use-case overview</td><td>Người dùng (khách hàng hoặc quản trị viên) thực hiện thao tác đăng xuất để kết thúc phiên làm việc và đảm bảo an toàn thông tin.</td></tr><tr><td>Actors</td><td>Khách hàng, Người quản trị</td></tr><tr><td>Preconditions</td><td>Người dùng đã đăng nhập vào hệ thống. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn chức năng “Đăng xuất” trên giao diện hệ thống.</td></tr><tr><td>Steps</td><td>1. Người dùng chọn chức năng “Đăng xuất”.\n2. Hệ thống hiển thị hợp thoại xác nhận (nếu có).\n3. Người dùng xác nhận đăng xuất.\n4. Hệ thống chấm dứt phiên đăng nhập hiện tại.\n5. Hệ thống xóa hoặc vô hiệu hóa token/phiên làm việc.\n6. Hệ thống chuy...",
-    "location": {
-      "page_no": 11,
-      "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
-    },
-    "retrieval_score": 0.5147
-  },
-  {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
-    "coverage": {
-      "criterion_code": "CRIT-8",
-      "evidence_count": 7,
-      "scoring_method": "geval",
-      "synthesized_length": 6003
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "fb6552a9-b124-4a1d-94c8-553d52f6ebe4",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "470037ad-f63d-435d-97e5-84bb2e303332",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
     "location": {
@@ -1362,52 +1215,73 @@
       "block_type": "table",
       "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
     },
-    "retrieval_score": 0.5147
+    "retrieval_score": 0.5418
   },
   {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
+    "criterion_code": "CRIT-7",
     "coverage": {
-      "criterion_code": "CRIT-8",
+      "criterion_code": "CRIT-7",
       "evidence_count": 7,
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "ed851b79-90d3-42cb-8db1-a723b5a51443",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "eb6b93f2-ccfe-47dd-996a-b1556ebb08d3",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-02</td></tr><tr><td>Use-case name</td><td>Đăng nhập</td></tr><tr><td>Use-case overview</td><td>Là người dùng, tôi muốn truy cập vào hệ thống để sử dụng các dịch vụ cá nhân (đặt vé xem phim, thanh toán, xem lịch sử giao dịch).</td></tr><tr><td>Actors</td><td>Khách hàng, Người quản trị</td></tr><tr><td>Preconditions</td><td>Người dùng đã có tài khoản hợp lệ. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn chức năng “Đăng nhập”/“Đã có tài khoản” và nhập thông tin tài khoản.</td></tr><tr><td>Steps</td><td>1. Người dùng truy cập vào trang đăng nhập của hệ thống.\n2. Người dùng nhập email và mặt khẩu.\n3. Hệ thống kiểm tra thông tin đăng nhập.\n4. Người dùng được đưa tới trang chính của hệ thống.\n5. Use-case kết thúc.</td></tr><t...",
+    "text_snapshot": "<table><tr><td>Preconditions</td><td>Manager đã đăng nhập. Phim và phòng chiếu đã được khởi tạo trong hệ thống.</td></tr><tr><td>Trigger</td><td>Manager truy cấp module &quot;Quản lý lịch chiếu&quot;.</td></tr><tr><td>Steps</td><td>1. Manager chọn chức năng &quot;Tạo suất chiếu mới&quot;.\\n2. Hệ thống hiển thị form gồm: Phim, Phòng chiếu, Ngày chiếu, Giờ bắt đầu, Định dạng (2D/3D/IMAX), Giá vé.\\n3. Manager nhập thông tin và lưu suất chiếu.\\n4. Hệ thống kiểm tra trùng phòng chiếu và thời gian chiếu.\\n5. Hệ thống ghi nhận và hiển thị suất chiếu trong lịch tổng.</td></tr><tr><td>Post conditions</td><td>Suất chiếu mới được lưu vào hệ thống và hiện thị cho khách hàng đặt vé.</td></tr><tr><td>Exception flow</td><td>EF5a: Xung đột lịch chiếu.\\n5a1. Hệ thống phát hiện trùng phòng/thời gian.\\n5a2....",
     "location": {
-      "page_no": 10,
+      "page_no": 15,
       "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+      "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager"
     },
-    "retrieval_score": 0.5029
+    "retrieval_score": 0.5281
   },
   {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
-    "criterion_code": "CRIT-8",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
+    "criterion_code": "CRIT-7",
     "coverage": {
-      "criterion_code": "CRIT-8",
+      "criterion_code": "CRIT-7",
       "evidence_count": 7,
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "413be121-4985-493b-852f-8294fdaa4829",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "2e221481-ccdb-4c3d-af34-5f555a96db0c",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Exception flow</td><td>EF6a: Hệ thống có lỗi khi truy xuất dữ liệu.\\n6a1. Hệ thống có lỗi khi truy xuất dữ liệu.\\n6a2. Hệ thống hiển thị thông báo &quot;Có lỗi xảy ra, vui lòng thử lại sau&quot;. Use-case kết thúc mà không đạt postcondition.\\nEF6b: Email hoặc số điện thoại đã tồn tại.\\n6b1. Hệ thống phát hiện email/số điện thoại đã được đăng ký trước đó.\\n6b2. Hệ thống hiển thị thông báo &quot;Người dùng đã tồn tại&quot;. Use-case kết thúc mà không đạt postcondition.\\nEF7a: Hệ thống có lỗi khi lưu dữ liệu.\\n7a1. Hệ thống có lỗi khi lưu dữ liệu.\\n7a2. Hệ thống hiển thị thông báo &quot;Có lỗi xảy ra, vui lòng thử lại sau&quot;. Use-case kết thúc mà không đạt postcondition.</td></tr><tr><td>Alternative flow</td><td>AF3a: Người dùng chưa tick đồng ý điều khoản.\\n3a1. Hệ thống hi...",
+    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
     "location": {
-      "page_no": 10,
-      "block_type": "table",
-      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+      "page_no": 35,
+      "block_type": "text",
+      "section_title": "15.1 Kết luận"
     },
-    "retrieval_score": 0.4676
+    "retrieval_score": 0.524
   },
   {
-    "pack_id": "b698a638-c990-43aa-b3bd-9e1ee1fab347",
+    "pack_id": "1ebfdabe-fe89-4cba-8f97-4384f866234b",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000017",
+    "criterion_code": "CRIT-7",
+    "coverage": {
+      "criterion_code": "CRIT-7",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "3b29a450-5796-4a5b-b563-53b91b0ffc13",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-ADM-04</td></tr><tr><td>Use-case name</td><td>Cấu hình hệ thống (U-ADM-04)</td></tr><tr><td>Use-case overview</td><td>Administrator có thể cấu hình các tham số chung của hệ thống: thuế, phí dịch vụ, mức tích điểm, thời gian giữ ghế.</td></tr><tr><td>Actors</td><td>Administrator</td></tr><tr><td>Preconditions</td><td>Admin đã đăng nhập với quyền cao nhất.</td></tr><tr><td>Trigger</td><td>Admin chọn chức năng &quot;Cấu hình hệ thống&quot;.</td></tr><tr><td>Steps</td><td>1. Admin truy cấp module Cấu hình hệ thống.\n2. Hệ thống hiển thị các tham số hiện hành.\n3. Admin cấp nhất giá trị mới (ví dụ: VAT 8%, phí dịch vụ 10.000đ, tỷ lệ tích điểm 5%).\n4. Hệ thống xác nhận và áp dụng cấu hình mới.</td></tr><tr><td>Post conditions</td><td>Tham số hệ thống được cấp n...",
+    "location": {
+      "page_no": 17,
+      "block_type": "table",
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin"
+    },
+    "retrieval_score": 0.5007
+  },
+  {
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
     "criterion_code": "CRIT-8",
     "coverage": {
@@ -1416,8 +1290,8 @@
       "scoring_method": "geval",
       "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "5d847a2f-b78a-4bc2-91b0-280ff77ca5bc",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "3965b6a2-eb5a-4586-bed3-e35c4c527f32",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Exception flow</td><td>EF4a: Sai tên đăng nhập hoặc mặt khẩu.4a1. Thông báo &quot;Email hoặc mặt khẩu không đúng&quot;.4a2. Hệ thống hủy đăng nhập. Use-case dừng lại.EF4b: Tài khoản bị khóa hoặc không hoạt động.4b1. Thông báo &quot;Quyền truy cập bị từ chối&quot;.4b2. Hệ thống hủy đăng nhập. Use-case dừng lại.</td></tr><tr><td>Alternative flow</td><td>AF1a: Người dùng ấn chọn &quot;Quên mất khẩu?&quot;1a1. Thông báo &quot;Nhập email đã đăng ký để khỏi phục mặt khẩu.&quot;.1a2. Người dùng xác nhận bằng cách nhập đúng email.1a3. Hệ thống hiển thị email...",
     "location": {
@@ -1428,17 +1302,80 @@
     "retrieval_score": 0.4324
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
-    "criterion_code": "CRIT-9",
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
     "coverage": {
-      "criterion_code": "CRIT-9",
-      "evidence_count": 10,
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
       "scoring_method": "geval",
-      "synthesized_length": 5784
+      "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "0a227914-8170-4dcf-a616-16b834510333",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "8d11c831-20cd-4ff7-96e6-59a48ade110b",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-01</td></tr><tr><td>Use-case name</td><td>Đăng ký tài khoản</td></tr><tr><td>Use-case overview</td><td>Là người dùng mới, tôi muốn tạo tài khoản để có thể truy cập và sử dụng các dịch vụ của hệ thống.</td></tr><tr><td>Actors</td><td>Khách hàng (chính), Hệ thống</td></tr><tr><td>Preconditions</td><td>Người dùng chưa có tài khoản. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn nút “Đăng ký” trên giao diện chính.</td></tr><tr><td>Steps</td><td>1. Người dùng truy cập vào trang đăng ký.\\n2. Hệ thống hiển thị form đăng ký chứa các trường dữ liệu (Họ tên, Email, Số điện thoại, Mất khẩu, Xác nhận mặt khẩu,...).\\n3. Người dùng nhập thông tin và tick vào ô đồng ý với các điều khoản, chính sách.\\n4. Hệ thống kiểm tra định dạng các...",
+    "location": {
+      "page_no": 9,
+      "block_type": "table",
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+    },
+    "retrieval_score": 0.5735
+  },
+  {
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
+    "coverage": {
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "bae9300f-d493-46db-a113-641d1a84e9c0",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Steps</td><td>1. Khách hàng chọn phim muốn xem.\n2. Hệ thống hiển thị danh sách suất chiếu (rạp, phòng, giở chiếu, định dạng).\n3. Khách hàng chọn suất chiếu.\n4. Hệ thống hiển thị sơ đồ ghế (Standard, VIP, Sweetbox) theo thời gian thực.\n5. Khách hàng chọn ghế và bấm &quot;Tiếp tục&quot;.\n6. Hệ thống hiển thị danh sách dịch vụ kèm theo (combo bắp nước, snack).\n7. Khách hàng chọn dịch vụ (tùy chọn) và áp dụng mã giảm giá (nếu có).\n8. Hệ thống tính tổng tiền và chuyển sang trang thanh toán.\n9. Khách hàng chọn phương thức thanh toán (VNPay, Momo, Za-loPay, thẻ tín dụng).\n10. Hệ thống xử lý giao dịch qua cổng thanh toán.\n11. Hệ thống xác nhận đặt vé thành công, sinh mã QR và gửi email xác nhận.</td></tr><tr><td>Post conditions</td><td>Vé được lưu trong hệ thống và gắn mã QR. Khách...",
+    "location": {
+      "page_no": 12,
+      "block_type": "table",
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+    },
+    "retrieval_score": 0.5265
+  },
+  {
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
+    "coverage": {
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "d2aa282e-85e3-45be-aced-c9dd14260972",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-03</td></tr><tr><td>Use-case name</td><td>Đăng xuất</td></tr><tr><td>Use-case overview</td><td>Người dùng (khách hàng hoặc quản trị viên) thực hiện thao tác đăng xuất để kết thúc phiên làm việc và đảm bảo an toàn thông tin.</td></tr><tr><td>Actors</td><td>Khách hàng, Người quản trị</td></tr><tr><td>Preconditions</td><td>Người dùng đã đăng nhập vào hệ thống. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn chức năng “Đăng xuất” trên giao diện hệ thống.</td></tr><tr><td>Steps</td><td>1. Người dùng chọn chức năng “Đăng xuất”.\n2. Hệ thống hiển thị hợp thoại xác nhận (nếu có).\n3. Người dùng xác nhận đăng xuất.\n4. Hệ thống chấm dứt phiên đăng nhập hiện tại.\n5. Hệ thống xóa hoặc vô hiệu hóa token/phiên làm việc.\n6. Hệ thống chuy...",
+    "location": {
+      "page_no": 11,
+      "block_type": "table",
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+    },
+    "retrieval_score": 0.5147
+  },
+  {
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
+    "coverage": {
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "05d84081-449a-4fcf-98ff-ab4e644a0764",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
     "location": {
@@ -1446,73 +1383,52 @@
       "block_type": "table",
       "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
     },
-    "retrieval_score": 0.6
-  },
-  {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
-    "criterion_code": "CRIT-9",
-    "coverage": {
-      "criterion_code": "CRIT-9",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5784
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "2a21a027-456f-4d22-b3c9-3c6117e415e8",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Giai đoạn</td><td>Nội dung công việc</td><td>Thời gian</td><td>Người thực hiện</td><td>Đóng góp</td></tr><tr><td>1</td><td>Phân tích yêu cầu, viết SRS, Use-case, phân tích nghiệp vụ</td><td>Tuần 1-3</td><td>Cả nhóm</td><td>100</td></tr><tr><td rowspan=\"2\">2</td><td rowspan=\"2\">Thiết kế Database</td><td rowspan=\"2\">Tuần 4-5</td><td>Nguyễn Vũ Mai Anh</td><td>80</td></tr><tr><td>Nguyễn Văn Bảo</td><td>20</td></tr><tr><td rowspan=\"3\">2</td><td>Thiết kế giao diện Customer Figma</td><td rowspan=\"3\">Tuần 5-6</td><td>Mai Trịnh Thiên Ấn</td><td>100</td></tr><tr><td rowspan=\"2\">Thiết kế giao diện Dashboard Figma</td><td>Nguyễn Vũ Mai Anh</td><td>20</td></tr><tr><td>Nguyễn Văn Bảo</td><td>80</td></tr><tr><td>3</td><td>Cài đặt môi trường Thực hiện Backend</td><td>Tuần 7-18</td><td>Nguyễ...",
-    "location": {
-      "page_no": 33,
-      "block_type": "table",
-      "section_title": "12.2 Tiến độ dự án và đóng góp"
-    },
-    "retrieval_score": 0.5265
-  },
-  {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
-    "criterion_code": "CRIT-9",
-    "coverage": {
-      "criterion_code": "CRIT-9",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 5784
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "b1d56bea-c2a0-4c47-994c-ec2d9cb48eaf",
-    "source_type": "submission_block",
-    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
-    "location": {
-      "page_no": 35,
-      "block_type": "text",
-      "section_title": "15.1 Kết luận"
-    },
     "retrieval_score": 0.5147
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
-    "criterion_code": "CRIT-9",
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
     "coverage": {
-      "criterion_code": "CRIT-9",
-      "evidence_count": 10,
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
       "scoring_method": "geval",
-      "synthesized_length": 5784
+      "synthesized_length": 6003
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "18f14423-eefc-467d-9caf-41d8177b6ba7",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "8d09f21c-b8c6-45a1-8286-f367f00acdda",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Rǔi ro</td><td>Biện pháp giảm thiểu</td></tr><tr><td>Race condition khi đặt ghế đồng thời</td><td>Sử dụng Redis distributed lock và transaction database.</td></tr><tr><td>Tấn công SQL Injection / XSS</td><td>Sử dụng prepared statement, validate input, thoát ký tự đầu ra.</td></tr><tr><td>Gián đoạn cổng thanh toán</td><td>Tích hợp nhiều cổng dự phòng (VNPay, Momo, ZaloPay), retry và rollback.</td></tr><tr><td>Trễ tiến độ phát triển</td><td>Áp dụng Scrum, theo dõi tiến độ qua Trello / Jira hàng tuần.</td></tr><tr><td>Mất dữ liệu</td><td>Backup hàng ngày, replication database, lưu trữ off-site.</td></tr></table>",
+    "text_snapshot": "<table><tr><td>Use-case ID</td><td>U-CUS-02</td></tr><tr><td>Use-case name</td><td>Đăng nhập</td></tr><tr><td>Use-case overview</td><td>Là người dùng, tôi muốn truy cập vào hệ thống để sử dụng các dịch vụ cá nhân (đặt vé xem phim, thanh toán, xem lịch sử giao dịch).</td></tr><tr><td>Actors</td><td>Khách hàng, Người quản trị</td></tr><tr><td>Preconditions</td><td>Người dùng đã có tài khoản hợp lệ. Hệ thống hoạt động ổn định.</td></tr><tr><td>Trigger</td><td>Người dùng chọn chức năng “Đăng nhập”/“Đã có tài khoản” và nhập thông tin tài khoản.</td></tr><tr><td>Steps</td><td>1. Người dùng truy cập vào trang đăng nhập của hệ thống.\n2. Người dùng nhập email và mặt khẩu.\n3. Hệ thống kiểm tra thông tin đăng nhập.\n4. Người dùng được đưa tới trang chính của hệ thống.\n5. Use-case kết thúc.</td></tr><t...",
     "location": {
-      "page_no": 32,
+      "page_no": 10,
       "block_type": "table",
-      "section_title": "Quản lý rủi ro"
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
     },
-    "retrieval_score": 0.4529
+    "retrieval_score": 0.5029
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "355f162c-f69e-4734-b76b-fb14ef270aa5",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000018",
+    "criterion_code": "CRIT-8",
+    "coverage": {
+      "criterion_code": "CRIT-8",
+      "evidence_count": 7,
+      "scoring_method": "geval",
+      "synthesized_length": 6003
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "cee6c53b-86a8-4f72-ad67-4cdf7f63b239",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Exception flow</td><td>EF6a: Hệ thống có lỗi khi truy xuất dữ liệu.\\n6a1. Hệ thống có lỗi khi truy xuất dữ liệu.\\n6a2. Hệ thống hiển thị thông báo &quot;Có lỗi xảy ra, vui lòng thử lại sau&quot;. Use-case kết thúc mà không đạt postcondition.\\nEF6b: Email hoặc số điện thoại đã tồn tại.\\n6b1. Hệ thống phát hiện email/số điện thoại đã được đăng ký trước đó.\\n6b2. Hệ thống hiển thị thông báo &quot;Người dùng đã tồn tại&quot;. Use-case kết thúc mà không đạt postcondition.\\nEF7a: Hệ thống có lỗi khi lưu dữ liệu.\\n7a1. Hệ thống có lỗi khi lưu dữ liệu.\\n7a2. Hệ thống hiển thị thông báo &quot;Có lỗi xảy ra, vui lòng thử lại sau&quot;. Use-case kết thúc mà không đạt postcondition.</td></tr><tr><td>Alternative flow</td><td>AF3a: Người dùng chưa tick đồng ý điều khoản.\\n3a1. Hệ thống hi...",
+    "location": {
+      "page_no": 10,
+      "block_type": "table",
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)"
+    },
+    "retrieval_score": 0.4676
+  },
+  {
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1521,8 +1437,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "8dac83f6-d207-4894-8b3e-21802da7f9bd",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "a3262376-908f-400b-ba0d-5bf85715e9da",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Nhóm người dùng</td><td>Mô tả</td></tr><tr><td>Customer</td><td>Xem phim, đặt vé, thanh toán, quản lý tài khoản cá nhân</td></tr><tr><td>Staff</td><td>Bán vé, soát vé QR, bán bắp nước</td></tr><tr><td>Manager</td><td>Quản lý lịch chiếu, phim, báo cáo</td></tr><tr><td>Administrator</td><td>Quản trị hệ thống, phân quyền, cấu hình</td></tr></table>",
     "location": {
@@ -1533,7 +1449,7 @@
     "retrieval_score": 0.4382
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1542,8 +1458,71 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "5754c808-94bc-4735-866d-1261cdb91095",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "9c20af37-e283-4a26-adcc-9880cddf73e6",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
+    "location": {
+      "page_no": 14,
+      "block_type": "table",
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
+    },
+    "retrieval_score": 0.6
+  },
+  {
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
+    "criterion_code": "CRIT-9",
+    "coverage": {
+      "criterion_code": "CRIT-9",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5784
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "634d50f2-2dbb-46a2-8b1b-95d58ed5bc49",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Giai đoạn</td><td>Nội dung công việc</td><td>Thời gian</td><td>Người thực hiện</td><td>Đóng góp</td></tr><tr><td>1</td><td>Phân tích yêu cầu, viết SRS, Use-case, phân tích nghiệp vụ</td><td>Tuần 1-3</td><td>Cả nhóm</td><td>100</td></tr><tr><td rowspan=\"2\">2</td><td rowspan=\"2\">Thiết kế Database</td><td rowspan=\"2\">Tuần 4-5</td><td>Nguyễn Vũ Mai Anh</td><td>80</td></tr><tr><td>Nguyễn Văn Bảo</td><td>20</td></tr><tr><td rowspan=\"3\">2</td><td>Thiết kế giao diện Customer Figma</td><td rowspan=\"3\">Tuần 5-6</td><td>Mai Trịnh Thiên Ấn</td><td>100</td></tr><tr><td rowspan=\"2\">Thiết kế giao diện Dashboard Figma</td><td>Nguyễn Vũ Mai Anh</td><td>20</td></tr><tr><td>Nguyễn Văn Bảo</td><td>80</td></tr><tr><td>3</td><td>Cài đặt môi trường Thực hiện Backend</td><td>Tuần 7-18</td><td>Nguyễ...",
+    "location": {
+      "page_no": 33,
+      "block_type": "table",
+      "section_title": "12.2 Tiến độ dự án và đóng góp"
+    },
+    "retrieval_score": 0.5265
+  },
+  {
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
+    "criterion_code": "CRIT-9",
+    "coverage": {
+      "criterion_code": "CRIT-9",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5784
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "9238fb6a-2705-4594-83ac-897e6c0f9b19",
+    "source_type": "submission_block",
+    "text_snapshot": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, khả năng mở rộng và trải nghiệm người dùng đều được thiết kế bám sát các tiêu chuẩn công nghiệp (OWASP, WCAG 2.1, JWT/RBAC). Đồ án không chỉ giúp nhóm rèn luyện kỹ năng phân tích – thiết kế phần mềm theo hướng CNPM mà còn cung cấp một sản phẩm có khả năng triển khai thực tế cho các rập chiếu phim quy mô vừa và nhỏ tại Việt Nam.",
+    "location": {
+      "page_no": 35,
+      "block_type": "text",
+      "section_title": "15.1 Kết luận"
+    },
+    "retrieval_score": 0.5147
+  },
+  {
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
+    "criterion_code": "CRIT-9",
+    "coverage": {
+      "criterion_code": "CRIT-9",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 5784
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "a4cdd4ab-e79f-43d2-8b97-a52852193060",
     "source_type": "submission_block",
     "text_snapshot": "Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
@@ -1554,7 +1533,7 @@
     "retrieval_score": 0.4118
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1563,8 +1542,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "eedcc217-8989-4e42-9f90-ed2bfdd1e7ad",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b807a789-3a67-48b2-b63d-b9d261663329",
     "source_type": "submission_block",
     "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
     "location": {
@@ -1575,7 +1554,7 @@
     "retrieval_score": 0.4088
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1584,8 +1563,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "d33e3306-c1cc-49fe-b769-f0b37e71aa46",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "0401e1f1-a2b0-4a54-9470-258c78f1496f",
     "source_type": "submission_block",
     "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
     "location": {
@@ -1596,7 +1575,7 @@
     "retrieval_score": 0.3971
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1605,8 +1584,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "89666d42-a77e-4548-a7fc-7560528dd71d",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "c8ab17ce-a5cf-471a-83e4-eb0a2c87786a",
     "source_type": "submission_block",
     "text_snapshot": "[Claim: factual] Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế.",
     "location": {
@@ -1617,7 +1596,7 @@
     "retrieval_score": 0.1618
   },
   {
-    "pack_id": "4ac8ed35-8523-4394-bab7-52f7b29dc3a5",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
     "criterion_code": "CRIT-9",
     "coverage": {
@@ -1626,8 +1605,8 @@
       "scoring_method": "geval",
       "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "740f936b-1f5d-436d-919c-07257e276906",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "a2d99c3e-9426-4681-8826-e7fc05dd5070",
     "source_type": "submission_block",
     "text_snapshot": "[Claim: factual] Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vé thù công, quản lý lịch chiếu bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực.",
     "location": {
@@ -1638,70 +1617,28 @@
     "retrieval_score": 0.1618
   },
   {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
+    "pack_id": "495fa0b3-4670-4117-ba49-9a1524e76f3d",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000019",
+    "criterion_code": "CRIT-9",
     "coverage": {
-      "criterion_code": "CRIT-10",
+      "criterion_code": "CRIT-9",
       "evidence_count": 10,
       "scoring_method": "geval",
-      "synthesized_length": 4525
+      "synthesized_length": 5784
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "e11ba066-116a-44c5-84f9-4ad80858fac1",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "b624a244-c79b-40f8-8ebd-6f85668443c7",
     "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
-    "location": {
-      "page_no": 23,
-      "block_type": "table",
-      "section_title": "9.3.2 Các nhóm API chính"
-    },
-    "retrieval_score": 0.5643
-  },
-  {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
-    "coverage": {
-      "criterion_code": "CRIT-10",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4525
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "6fd872b7-e269-44f5-801a-b0a9465789fd",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
-    "location": {
-      "page_no": 14,
-      "block_type": "table",
-      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
-    },
-    "retrieval_score": 0.4786
-  },
-  {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
-    "coverage": {
-      "criterion_code": "CRIT-10",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4525
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "89b6e045-0cd3-4a15-a771-eb8c6321307b",
-    "source_type": "submission_block",
-    "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
+    "text_snapshot": "<table><tr><td>Rǔi ro</td><td>Biện pháp giảm thiểu</td></tr><tr><td>Race condition khi đặt ghế đồng thời</td><td>Sử dụng Redis distributed lock và transaction database.</td></tr><tr><td>Tấn công SQL Injection / XSS</td><td>Sử dụng prepared statement, validate input, thoát ký tự đầu ra.</td></tr><tr><td>Gián đoạn cổng thanh toán</td><td>Tích hợp nhiều cổng dự phòng (VNPay, Momo, ZaloPay), retry và rollback.</td></tr><tr><td>Trễ tiến độ phát triển</td><td>Áp dụng Scrum, theo dõi tiến độ qua Trello / Jira hàng tuần.</td></tr><tr><td>Mất dữ liệu</td><td>Backup hàng ngày, replication database, lưu trữ off-site.</td></tr></table>",
     "location": {
       "page_no": 32,
       "block_type": "table",
-      "section_title": "12.1 Phân công nhiệm vụ"
+      "section_title": "Quản lý rủi ro"
     },
-    "retrieval_score": 0.3929
+    "retrieval_score": 0.4529
   },
   {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
     "criterion_code": "CRIT-10",
     "coverage": {
@@ -1710,71 +1647,8 @@
       "scoring_method": "geval",
       "synthesized_length": 4525
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "d75c6442-616d-45d7-be4a-7dac495a757d",
-    "source_type": "submission_block",
-    "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.35
-  },
-  {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
-    "coverage": {
-      "criterion_code": "CRIT-10",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4525
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "4bb1fae7-15f1-4957-a0e7-0de110bf136e",
-    "source_type": "submission_block",
-    "text_snapshot": "Những hạn chế phổ biến bao gồm: khó kiểm soát số lượng ghế trống theo thời gian thực, dễ xảy ra trùng lịch chiếu, báo cáo doanh thu chậm và thiếu dữ liệu hỗ trợ ra quyết định. Điều này không chỉ làm giảm hiệu quả vận hành mà còn ảnh hưởng tiêu cực đến trải nghiệm khách hàng.",
-    "location": {
-      "page_no": 4,
-      "block_type": "text",
-      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
-    },
-    "retrieval_score": 0.35
-  },
-  {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
-    "coverage": {
-      "criterion_code": "CRIT-10",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4525
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "2a366a56-0720-4864-8697-2ca69a2f113a",
-    "source_type": "submission_block",
-    "text_snapshot": "Đồng bộ hóa hạ tầng: Quy trình quản lý phụ thuộc vào cấu trúc phòng chiếu và sơ đồ ghế đã được thiết lập sẵn, bảo đảm mọi suất chiếu đều có không gian vật lý tương ứng.",
-    "location": {
-      "page_no": 15,
-      "block_type": "text",
-      "section_title": "8.2.1 Phân tích quy trình vận hành"
-    },
-    "retrieval_score": 0.3357
-  },
-  {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
-    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
-    "criterion_code": "CRIT-10",
-    "coverage": {
-      "criterion_code": "CRIT-10",
-      "evidence_count": 10,
-      "scoring_method": "geval",
-      "synthesized_length": 4525
-    },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "e7bbb29e-8149-4b7c-a186-d72b7c94d11a",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "c5646823-dd4f-48ec-8f27-c54bbffdbdd7",
     "source_type": "submission_block",
     "text_snapshot": "Nhóm chịu trách nhiệm hoàn toàn về nội dung đã nộp, đảm bảo hiểu rõ và làm chủ các phần có sự hỗ trợ từ AI. Việc sử dụng AI chỉ mang tính chất tham khảo và hỗ trợ, không thay thế cho năng lực phân tích, sáng tạo và đóng góp cá nhân của các thành viên trong nhóm.",
     "location": {
@@ -1785,7 +1659,7 @@
     "retrieval_score": 0.3357
   },
   {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
     "criterion_code": "CRIT-10",
     "coverage": {
@@ -1794,8 +1668,29 @@
       "scoring_method": "geval",
       "synthesized_length": 4525
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "3d0886d5-05ed-42bb-8c02-adc8cb4de39a",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "2ed67c1c-a0fc-4f6c-b396-214be6004372",
+    "source_type": "submission_block",
+    "text_snapshot": "Những hạn chế phổ biến bao gồm: khó kiểm soát số lượng ghế trống theo thời gian thực, dễ xảy ra trùng lịch chiếu, báo cáo doanh thu chậm và thiếu dữ liệu hỗ trợ ra quyết định. Điều này không chỉ làm giảm hiệu quả vận hành mà còn ảnh hưởng tiêu cực đến trải nghiệm khách hàng.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+    },
+    "retrieval_score": 0.35
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "0a451449-1073-46ac-9086-87304c8cb0e4",
     "source_type": "submission_block",
     "text_snapshot": "Xây dựng một hệ thống quản lý rập chiếu phim ổn định, bảo mật, dễ sử dụng và có khả năng mở rộng, thay thế hoàn toàn các quy trình thủ công truyền thống.",
     "location": {
@@ -1806,7 +1701,7 @@
     "retrieval_score": 0.3214
   },
   {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
     "criterion_code": "CRIT-10",
     "coverage": {
@@ -1815,19 +1710,19 @@
       "scoring_method": "geval",
       "synthesized_length": 4525
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "fe8076a3-1236-446a-809e-d9108ad1ff4e",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "1abf8c5f-067c-4142-a1ee-b31fc33082d5",
     "source_type": "submission_block",
-    "text_snapshot": "Hệ thống cung cấp RESTful API với base URL: /api/v1. Tất cả các endpoint yêu cầu xác thực qua JWT, ngoại trừ các endpoint công khai như /auth/login và /auth/register. Tài liệu API chỉ tiết được công bố tại Swagger UI theo mẫu {endpoint}/swagger-ui/index.html.",
+    "text_snapshot": "Đồng bộ hóa hạ tầng: Quy trình quản lý phụ thuộc vào cấu trúc phòng chiếu và sơ đồ ghế đã được thiết lập sẵn, bảo đảm mọi suất chiếu đều có không gian vật lý tương ứng.",
     "location": {
-      "page_no": 22,
+      "page_no": 15,
       "block_type": "text",
-      "section_title": "9.3.2 Các nhóm API chính"
+      "section_title": "8.2.1 Phân tích quy trình vận hành"
     },
-    "retrieval_score": 0.3071
+    "retrieval_score": 0.3357
   },
   {
-    "pack_id": "bf25c2c7-8d08-4d6a-b8ab-88a9d6d9a920",
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
     "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
     "criterion_code": "CRIT-10",
     "coverage": {
@@ -1836,14 +1731,119 @@
       "scoring_method": "geval",
       "synthesized_length": 4525
     },
-    "created_at": "2026-11-04 09:30:21.713980+00:00",
-    "item_id": "9a675023-0654-484f-a5be-696f2321e2a2",
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "51c7bc5d-560c-4700-b5b2-39ac653b6e9b",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Thành viên</td><td>MSSV</td><td>Nhiệm vụ chính</td></tr><tr><td>Nguyễn Văn Bảo</td><td>2433037</td><td>Triển khai Backend API, Thiết kế Database, Thiết kế giao diện Dashboard, Mockup FE/API.</td></tr><tr><td>Nguyễn Vũ Mai Anh</td><td>2310133</td><td>Thiết kế Database, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr><tr><td>Mai Trịnh Thiên Ân</td><td>2310182</td><td>Thiết kế giao diện Customer, Mockup FE theo figma Dashboard, Mockup API Dashboard.</td></tr></table>",
+    "location": {
+      "page_no": 32,
+      "block_type": "table",
+      "section_title": "12.1 Phân công nhiệm vụ"
+    },
+    "retrieval_score": 0.3929
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "559b3846-0188-4f9f-a174-0402c2c2b5b8",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nhóm API</td><td>Mô tả</td></tr><tr><td>/auth</td><td>Đăng ký, đăng nhập (Local &amp; Google), làm mới token (Refresh Token), đăng xuất và lấy thông tin tài khoản đang đăng nhập.</td></tr><tr><td>/movies</td><td>Quản lý phim (CRUD), tìm kiếm, lọc theo thể loại, danh sách phim đang chiếu/sắp chiếu.</td></tr><tr><td>/showtimes</td><td>Quản lý suất chiếu, lịch chiếu theo phim hoặc chi nhánh, xem sơ đồ ghế và trạng thái đặt chỗ của suất chiếu.</td></tr><tr><td>/orders</td><td>Quy trình đặt vẻ, tạo đơn hàng, quản lý và cấp nhất trạng thái đơn hàng (Booking flow).</td></tr><tr><td>/branches</td><td>Quản lý danh sách các chi nhánh rạp phim trong hệ thống.</td></tr><tr><td>/rooms</td><td>Quản lý các phòng chiếu (Screen Room) và cấu hình loại phòng.</td></tr><tr><td>/seats</td><td>Qu...",
+    "location": {
+      "page_no": 23,
+      "block_type": "table",
+      "section_title": "9.3.2 Các nhóm API chính"
+    },
+    "retrieval_score": 0.5643
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "0ac6568e-728c-463e-93b8-8db8efcc991a",
+    "source_type": "submission_block",
+    "text_snapshot": "<table><tr><td>Nghiệp vụ</td><td>Quy tắc và Điều kiện áp dụng</td></tr><tr><td>Độ tuổi xem phim</td><td>Hệ thống bắt buộc hiển thị cảnh báo và yêu cầu xác nhận độ tuổi đối với các phim gắn nhân T13, T16, T18. Nhân viên sẽ kiểm tra CCCD khi soát vé.</td></tr><tr><td>Hủy vé và Hoàn tiền</td><td>Khách hàng chỉ được phép hủy vé trước giờ chiếu ít nhất 60 phút. Tiền sẽ được hoàn lại dưới dạng điểm thành viên hoặc hoàn về tài khoản gốc tùy chính sách rạp.</td></tr><tr><td>Tích lũy điểm</td><td>Điểm thành viên được tính dựa trên tổng giá trị hóa đơn (sau khi trừ khuyến mãi). Tỷ lệ tích điểm mặc định là 5% cho khách hàng thường và 10% cho khách hàng VIP.</td></tr><tr><td>Xác thực vé (Check-in)</td><td>Mỗi vé tương ứng với một mã QR duy nhất. Sau khi mã QR đã được nhân viên quét xác nhận vào phòng,...",
+    "location": {
+      "page_no": 14,
+      "block_type": "table",
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)"
+    },
+    "retrieval_score": 0.4786
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "5a2adaaf-00dc-47b8-804f-7674550d2f42",
+    "source_type": "submission_block",
+    "text_snapshot": "Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử dụng các phần mềm rời rạc, thiếu tính đồng bộ.",
+    "location": {
+      "page_no": 4,
+      "block_type": "text",
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài"
+    },
+    "retrieval_score": 0.35
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "d4fc9239-98f2-4675-a226-5ed94bcb24c0",
     "source_type": "submission_block",
     "text_snapshot": "AI được dùng để gợi ý ý tưởng, tham khảo tài liệu, hỗ trợ viết nội dung báo cáo, và kiểm tra ngữ pháp/ngôn ngữ.",
     "location": {
       "page_no": 34,
       "block_type": "text",
       "section_title": "14.1 Mục đích sử dụng"
+    },
+    "retrieval_score": 0.3071
+  },
+  {
+    "pack_id": "e0f3ab2b-e4ff-41a2-adbe-e6ff960933ab",
+    "rubric_criterion_id": "00000000-0000-4000-8000-000000000020",
+    "criterion_code": "CRIT-10",
+    "coverage": {
+      "criterion_code": "CRIT-10",
+      "evidence_count": 10,
+      "scoring_method": "geval",
+      "synthesized_length": 4525
+    },
+    "created_at": "2026-11-05 10:02:43.575160+00:00",
+    "item_id": "eaa3440b-a6d9-4630-aafb-bb5dec9c287c",
+    "source_type": "submission_block",
+    "text_snapshot": "Hệ thống cung cấp RESTful API với base URL: /api/v1. Tất cả các endpoint yêu cầu xác thực qua JWT, ngoại trừ các endpoint công khai như /auth/login và /auth/register. Tài liệu API chỉ tiết được công bố tại Swagger UI theo mẫu {endpoint}/swagger-ui/index.html.",
+    "location": {
+      "page_no": 22,
+      "block_type": "text",
+      "section_title": "9.3.2 Các nhóm API chính"
     },
     "retrieval_score": 0.3071
   }

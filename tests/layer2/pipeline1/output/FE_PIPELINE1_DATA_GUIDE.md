@@ -754,6 +754,10 @@ export interface Pipeline1ResultResponse {
   mean_variance: number;
   requires_human_review: boolean;
   executive_summary: string;
+  model_version?: string;       // Model AI ("qwen2.5:7b")
+  started_at?: string;          // ISO datetime bắt đầu chạy
+  finished_at?: string;         // ISO datetime hoàn tất
+  duration_seconds?: number;    // Thời gian chạy (giây, ví dụ 127.23 hoặc 361.36)
   criteria_results: CriterionEvaluation[];
 }
 ```

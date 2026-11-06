@@ -15,15 +15,15 @@
       {
         "atom_id": "atom-1",
         "verdict": "SUPPORT",
-        "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm.",
+        "rationale": "Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai, do đó cung cấp cơ sở cho các giai đoạn này.",
         "confidence": 0.9,
         "supporting_evidence_ids": [
-          "a2179d66-f7f3-4f31-a22a-ea2fc8fa46b8"
+          "0491434b-ea16-4d77-9fba-496ff0252409"
         ],
         "contradicting_evidence_ids": []
       }
     ],
-    "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến việc sử dụng các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai như là một cơ sở cho quá trình phát triển phần mềm."
+    "rationale": "atom-1: Sách chuyên khảo 'Software engineering' của Ian Sommerville đề cập đến các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai, do đó cung cấp cơ sở cho các giai đoạn này."
   },
   {
     "claim_id": "bc55cc5a-2c54-4684-9727-942a7476f39a",
@@ -41,13 +41,13 @@
       {
         "atom_id": "atom-1",
         "verdict": "NEI",
-        "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID.",
+        "rationale": "Tài liệu cung cấp thông tin về nguồn tài liệu chính thức tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hay ACID properties.",
         "confidence": 0.7,
         "supporting_evidence_ids": [],
         "contradicting_evidence_ids": []
       }
     ],
-    "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu tham khảo kỹ thuật tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hoặc tính chất ACID."
+    "rationale": "atom-1: Tài liệu cung cấp thông tin về nguồn tài liệu chính thức tại redis.io nhưng không đề cập đến việc sử dụng RDBMS hay ACID properties."
   },
   {
     "claim_id": "c239f03b-ac07-44d7-8ed6-47906d606f40",
@@ -65,15 +65,15 @@
       {
         "atom_id": "atom-1",
         "verdict": "SUPPORT",
-        "rationale": "Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
+        "rationale": "Spring Boot được mô tả trong bằng chứng là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot.",
         "confidence": 0.9,
         "supporting_evidence_ids": [
-          "70dba021-d0ee-489c-9d74-977de1414fb3"
+          "de940742-d9f3-4847-9371-4f595c55bca7"
         ],
         "contradicting_evidence_ids": []
       }
     ],
-    "rationale": "atom-1: Spring Boot được mô tả là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot."
+    "rationale": "atom-1: Spring Boot được mô tả trong bằng chứng là một công cụ tăng cường hiệu quả phát triển cho nhà phát triển bằng cách loại bỏ nhu cầu về mã mẫu lớn liên quan đến việc xây dựng một ứng dụng Spring. Điều này hỗ trợ tuyên bố rằng backend được triển khai sử dụng Spring Boot."
   },
   {
     "claim_id": "c4b5e1e1-0c5f-470a-8b77-ddad60634eb2",
@@ -91,13 +91,13 @@
       {
         "atom_id": "atom-1",
         "verdict": "NEI",
-        "rationale": "Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes.",
-        "confidence": 0.5,
+        "rationale": "Giá trị cung cấp trong đoạn trích không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes. Do đó, không có đủ thông tin để xác nhận hoặc phủ định tuyên bố.",
+        "confidence": 0.7,
         "supporting_evidence_ids": [],
         "contradicting_evidence_ids": []
       }
     ],
-    "rationale": "atom-1: Tài liệu cung cấp thông tin về các container và VMs, nhưng không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes."
+    "rationale": "atom-1: Giá trị cung cấp trong đoạn trích không đề cập đến việc triển khai quy mô ngang sử dụng Docker và Kubernetes. Do đó, không có đủ thông tin để xác nhận hoặc phủ định tuyên bố."
   },
   {
     "claim_id": "eb05ec52-3400-4cf5-ad7c-a561b0033c50",
@@ -118,7 +118,7 @@
         "rationale": "Bằng chứng đề cập đến React.js là thư viện cho giao diện người dùng web và bản địa, và được sử dụng để xây dựng giao diện người dùng từ các mảnh riêng lẻ gọi là component được viết bằng JavaScript. Điều này hỗ trợ tuyên bố rằng frontend technology stack bao gồm React.js / Next.js (TypeScript).",
         "confidence": 0.9,
         "supporting_evidence_ids": [
-          "e0932125-16b3-4b02-a00a-c499757e70a6"
+          "e9060188-b9ad-4d83-816d-c2c66a43981f"
         ],
         "contradicting_evidence_ids": []
       }
