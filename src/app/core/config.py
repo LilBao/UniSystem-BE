@@ -81,13 +81,13 @@ class Settings(BaseSettings):
     reference_resolver_concurrency: int = 4
     reference_resolver_version: str = "crossref-1"
 
+    auth_service_url: str = "http://localhost:8001"
+    auth_service_timeout_seconds: float = 5.0
+    auth_verify_remote: bool = False
+    auth_enforced: bool = False
     jwt_secret_key: str = "unisystem-dev-jwt-secret-key-change-in-production-32b"
     jwt_algorithm: Literal["HS256", "HS384", "HS512"] = "HS256"
-    jwt_access_token_expire_minutes: int = 60
-    jwt_refresh_token_expire_days: int = 7
     jwt_issuer: str = "unisystem-api"
-    password_bcrypt_rounds: int = 12
-    auth_enforced: bool = False
 
     @model_validator(mode="after")
     def validate_processing_limits(self) -> "Settings":
@@ -127,9 +127,7 @@ class Settings(BaseSettings):
             "reference_resolver_match_threshold",
             "reference_resolver_margin_threshold",
             "reference_resolver_concurrency",
-            "jwt_access_token_expire_minutes",
-            "jwt_refresh_token_expire_days",
-            "password_bcrypt_rounds",
+            "auth_service_timeout_seconds",
         ):
             value = float(getattr(self, name))
             if not 0 < value < float("inf"):
@@ -140,8 +138,6 @@ class Settings(BaseSettings):
             raise ValueError("reference_resolver_margin_threshold must be at most 1")
         if self.citation_judge_confidence_threshold > 1:
             raise ValueError("citation_judge_confidence_threshold must be at most 1")
-        if not 4 <= self.password_bcrypt_rounds <= 31:
-            raise ValueError("password_bcrypt_rounds must be between 4 and 31")
         if len(self.jwt_secret_key.strip()) < 16:
             raise ValueError("jwt_secret_key must be at least 16 characters long")
         return self

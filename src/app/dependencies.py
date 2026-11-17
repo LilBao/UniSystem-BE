@@ -1,13 +1,13 @@
 from collections.abc import Awaitable, Callable
 from functools import lru_cache
 from typing import Annotated
-from uuid import UUID
 
 from fastapi import Depends
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.adapters.archive import SafeZipExtractor
+from app.adapters.auth_client import AuthClientAdapter
 from app.adapters.bm25_retriever import BM25Retriever
 from app.adapters.claim_llm import ClaimLLMAdapter
 from app.adapters.colab_parser import ColabParserAdapter
@@ -18,31 +18,30 @@ from app.adapters.llm_code_judge import LLMCodeConsistencyJudge
 from app.adapters.local_parser import LocalParserAdapter
 from app.adapters.open_access import OpenAccessAdapter
 from app.adapters.parser import PaddleParserAdapter
-from app.core.authorization import (
-    AuthenticatedUser,
-    GlobalRole,
-    Permission,
-    TokenType,
-    decode_token,
-    resolve_effective_permissions,
-)
 from app.core.config import get_settings
 from app.core.database import get_session
 from app.core.error_codes import ErrorCode
 from app.core.exceptions import AppError
+from app.core.security import AuthenticatedUser, GlobalRole, Permission
 from app.repositories.artifact_repository import ArtifactRepository, GraphArtifactWriter
-from app.repositories.auth_repository import AuthRepository
 from app.repositories.cloudinary_repository import CloudinaryRepository
 from app.repositories.code_repository import CodeRepository
+from app.repositories.course_repository import CourseRepository
 from app.repositories.document_repository import DocumentRepository
+from app.repositories.group_repository import GroupRepository
 from app.repositories.p2_repository import P2Repository
 from app.repositories.p3_repository import P3Repository
 from app.repositories.pipeline_repository import PipelineRepository
+from app.repositories.project_repository import ProjectRepository
 from app.repositories.reference_repository import ReferenceRepository
 from app.repositories.submission_repository import SubmissionRepository
-from app.services.auth.auth_service import AuthService
+from app.repositories.user_repository import UserRepository
+from app.services.common.course_service import CourseService
 from app.services.common.file_upload_service import FileUploadService
+from app.services.common.group_service import GroupService
+from app.services.common.project_service import ProjectService
 from app.services.common.submission_service import SubmissionService
+from app.services.common.user_service import UserService
 from app.services.layer1.claim_extraction_service import ClaimExtractionService
 from app.services.layer1.layer1_service import Layer1Service
 from app.services.layer1.reference_extraction_service import ReferenceExtractionService
@@ -79,6 +78,30 @@ def get_submission_service(
     session: Annotated[AsyncSession, Depends(get_session)],
 ) -> SubmissionService:
     return SubmissionService(SubmissionRepository(session))
+
+
+def get_user_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> UserService:
+    return UserService(UserRepository(session))
+
+
+def get_course_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> CourseService:
+    return CourseService(CourseRepository(session))
+
+
+def get_project_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> ProjectService:
+    return ProjectService(ProjectRepository(session))
+
+
+def get_group_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> GroupService:
+    return GroupService(GroupRepository(session))
 
 
 def get_layer1_service(
@@ -178,16 +201,13 @@ def get_pipeline3_service(
 bearer_scheme = HTTPBearer(auto_error=False, scheme_name="BearerAuth")
 
 
-def get_auth_service(
-    session: Annotated[AsyncSession, Depends(get_session)],
-) -> AuthService:
-    settings = get_settings()
-    return AuthService(AuthRepository(session), settings)
+def get_auth_client() -> AuthClientAdapter:
+    return AuthClientAdapter(get_settings())
 
 
 async def get_current_user(
     credentials: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)],
-    auth_service: Annotated[AuthService, Depends(get_auth_service)],
+    auth_client: Annotated[AuthClientAdapter, Depends(get_auth_client)],
 ) -> AuthenticatedUser:
     if (
         credentials is None
@@ -195,11 +215,12 @@ async def get_current_user(
         or not credentials.credentials.strip()
     ):
         raise AppError(ErrorCode.UNAUTHORIZED)
-    return await auth_service.authenticate_access_token(credentials.credentials.strip())
+    return await auth_client.verify_token(credentials.credentials.strip())
 
 
 async def get_optional_current_user(
     credentials: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer_scheme)],
+    auth_client: Annotated[AuthClientAdapter, Depends(get_auth_client)],
 ) -> AuthenticatedUser | None:
     settings = get_settings()
     if credentials is None:
@@ -208,21 +229,7 @@ async def get_optional_current_user(
         return None
     if credentials.scheme.lower() != "bearer" or not credentials.credentials.strip():
         raise AppError(ErrorCode.UNAUTHORIZED, "Invalid authorization header")
-    claims = decode_token(
-        credentials.credentials.strip(),
-        settings,
-        expected_type=TokenType.ACCESS,
-    )
-    return AuthenticatedUser(
-        id=claims.sub,
-        email=claims.email,
-        display_name=claims.display_name,
-        global_role=claims.global_role,
-        is_active=True,
-        permissions=frozenset(claims.permissions)
-        or resolve_effective_permissions(claims.global_role),
-        token_jti=claims.jti,
-    )
+    return await auth_client.verify_token(credentials.credentials.strip())
 
 
 def require_global_roles(
@@ -254,62 +261,6 @@ def require_permissions(
                     ErrorCode.FORBIDDEN,
                     f"Missing required permission: {perm.value}",
                 )
-        return current_user
-
-    return _dependency
-
-
-def require_course_permission(
-    permission: Permission,
-) -> Callable[..., Awaitable[AuthenticatedUser]]:
-    async def _dependency(
-        course_id: UUID,
-        current_user: Annotated[AuthenticatedUser, Depends(get_current_user)],
-        auth_service: Annotated[AuthService, Depends(get_auth_service)],
-    ) -> AuthenticatedUser:
-        await auth_service.enforce_permission(
-            current_user,
-            permission,
-            course_id=course_id,
-        )
-        return current_user
-
-    return _dependency
-
-
-def require_group_permission(
-    permission: Permission,
-) -> Callable[..., Awaitable[AuthenticatedUser]]:
-    async def _dependency(
-        project_id: UUID,
-        group_id: UUID,
-        current_user: Annotated[AuthenticatedUser, Depends(get_current_user)],
-        auth_service: Annotated[AuthService, Depends(get_auth_service)],
-    ) -> AuthenticatedUser:
-        await auth_service.enforce_permission(
-            current_user,
-            permission,
-            project_id=project_id,
-            group_id=group_id,
-        )
-        return current_user
-
-    return _dependency
-
-
-def require_submission_permission(
-    permission: Permission,
-) -> Callable[..., Awaitable[AuthenticatedUser]]:
-    async def _dependency(
-        submission_id: UUID,
-        current_user: Annotated[AuthenticatedUser, Depends(get_current_user)],
-        auth_service: Annotated[AuthService, Depends(get_auth_service)],
-    ) -> AuthenticatedUser:
-        await auth_service.enforce_permission(
-            current_user,
-            permission,
-            submission_id=submission_id,
-        )
         return current_user
 
     return _dependency

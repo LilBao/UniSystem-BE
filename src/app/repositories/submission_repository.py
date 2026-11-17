@@ -1,10 +1,11 @@
 from typing import Any, cast
 from uuid import UUID
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.models.academic_model import GroupMember, Project, RubricVersion
+from app.models.academic_model import GroupMember, Project, ProjectGroup, RubricVersion
+from app.models.pipeline_model import PipelineRun
 from app.models.submission_model import Artifact, Submission
 
 
@@ -98,3 +99,98 @@ class SubmissionRepository:
             return
         submission.status = new_status
         await self.session.flush()
+
+    async def get_project(self, project_id: UUID) -> Project | None:
+        return await self.session.get(Project, project_id)
+
+    async def get_group(self, group_id: UUID) -> ProjectGroup | None:
+        return await self.session.get(ProjectGroup, group_id)
+
+    async def check_rubric_belongs_to_project_and_published(
+        self, rubric_version_id: UUID, project_id: UUID
+    ) -> bool:
+        statement = select(RubricVersion.id).where(
+            RubricVersion.id == rubric_version_id,
+            RubricVersion.project_id == project_id,
+            RubricVersion.status == "published",
+        )
+        return await self.session.scalar(statement) is not None
+
+    async def get_next_attempt_no(self, project_id: UUID, group_id: UUID) -> int:
+        # Lock group row to serialize concurrent resubmission attempts
+        group_lock_stmt = (
+            select(ProjectGroup.id)
+            .where(ProjectGroup.id == group_id)
+            .with_for_update()
+        )
+        await self.session.scalar(group_lock_stmt)
+
+        max_stmt = select(func.coalesce(func.max(Submission.attempt_no), 0)).where(
+            Submission.project_id == project_id,
+            Submission.group_id == group_id,
+        )
+        current_max = int((await self.session.scalar(max_stmt)) or 0)
+        return current_max + 1
+
+    async def list_by_project(
+        self,
+        project_id: UUID,
+        *,
+        group_id: UUID | None = None,
+        status: str | None = None,
+        limit: int = 50,
+        offset: int = 0,
+    ) -> tuple[list[Submission], int]:
+        count_stmt = (
+            select(func.count())
+            .select_from(Submission)
+            .where(Submission.project_id == project_id)
+        )
+        list_stmt = (
+            select(Submission)
+            .where(Submission.project_id == project_id)
+            .order_by(Submission.submitted_at.desc(), Submission.attempt_no.desc())
+            .limit(limit)
+            .offset(offset)
+        )
+        if group_id is not None:
+            count_stmt = count_stmt.where(Submission.group_id == group_id)
+            list_stmt = list_stmt.where(Submission.group_id == group_id)
+        if status is not None:
+            count_stmt = count_stmt.where(Submission.status == status)
+            list_stmt = list_stmt.where(Submission.status == status)
+
+        total = int((await self.session.scalar(count_stmt)) or 0)
+        items = list((await self.session.scalars(list_stmt)).all())
+        return items, total
+
+    async def list_by_group(
+        self,
+        group_id: UUID,
+        *,
+        limit: int = 50,
+        offset: int = 0,
+    ) -> tuple[list[Submission], int]:
+        count_stmt = (
+            select(func.count())
+            .select_from(Submission)
+            .where(Submission.group_id == group_id)
+        )
+        list_stmt = (
+            select(Submission)
+            .where(Submission.group_id == group_id)
+            .order_by(Submission.attempt_no.desc(), Submission.submitted_at.desc())
+            .limit(limit)
+            .offset(offset)
+        )
+        total = int((await self.session.scalar(count_stmt)) or 0)
+        items = list((await self.session.scalars(list_stmt)).all())
+        return items, total
+
+    async def list_pipeline_runs(self, submission_id: UUID) -> list[PipelineRun]:
+        statement = (
+            select(PipelineRun)
+            .where(PipelineRun.submission_id == submission_id)
+            .order_by(PipelineRun.created_at.desc())
+        )
+        return list((await self.session.scalars(statement)).all())

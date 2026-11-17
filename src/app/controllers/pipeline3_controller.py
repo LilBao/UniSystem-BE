@@ -3,7 +3,8 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends, Query
 
-from app.dependencies import get_pipeline3_service
+from app.core.security import AuthenticatedUser
+from app.dependencies import get_optional_current_user, get_pipeline3_service
 from app.schemas.p3_schema import VisualGraphResponse
 from app.schemas.pipeline_schema import PipelineRunResponse
 from app.services.layer2.pipeline3.pipeline3_service import Pipeline3Service
@@ -15,6 +16,10 @@ router = APIRouter(prefix="/api/v1/submissions", tags=["Pipeline 3"])
 async def run_pipeline3(
     submission_id: UUID,
     service: Annotated[Pipeline3Service, Depends(get_pipeline3_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
 ) -> PipelineRunResponse:
     """Kích hoạt Pipeline 3: Code-Report Consistency Verification."""
     return await service.run(submission_id)
@@ -24,6 +29,10 @@ async def run_pipeline3(
 async def get_pipeline3_graph(
     submission_id: UUID,
     service: Annotated[Pipeline3Service, Depends(get_pipeline3_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
     filter_mode: Annotated[
         Literal["all", "mismatches_only", "important_only"],
         Query(alias="filter"),
