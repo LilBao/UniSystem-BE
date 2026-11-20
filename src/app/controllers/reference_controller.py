@@ -3,7 +3,9 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends
 
+from app.core.security import AuthenticatedUser
 from app.dependencies import (
+    get_optional_current_user,
     get_reference_resolution_service,
 )
 from app.services.layer2.pipeline2.reference_resolution_service import (
@@ -23,5 +25,9 @@ async def resolve_references(
         ReferenceResolutionService,
         Depends(get_reference_resolution_service),
     ],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
 ) -> dict[str, int]:
     return await service.resolve_submission(submission_id)

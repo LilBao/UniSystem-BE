@@ -112,13 +112,13 @@ class Settings(BaseSettings):
         return self.academic_contact_email or self.crossref_mailto
     reference_resolver_version: str = "crossref-1"
 
+    auth_service_url: str = "http://localhost:8001"
+    auth_service_timeout_seconds: float = 5.0
+    auth_verify_remote: bool = False
+    auth_enforced: bool = False
     jwt_secret_key: str = "unisystem-dev-jwt-secret-key-change-in-production-32b"
     jwt_algorithm: Literal["HS256", "HS384", "HS512"] = "HS256"
-    jwt_access_token_expire_minutes: int = 60
-    jwt_refresh_token_expire_days: int = 7
     jwt_issuer: str = "unisystem-api"
-    password_bcrypt_rounds: int = 12
-    auth_enforced: bool = False
 
     @model_validator(mode="after")
     def validate_processing_limits(self) -> "Settings":

@@ -26,183 +26,67 @@ _IDEMPOTENT_MIGRATION_STATEMENTS: tuple[str, ...] = (
     CREATE INDEX IF NOT EXISTS idx_submission_references_resolution
     ON submission_references (submission_id, resolver_status)
     """,
-    """
-    ALTER TABLE users
-    ADD COLUMN IF NOT EXISTS password_hash text
-    """,
-    """
-    ALTER TABLE users
-    DROP CONSTRAINT IF EXISTS users_global_role_check,
-    DROP CONSTRAINT IF EXISTS ck_users_global_role
-    """,
-    """
-    ALTER TABLE users
-    ADD CONSTRAINT ck_users_global_role
-    CHECK (global_role IN ('user', 'student', 'instructor', 'admin'))
-    """,
-    """
-    CREATE UNIQUE INDEX IF NOT EXISTS uq_users_normalized_email
-    ON users (lower(email))
-    """,
 )
 
 _LOCAL_SEED_STATEMENTS: tuple[str, ...] = (
     """
-    INSERT INTO users (id, email, display_name, password_hash, global_role, is_active)
-    VALUES
-        (
-            '00000000-0000-4000-8000-000000000001',
-            'local-test@example.test',
-            'Nguyễn Văn A (Student Leader)',
-            '$2b$12$R3oRLA8UNdVlYdHGDAwOiuznu56cLqUtBGhqAdVQZ9exgFketyCh.',
-            'student',
-            true
-        ),
-        (
-            '00000000-0000-4000-8000-000000000010',
-            'admin@example.test',
-            'System Administrator',
-            '$2b$12$R3oRLA8UNdVlYdHGDAwOiuznu56cLqUtBGhqAdVQZ9exgFketyCh.',
-            'admin',
-            true
-        ),
-        (
-            '00000000-0000-4000-8000-000000000011',
-            'instructor@example.test',
-            'TS. Trần Văn Giảng Viên',
-            '$2b$12$R3oRLA8UNdVlYdHGDAwOiuznu56cLqUtBGhqAdVQZ9exgFketyCh.',
-            'instructor',
-            true
-        ),
-        (
-            '00000000-0000-4000-8000-000000000012',
-            'ta@example.test',
-            'Lê Thị Trợ Giảng (TA)',
-            '$2b$12$R3oRLA8UNdVlYdHGDAwOiuznu56cLqUtBGhqAdVQZ9exgFketyCh.',
-            'user',
-            true
-        ),
-        (
-            '00000000-0000-4000-8000-000000000013',
-            'student2@example.test',
-            'Phạm Minh B (Student Member)',
-            '$2b$12$R3oRLA8UNdVlYdHGDAwOiuznu56cLqUtBGhqAdVQZ9exgFketyCh.',
-            'student',
-            true
-        )
-    ON CONFLICT (id) DO UPDATE
-    SET
-        password_hash = COALESCE(users.password_hash, EXCLUDED.password_hash),
-        global_role = EXCLUDED.global_role,
-        is_active = true
+    INSERT INTO users (id, email, display_name)
+    VALUES (
+        '00000000-0000-4000-8000-000000000001',
+        'local-test@example.test',
+        'Local Test'
+    )
+    ON CONFLICT DO NOTHING
     """,
     """
-    INSERT INTO courses (id, code, name, term, status, created_by)
+    INSERT INTO courses (id, code, name, term, created_by)
     VALUES (
         '00000000-0000-4000-8000-000000000002',
         'DACN-LOCAL',
-        'Đồ án chuyên ngành Công nghệ phần mềm',
+        'Local course',
         'HK261',
-        'active',
-        '00000000-0000-4000-8000-000000000011'
+        '00000000-0000-4000-8000-000000000001'
     )
-    ON CONFLICT (id) DO NOTHING
+    ON CONFLICT DO NOTHING
     """,
     """
     INSERT INTO course_memberships (course_id, user_id, role)
-    VALUES
-        (
-            '00000000-0000-4000-8000-000000000002',
-            '00000000-0000-4000-8000-000000000011',
-            'instructor'
-        ),
-        (
-            '00000000-0000-4000-8000-000000000002',
-            '00000000-0000-4000-8000-000000000012',
-            'ta'
-        ),
-        (
-            '00000000-0000-4000-8000-000000000002',
-            '00000000-0000-4000-8000-000000000001',
-            'student'
-        ),
-        (
-            '00000000-0000-4000-8000-000000000002',
-            '00000000-0000-4000-8000-000000000013',
-            'student'
-        )
-    ON CONFLICT (course_id, user_id) DO NOTHING
+    VALUES (
+        '00000000-0000-4000-8000-000000000002',
+        '00000000-0000-4000-8000-000000000001',
+        'student'
+    )
+    ON CONFLICT DO NOTHING
     """,
     """
-    INSERT INTO course_memberships (course_id, user_id, role)
-    SELECT '00000000-0000-4000-8000-000000000002', u.id, 'student'
-    FROM users u
-    WHERE u.global_role IN ('user', 'student')
-    ON CONFLICT (course_id, user_id) DO NOTHING
-    """,
-    """
-    INSERT INTO projects (id, course_id, title, description, max_score, status, created_by)
+    INSERT INTO projects (id, course_id, title, status, created_by)
     VALUES (
         '00000000-0000-4000-8000-000000000003',
         '00000000-0000-4000-8000-000000000002',
-        'Local project - Hệ thống tự động đánh giá đồ án',
-        'Đồ án chuyên ngành: Xây dựng pipeline tự động thẩm định báo cáo PDF và đối soát mã nguồn.',
-        10.000,
+        'Local project',
         'open',
-        '00000000-0000-4000-8000-000000000011'
+        '00000000-0000-4000-8000-000000000001'
     )
     ON CONFLICT (id) DO UPDATE
     SET status = 'open'
     """,
     """
-    INSERT INTO project_groups (id, project_id, name, status)
-    VALUES
-        (
-            '00000000-0000-4000-8000-000000000004',
-            '00000000-0000-4000-8000-000000000003',
-            'Local group',
-            'active'
-        ),
-        (
-            '00000000-0000-4000-8000-000000000006',
-            '00000000-0000-4000-8000-000000000003',
-            'Group 02 - Capstone Team',
-            'active'
-        )
-    ON CONFLICT (id) DO NOTHING
-    """,
-    """
-    INSERT INTO group_members (group_id, project_id, user_id, role)
-    VALUES
-        (
-            '00000000-0000-4000-8000-000000000004',
-            '00000000-0000-4000-8000-000000000003',
-            '00000000-0000-4000-8000-000000000001',
-            'leader'
-        ),
-        (
-            '00000000-0000-4000-8000-000000000004',
-            '00000000-0000-4000-8000-000000000003',
-            '00000000-0000-4000-8000-000000000013',
-            'member'
-        )
-    ON CONFLICT (project_id, user_id) DO NOTHING
-    """,
-    """
-    INSERT INTO group_members (group_id, project_id, user_id, role)
-    SELECT
+    INSERT INTO project_groups (id, project_id, name)
+    VALUES (
         '00000000-0000-4000-8000-000000000004',
         '00000000-0000-4000-8000-000000000003',
-        u.id,
-        'member'
-    FROM users u
-    WHERE u.global_role IN ('user', 'student')
-      AND u.id NOT IN (
-          '00000000-0000-4000-8000-000000000010',
-          '00000000-0000-4000-8000-000000000011',
-          '00000000-0000-4000-8000-000000000012'
-      )
-    ON CONFLICT (project_id, user_id) DO NOTHING
+        'Local group'
+    )
+    ON CONFLICT DO NOTHING
+    """,
+    """
+    INSERT INTO group_members (group_id, project_id, user_id)
+    VALUES (
+        '00000000-0000-4000-8000-000000000004',
+        '00000000-0000-4000-8000-000000000003',
+        '00000000-0000-4000-8000-000000000001'
+    )
+    ON CONFLICT DO NOTHING
     """,
     """
     INSERT INTO rubric_versions (
@@ -243,7 +127,7 @@ async def ensure_schema_migrations() -> None:
                     await conn.execute(text(statement))
         logger.info(
             "Database incremental migrations and local seed data verified "
-            "(002_ref_resolution, 003_auth_and_rbac, seed_local)."
+            "(002_ref_resolution, seed_local)."
         )
     except Exception as exc:
         logger.warning("Could not auto-apply incremental database migrations on startup: %s", exc)

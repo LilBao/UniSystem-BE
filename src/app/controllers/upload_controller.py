@@ -3,7 +3,8 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends, File, Form, UploadFile, status
 
-from app.dependencies import get_file_upload_service
+from app.core.security import AuthenticatedUser
+from app.dependencies import get_file_upload_service, get_optional_current_user
 from app.schemas.upload_schema import CloudinaryUploadResponse, UploadArtifactKind
 from app.services.common.file_upload_service import FileUploadService
 
@@ -20,5 +21,9 @@ async def upload_submission_file(
     kind: Annotated[UploadArtifactKind, Form()],
     file: Annotated[UploadFile, File()],
     service: Annotated[FileUploadService, Depends(get_file_upload_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
 ) -> CloudinaryUploadResponse:
     return await service.upload_submission_file(submission_id, kind, file)

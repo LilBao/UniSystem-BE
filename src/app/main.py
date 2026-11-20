@@ -2,16 +2,19 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
+from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
 from app.controllers.pipeline1_controller import router as pipeline1_router
-from app.controllers.auth_controller import router as auth_router
 from app.controllers.pipeline2_controller import router as pipeline2_router
 from app.controllers.pipeline3_controller import router as pipeline3_router
+from app.controllers.project_controller import router as project_router
 from app.controllers.reference_controller import router as reference_router
 from app.controllers.submission_controller import router as submission_router
+from app.controllers.submission_controller import scoped_router as submission_scoped_router
 from app.controllers.upload_controller import router as upload_router
+from app.controllers.user_controller import router as user_router
 from app.core.config import get_settings
 from app.core.database import ensure_schema_migrations
 from app.core.error_codes import ErrorCode, get_error
@@ -30,8 +33,12 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(title=get_settings().app_name, version="0.1.0", lifespan=lifespan)
-app.include_router(auth_router)
+app.include_router(user_router)
+app.include_router(course_router)
+app.include_router(project_router)
+app.include_router(group_router)
 app.include_router(submission_router)
+app.include_router(submission_scoped_router)
 app.include_router(upload_router)
 app.include_router(reference_router)
 app.include_router(pipeline1_router)
@@ -48,7 +55,7 @@ async def handle_validation_error(_: Request, exc: RequestValidationError) -> JS
             "errorCode": error.error_code,
             "code": ErrorCode.VALIDATION_ERROR.value,
             "message": error.message,
-            "details": exc.errors(),
+            "details": jsonable_encoder(exc.errors()),
         },
     )
 

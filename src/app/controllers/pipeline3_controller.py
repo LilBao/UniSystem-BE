@@ -15,6 +15,10 @@ router = APIRouter(prefix="/api/v1/submissions", tags=["Pipeline 3"])
 async def run_pipeline3(
     submission_id: UUID,
     service: Annotated[Pipeline3Service, Depends(get_pipeline3_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
 ) -> PipelineRunResponse:
     """Kích hoạt Pipeline 3: Code-Report Consistency Verification."""
     return await service.run(submission_id)
@@ -36,6 +40,10 @@ async def get_pipeline3_results(
 async def get_pipeline3_graph(
     submission_id: UUID,
     service: Annotated[Pipeline3Service, Depends(get_pipeline3_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
     filter_mode: Annotated[
         Literal["all", "mismatches_only", "important_only"],
         Query(alias="filter"),
