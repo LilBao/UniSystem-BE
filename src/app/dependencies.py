@@ -14,6 +14,7 @@ from app.adapters.claim_llm import ClaimLLMAdapter
 from app.adapters.colab_parser import ColabParserAdapter
 from app.adapters.crossref import CrossrefAdapter
 from app.adapters.graphify import GraphifyAdapter
+from app.adapters.llm_ai_signal_auditor import LLMAISignalAuditor
 from app.adapters.llm_citation_judge import LLMCitationJudge
 from app.adapters.llm_code_judge import LLMCodeConsistencyJudge
 from app.adapters.llm_rubric_evaluator import LLMRubricEvaluator
@@ -21,14 +22,6 @@ from app.adapters.local_parser import LocalParserAdapter
 from app.adapters.open_access import OpenAccessAdapter
 from app.adapters.parser import PaddleParserAdapter
 from app.adapters.web_reference_adapter import WebReferenceAdapter
-from app.core.authorization import (
-    AuthenticatedUser,
-    GlobalRole,
-    Permission,
-    TokenType,
-    decode_token,
-    resolve_effective_permissions,
-)
 from app.core.config import get_settings
 from app.core.database import get_session
 from app.core.error_codes import ErrorCode
@@ -43,15 +36,18 @@ from app.repositories.group_repository import GroupRepository
 from app.repositories.p1_repository import P1Repository
 from app.repositories.p2_repository import P2Repository
 from app.repositories.p3_repository import P3Repository
+from app.repositories.p4_repository import P4Repository
 from app.repositories.pipeline_repository import PipelineRepository
 from app.repositories.project_repository import ProjectRepository
 from app.repositories.reference_repository import ReferenceRepository
+from app.repositories.rubric_repository import RubricRepository
 from app.repositories.submission_repository import SubmissionRepository
 from app.repositories.user_repository import UserRepository
 from app.services.common.course_service import CourseService
 from app.services.common.file_upload_service import FileUploadService
 from app.services.common.group_service import GroupService
 from app.services.common.project_service import ProjectService
+from app.services.common.rubric_service import RubricService
 from app.services.common.submission_service import SubmissionService
 from app.services.common.user_service import UserService
 from app.services.layer1.claim_extraction_service import ClaimExtractionService
@@ -74,6 +70,8 @@ from app.services.layer2.pipeline3.pipeline3_service import Pipeline3Service
 from app.services.layer2.pipeline3.structural_consistency_service import (
     StructuralConsistencyService,
 )
+from app.services.layer2.pipeline4.pipeline4_service import Pipeline4Service
+from app.services.layer2.pipeline4.stylometry_analyzer import StylometryAnalyzer
 
 
 @lru_cache
@@ -119,6 +117,12 @@ def get_group_service(
     session: Annotated[AsyncSession, Depends(get_session)],
 ) -> GroupService:
     return GroupService(GroupRepository(session))
+
+
+def get_rubric_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> RubricService:
+    return RubricService(RubricRepository(session))
 
 
 def get_layer1_service(
@@ -219,6 +223,21 @@ def get_pipeline3_service(
     )
 
 
+def get_pipeline4_service(
+    session: Annotated[AsyncSession, Depends(get_session)],
+) -> Pipeline4Service:
+    settings = get_settings()
+    return Pipeline4Service(
+        submission_repository=SubmissionRepository(session),
+        pipeline_repository=PipelineRepository(session),
+        p4_repository=P4Repository(session),
+        stylometry_analyzer=StylometryAnalyzer(),
+        llm_auditor=LLMAISignalAuditor(settings),
+        max_llm_segments=5,
+        llm_concurrency=2,
+    )
+
+
 def get_p1_repository(
     session: Annotated[AsyncSession, Depends(get_session)],
 ) -> P1Repository:
@@ -250,10 +269,7 @@ def get_pipeline1_service(
 
 
 
-def get_p1_repository(
-    session: Annotated[AsyncSession, Depends(get_session)],
-) -> P1Repository:
-    return P1Repository(session)
+bearer_scheme = HTTPBearer(auto_error=False, scheme_name="BearerAuth")
 
 
 def get_auth_client() -> AuthClientAdapter:

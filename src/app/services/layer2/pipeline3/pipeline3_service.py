@@ -48,7 +48,9 @@ class Pipeline3Service:
         self.highlight_service = highlight_service
         self.semantic_concurrency = semantic_concurrency
 
-    async def run(self, submission_id: UUID) -> PipelineRunResponse:
+    async def run(
+        self, submission_id: UUID, *, force_rerun: bool = False
+    ) -> PipelineRunResponse:
         """Thực thi Pipeline 3: Code-Report Consistency Verification."""
         submission = await self.submission_repository.get(submission_id)
         if submission is None:
@@ -81,11 +83,12 @@ class Pipeline3Service:
             }
         )
 
-        reusable = await self.pipeline_repository.find_reusable_run(
-            submission_id, "P3", input_fingerprint
-        )
-        if reusable is not None:
-            return PipelineRunResponse.model_validate(reusable, from_attributes=True)
+        if not force_rerun:
+            reusable = await self.pipeline_repository.find_reusable_run(
+                submission_id, "P3", input_fingerprint
+            )
+            if reusable is not None:
+                return PipelineRunResponse.model_validate(reusable, from_attributes=True)
 
         attempt_no = await self.pipeline_repository.next_attempt_no(
             submission_id, "P3", input_fingerprint
@@ -156,6 +159,7 @@ class Pipeline3Service:
             verdicts=results,
             mismatch_witnesses=all_mismatch_witnesses,
             run_id=run.id,
+            claim_texts={item.claim_id: item.text_content for item in work_items},
         )
 
         # 5. Hoàn tất PipelineRun

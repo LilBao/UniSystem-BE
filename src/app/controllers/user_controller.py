@@ -13,6 +13,7 @@ from app.schemas.user_schema import (
     GlobalRoleLiteral,
     UserCreate,
     UserListResponse,
+    UserMembershipsResponse,
     UserResponse,
     UserUpdate,
 )
@@ -27,6 +28,14 @@ async def get_me(
     current_user: Annotated[AuthenticatedUser, Depends(get_current_user)],
 ) -> UserResponse:
     return await service.get_me(current_user)
+
+
+@router.get("/me/memberships", response_model=UserMembershipsResponse)
+async def get_my_memberships(
+    service: Annotated[UserService, Depends(get_user_service)],
+    current_user: Annotated[AuthenticatedUser, Depends(get_current_user)],
+) -> UserMembershipsResponse:
+    return await service.get_my_memberships(current_user)
 
 
 @router.get("", response_model=UserListResponse)

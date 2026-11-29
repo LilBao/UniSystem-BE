@@ -11,6 +11,7 @@ class Settings(BaseSettings):
 
     app_name: str = "DACN Evaluation API"
     app_env: str = "local"
+    cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
     database_url: str = "postgresql+asyncpg://dacn:dacn@localhost:5432/dacn"
     redis_url: str = "redis://localhost:6379/0"
     parser_timeout_seconds: float = 300
@@ -110,7 +111,6 @@ class Settings(BaseSettings):
     @property
     def contact_email(self) -> str:
         return self.academic_contact_email or self.crossref_mailto
-    reference_resolver_version: str = "crossref-1"
 
     auth_service_url: str = "http://localhost:8001"
     auth_service_timeout_seconds: float = 5.0
@@ -164,9 +164,7 @@ class Settings(BaseSettings):
             "reference_resolver_concurrency",
             "web_resolver_timeout_seconds",
             "book_resolver_timeout_seconds",
-            "jwt_access_token_expire_minutes",
-            "jwt_refresh_token_expire_days",
-            "password_bcrypt_rounds",
+            "auth_service_timeout_seconds",
         ):
             value = float(getattr(self, name))
             if not 0 < value < float("inf"):
@@ -201,8 +199,6 @@ class Settings(BaseSettings):
         if not self.claim_llm_api_key and provider_key:
             self.claim_llm_api_key = provider_key
 
-        if not 4 <= self.password_bcrypt_rounds <= 31:
-            raise ValueError("password_bcrypt_rounds must be between 4 and 31")
         if len(self.jwt_secret_key.strip()) < 16:
             raise ValueError("jwt_secret_key must be at least 16 characters long")
         return self

@@ -224,6 +224,7 @@ class CodeHighlightService:
         run_id: UUID | None = None,
         filter_mode: str = "all",
         min_importance: float = 0.0,
+        claim_texts: dict[UUID, str] | None = None,
     ) -> VisualGraphResponse:
         """Dựng dữ liệu đồ thị trực quan (Visual Graph) cho Frontend có gom cụm tính năng."""
         # Tập hợp các node ID quan trọng từ các tính năng
@@ -246,6 +247,7 @@ class CodeHighlightService:
         graph_edges: list[VisualGraphEdge] = []
 
         # 1. Tạo các Nodes đại diện cho Report Claims
+        text_map = claim_texts or {}
         for res in verdicts:
             has_mismatch = res.claim_id in mismatched_claim_ids
             status_str = (
@@ -257,15 +259,24 @@ class CodeHighlightService:
                     else "unsupported"
                 )
             )
+            full_claim_text = text_map.get(res.claim_id, "").strip()
+            short_label = (
+                (full_claim_text[:72] + "…")
+                if len(full_claim_text) > 72
+                else (full_claim_text or f"Claim: {res.claim_id.hex[:6]}")
+            )
+            claim_loc: dict[str, Any] = {"claim_id": str(res.claim_id)}
+            if full_claim_text:
+                claim_loc["claim_text"] = full_claim_text
 
             node_data = VisualGraphNodeData(
-                label=f"Claim: {res.claim_id.hex[:6]}",
+                label=short_label,
                 kind="CLAIM",
                 status=status_str,
                 is_important=has_mismatch or res.requires_review,
                 importance_score=0.9 if has_mismatch else 0.5,
                 has_mismatch=has_mismatch,
-                location={"claim_id": str(res.claim_id)},
+                location=claim_loc,
                 snippet=res.rationale,
                 cluster_id="claims_cluster",
                 cluster_name="Report Claims",
@@ -431,11 +442,14 @@ class CodeHighlightService:
                     )
                 )
 
-        # Cạnh liên kết cho các claim consistent
+        # Cạnh liên kết cho các claim consistent (tối đa 3 file code tiêu biểu / claim)
         for res in verdicts:
             if res.verdict == CodeConsistencyVerdict.CONSISTENT:
                 claim_node_id = f"claim_{res.claim_id}"
+                linked_targets: set[str] = set()
                 for ev in res.evidence_locations:
+                    if len(linked_targets) >= 3:
+                        break
                     candidates = [
                         n
                         for n in graph_nodes
@@ -446,10 +460,15 @@ class CodeHighlightService:
                         reverse=True,
                     )
                     target_code_node = candidates[0] if candidates else None
-                    if target_code_node and claim_node_id in valid_node_ids:
+                    if (
+                        target_code_node
+                        and target_code_node.id not in linked_targets
+                        and claim_node_id in valid_node_ids
+                    ):
+                        linked_targets.add(target_code_node.id)
                         graph_edges.append(
                             VisualGraphEdge(
-                                id=f"edge_match_{res.claim_id.hex[:4]}_{target_code_node.id[:6]}",
+                                id=f"edge_match_{res.claim_id.hex[:6]}_{target_code_node.id[:8]}",
                                 source=claim_node_id,
                                 target=target_code_node.id,
                                 relation="verifies_against",
@@ -457,7 +476,6 @@ class CodeHighlightService:
                                 label="VERIFIED",
                             )
                         )
-                        break
 
         # 7. Tính toán Metrics
         mismatched_nodes = sum(1 for n in graph_nodes if n.data.has_mismatch)

@@ -1,14 +1,14 @@
 {
   "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
   "pipeline_run": {
-    "id": "66c041b9-e83b-4429-a145-c20e91c825f7",
+    "id": "0c76fbdf-ec8c-4783-90de-c60578d4b4c0",
     "status": "requires_review",
     "code_version": "p1-geval-1",
     "model_version": "qwen2.5:7b",
     "prompt_version": "qwen2.5:7b:geval-cot-6",
-    "started_at": "2026-11-05 10:02:43.530727+00:00",
-    "finished_at": "2026-11-05 10:08:35.254669+00:00",
-    "duration_seconds": 351.72,
+    "started_at": "2026-11-27 10:40:45.803835+00:00",
+    "finished_at": "2026-11-27 10:46:59.506527+00:00",
+    "duration_seconds": 373.7,
     "config": {
       "num_runs": 3,
       "force_rerun": true,
@@ -19,17 +19,17 @@
   },
   "evaluation_summary": {
     "scoring_method": "geval",
-    "total_raw_score": 7.145,
+    "total_raw_score": 7.067,
     "total_max_score": 10.0,
-    "total_normalized_score": 0.7145,
-    "mean_variance": 0.3273,
+    "total_normalized_score": 0.7067,
+    "mean_variance": 0.86,
     "requires_human_review": true,
     "status": "requires_review"
   },
-  "executive_summary": "Đánh giá tổng quan học thuật toàn diện về báo cáo đề tài 'Đỗ Đàn Tổng hợp Hương CNPM - CO3013' cho thấy, báo cáo đã trình bày rõ ràng về bối cảnh nghiên cứu, lý do chọn đề tài, mục tiêu và phạm vi hệ thống. Tuy nhiên, các phân tích về tính cấp thiết thực tiễn của đề tài và thách thức thực tế chưa thật sự sâu sắc. Báo cáo đã nêu rõ các hạn chế trong quản lý rạp chiếu phim truyền thống, cũng như một số hạn chế của hệ thống quản lý hiện tại. Tuy nhiên, nội dung khảo sát liên quan và cơ sở lý thuyết chưa được trình bày chi tiết và sâu rộng. Các use-case và luồng nghiệp vụ được đặc tả chi tiết, nhưng một số luồng ngoại lệ hoặc ràng buộc nghiệp vụ chưa chi tiết. Kiến trúc tổng thể và mô hình hệ thống được trình bày đầy đủ, nhưng thiếu phân tích đánh đổi (trade-off) hoặc sơ đồ triển khai chi tiết. Thiết kế chi tiết về cơ sở dữ liệu, luồng xử lý và API chưa được cung cấp đầy đủ. Hiện thực hóa, công nghệ và triển khai mã nguồn đã được nêu rõ, nhưng thiếu giải thích kỹ thuật về cách cài đặt công nghệ. Kiểm thử phần mềm và đánh giá thực nghiệm chưa đầy đủ, thiếu kế hoạch kiểm thử và kịch bản kiểm thử. Báo cáo đã đề xuất các hướng phát triển tương lai, nhưng phần đề xuất còn ngắn gọn và thiếu các ý tưởng cụ thể. Báo cáo có cấu trúc mạch lạc và văn phong học thuật, nhưng vẫn còn một số lỗi chính tả nhỏ và thiếu đồng nhất trong định dạng trích dẫn.",
+  "executive_summary": "Hệ thống Gợi ý Học phần thông minh có chất lượng tổng thể khá tốt, với các điểm mạnh như mô tả chi tiết các use-case, chiến lược kiểm thử đầy đủ, và phân tích kỹ lưỡng về yêu cầu và bài toán. Tuy nhiên, báo cáo còn thiếu sót về các yếu tố như định lượng mục tiêu cụ thể, khảo sát công trình nghiên cứu, thiết kế chi tiết CSDL, và thông tin về công nghệ/framework được sử dụng. Các câu hỏi phản biện đề xuất sẽ giúp làm rõ những điểm này.",
   "statistics": {
     "total_criteria_evaluated": 10,
     "total_score_runs": 30,
-    "total_evidence_items": 88
+    "total_evidence_items": 94
   }
 }

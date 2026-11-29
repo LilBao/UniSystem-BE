@@ -1,0 +1,1616 @@
+{
+  "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
+  "pipeline_run_id": "385fb735-28f6-4c4b-abd8-97d3477d3785",
+  "ai_signal_id": "ba7de617-f1d9-4eb0-87be-7c8ef381e37a",
+  "status": "succeeded",
+  "level": "low",
+  "raw_score": 0.2965,
+  "confidence": 0.83,
+  "uncertainty": 0.17,
+  "requires_review": false,
+  "language": "vi",
+  "domain": "Báo cáo kỹ thuật CSE",
+  "threshold_profile": "cse-vi-en-fpr5-v1",
+  "detector_version": "hybrid-stylometry-llm-v1",
+  "model_version": "qwen2.5:7b",
+  "duration_seconds": 14.58,
+  "academic_score_effect": 0.0,
+  "disclaimer": "Đây là tín hiệu văn phong tham khảo, không phải kết luận vi phạm học thuật. Không tự động trừ điểm và không tham gia tính điểm học thuật.",
+  "recommendation": "Tín hiệu văn phong ở mức thấp, diễn đạt tự nhiên và nhất quán với đặc thù báo cáo kỹ thuật CSE. Không cần lưu ý đặc biệt.",
+  "warning_reasons": [
+    "Có 4 đoạn ở mức trung bình cần đối chiếu ngữ cảnh khi vấn đáp.",
+    "Phát hiện độ lệch văn phong đáng chú ý tại mục '1.4 Bối cảnh dự án' (Tr.4)."
+  ],
+  "eligibility": {
+    "total_blocks": 559,
+    "eligible_blocks": 42,
+    "excluded_blocks": 517,
+    "analyzed_word_count": 3019,
+    "exclusion_breakdown": {
+      "empty_or_short": 303,
+      "non_prose_block": 42,
+      "reference_or_toc": 23
+    }
+  },
+  "aggregate_metrics": {
+    "repetition": 0.1323,
+    "uniformity": 0.3015,
+    "style_shift": 0.3419,
+    "low_specificity": 0.5995,
+    "template_markers": 0.018
+  },
+  "section_profiles": [
+    {
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
+      "page_start": 4,
+      "segment_count": 2,
+      "word_count": 209,
+      "mean_signal_score": 0.2773,
+      "level": "low",
+      "style_shift_from_doc": 0.4494
+    },
+    {
+      "section_title": "1.2 Mục tiêu tài liệu",
+      "page_start": 4,
+      "segment_count": 1,
+      "word_count": 60,
+      "mean_signal_score": 0.3288,
+      "level": "low",
+      "style_shift_from_doc": 0.152
+    },
+    {
+      "section_title": "1.3 Phạm vi hệ thống",
+      "page_start": 4,
+      "segment_count": 1,
+      "word_count": 66,
+      "mean_signal_score": 0.2623,
+      "level": "low",
+      "style_shift_from_doc": 0.2127
+    },
+    {
+      "section_title": "1.4 Bối cảnh dự án",
+      "page_start": 4,
+      "segment_count": 1,
+      "word_count": 134,
+      "mean_signal_score": 0.4263,
+      "level": "moderate",
+      "style_shift_from_doc": 0.7764
+    },
+    {
+      "section_title": "2.1 Mô tả hệ thống",
+      "page_start": 4,
+      "segment_count": 2,
+      "word_count": 109,
+      "mean_signal_score": 0.2266,
+      "level": "low",
+      "style_shift_from_doc": 0.2139
+    },
+    {
+      "section_title": "3.1 Mục tiêu tổng quát",
+      "page_start": 5,
+      "segment_count": 1,
+      "word_count": 40,
+      "mean_signal_score": 0.2738,
+      "level": "low",
+      "style_shift_from_doc": 0.3306
+    },
+    {
+      "section_title": "3.2 Mục tiêu cụ thể",
+      "page_start": 5,
+      "segment_count": 1,
+      "word_count": 89,
+      "mean_signal_score": 0.3545,
+      "level": "low",
+      "style_shift_from_doc": 0.4969
+    },
+    {
+      "section_title": "5.2 Mô hình phân tầng",
+      "page_start": 6,
+      "segment_count": 1,
+      "word_count": 57,
+      "mean_signal_score": 0.2603,
+      "level": "low",
+      "style_shift_from_doc": 0.3011
+    },
+    {
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
+      "page_start": 9,
+      "segment_count": 3,
+      "word_count": 144,
+      "mean_signal_score": 0.1631,
+      "level": "low",
+      "style_shift_from_doc": 0.4549
+    },
+    {
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)",
+      "page_start": 13,
+      "segment_count": 1,
+      "word_count": 167,
+      "mean_signal_score": 0.4561,
+      "level": "moderate",
+      "style_shift_from_doc": 0.5513
+    },
+    {
+      "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager",
+      "page_start": 14,
+      "segment_count": 2,
+      "word_count": 104,
+      "mean_signal_score": 0.1673,
+      "level": "low",
+      "style_shift_from_doc": 0.2996
+    },
+    {
+      "section_title": "8.2.1 Phân tích quy trình vận hành",
+      "page_start": 15,
+      "segment_count": 1,
+      "word_count": 119,
+      "mean_signal_score": 0.4216,
+      "level": "moderate",
+      "style_shift_from_doc": 0.5325
+    },
+    {
+      "section_title": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
+      "page_start": 15,
+      "segment_count": 2,
+      "word_count": 139,
+      "mean_signal_score": 0.1878,
+      "level": "low",
+      "style_shift_from_doc": 0.2319
+    },
+    {
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin",
+      "page_start": 16,
+      "segment_count": 2,
+      "word_count": 115,
+      "mean_signal_score": 0.1856,
+      "level": "low",
+      "style_shift_from_doc": 0.5803
+    },
+    {
+      "section_title": "9.2.1 Phân hệ Cinema (Quản lý Rap)",
+      "page_start": 18,
+      "segment_count": 2,
+      "word_count": 168,
+      "mean_signal_score": 0.0549,
+      "level": "low",
+      "style_shift_from_doc": 0.1849
+    },
+    {
+      "section_title": "9.2.1.3 Seat (Ghế) Đại diện cho một vị trí ngồi trong phòng chiếu.",
+      "page_start": 19,
+      "segment_count": 1,
+      "word_count": 64,
+      "mean_signal_score": 0.094,
+      "level": "low",
+      "style_shift_from_doc": 0.1657
+    },
+    {
+      "section_title": "9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema.",
+      "page_start": 19,
+      "segment_count": 1,
+      "word_count": 87,
+      "mean_signal_score": 0.1307,
+      "level": "low",
+      "style_shift_from_doc": 0.4005
+    },
+    {
+      "section_title": "9.2.2 Phân hệ Movie (Quản lý Phim)",
+      "page_start": 19,
+      "segment_count": 1,
+      "word_count": 41,
+      "mean_signal_score": 0.0444,
+      "level": "low",
+      "style_shift_from_doc": 0.2455
+    },
+    {
+      "section_title": "Quan hệ:",
+      "page_start": 20,
+      "segment_count": 1,
+      "word_count": 43,
+      "mean_signal_score": 0.2726,
+      "level": "low",
+      "style_shift_from_doc": 0.2801
+    },
+    {
+      "section_title": "Thuộc tính:",
+      "page_start": 21,
+      "segment_count": 1,
+      "word_count": 61,
+      "mean_signal_score": 0.0759,
+      "level": "low",
+      "style_shift_from_doc": 0.2071
+    },
+    {
+      "section_title": "9.2.5 Phân hệ Products (Sản phẩm phụ trợ)",
+      "page_start": 22,
+      "segment_count": 1,
+      "word_count": 47,
+      "mean_signal_score": 0.0786,
+      "level": "low",
+      "style_shift_from_doc": 0.2597
+    },
+    {
+      "section_title": "9.3.1 Quy ước API",
+      "page_start": 22,
+      "segment_count": 1,
+      "word_count": 51,
+      "mean_signal_score": 0.2415,
+      "level": "low",
+      "style_shift_from_doc": 0.2169
+    },
+    {
+      "section_title": "9.3.2 Các nhóm API chính",
+      "page_start": 22,
+      "segment_count": 1,
+      "word_count": 65,
+      "mean_signal_score": 0.1932,
+      "level": "low",
+      "style_shift_from_doc": 0.1746
+    },
+    {
+      "section_title": "9.4.1 Wireframe chính Front-end Customer",
+      "page_start": 25,
+      "segment_count": 1,
+      "word_count": 46,
+      "mean_signal_score": 0.1529,
+      "level": "low",
+      "style_shift_from_doc": 0.5899
+    },
+    {
+      "section_title": "9.4.2 Wireframe chính Front-end Dashboard",
+      "page_start": 28,
+      "segment_count": 2,
+      "word_count": 95,
+      "mean_signal_score": 0.0501,
+      "level": "low",
+      "style_shift_from_doc": 0.1698
+    },
+    {
+      "section_title": "10.2.3 Performance & Security (Kế hoạch)",
+      "page_start": 32,
+      "segment_count": 1,
+      "word_count": 40,
+      "mean_signal_score": 0.2526,
+      "level": "low",
+      "style_shift_from_doc": 0.2421
+    },
+    {
+      "section_title": "13 Mã nguồn dự án",
+      "page_start": 33,
+      "segment_count": 1,
+      "word_count": 51,
+      "mean_signal_score": 0.212,
+      "level": "low",
+      "style_shift_from_doc": 0.65
+    },
+    {
+      "section_title": "14 Khai báo sử dụng AI trong dự án",
+      "page_start": 34,
+      "segment_count": 1,
+      "word_count": 46,
+      "mean_signal_score": 0.2672,
+      "level": "low",
+      "style_shift_from_doc": 0.2543
+    },
+    {
+      "section_title": "14.2 Phạm vi đóng góp",
+      "page_start": 34,
+      "segment_count": 1,
+      "word_count": 188,
+      "mean_signal_score": 0.3242,
+      "level": "low",
+      "style_shift_from_doc": 0.3933
+    },
+    {
+      "section_title": "14.3 Giới hạn",
+      "page_start": 34,
+      "segment_count": 1,
+      "word_count": 50,
+      "mean_signal_score": 0.3357,
+      "level": "low",
+      "style_shift_from_doc": 0.0367
+    },
+    {
+      "section_title": "14.4 Trách nhiệm",
+      "page_start": 34,
+      "segment_count": 1,
+      "word_count": 67,
+      "mean_signal_score": 0.2289,
+      "level": "low",
+      "style_shift_from_doc": 0.185
+    },
+    {
+      "section_title": "15.1 Kết luận",
+      "page_start": 35,
+      "segment_count": 1,
+      "word_count": 160,
+      "mean_signal_score": 0.5544,
+      "level": "moderate",
+      "style_shift_from_doc": 0.6704
+    },
+    {
+      "section_title": "15.2 Hướng phát triển trong tương lai",
+      "page_start": 35,
+      "segment_count": 1,
+      "word_count": 97,
+      "mean_signal_score": 0.287,
+      "level": "low",
+      "style_shift_from_doc": 0.4115
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "dd70cf76-2d93-42f2-b100-8a342ce954b1",
+      "page_no": 35,
+      "section_title": "15.1 Kết luận",
+      "text_excerpt": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, k…",
+      "word_count": 160,
+      "stylometry_score": 0.4762,
+      "llm_audit_score": 0.65,
+      "combined_score": 0.5544,
+      "level": "moderate",
+      "reasons": [
+        "Độ dài câu đồng đều bất thường (TB 40.0 từ, độ lệch chuẩn 8.9).",
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": "Đoạn văn có cấu trúc đối xứng với cụm từ 'không chỉ ... mà còn', thể hiện dấu hiệu khuôn mẫu. Tuy nhiên, nội dung vẫn mang tính cụ thể và chi tiết về hệ thống CMS, nên không đánh điểm cao.",
+      "verification_question": "Hệ thống được xây dựng dựa trên các công nghệ cụ thể nào và có chi tiết về cài đặt thực tế không?",
+      "metrics": {
+        "word_count": 160,
+        "sentence_count": 4,
+        "avg_sentence_length": 40.0,
+        "sentence_length_std": 8.86,
+        "burstiness_index": 0.3408,
+        "uniformity_score": 0.6592,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.2127,
+        "template_marker_score": 0.2404,
+        "specificity_score": 0.25,
+        "style_shift_score": 0.6704,
+        "matched_markers": [
+          "Cấu trúc đối xứng 'không chỉ ... mà còn'"
+        ]
+      }
+    },
+    {
+      "segment_id": "3454c588-328d-4d0f-a020-f7fb9db1dcf9",
+      "page_no": 13,
+      "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)",
+      "text_excerpt": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow) Quy trình đặt vế được thiết kế nhằm tối ưu hóa trải nghiệm người dùng và đảm bảo tính toàn vện dữ liệu trong môi trường đa người dùng. Truy vấn và lọc (Search & Filter): Hệ thống cho phép người dùng lọc phim theo chi nhánh rạp, ngày chiếu và định dạng (2D/3D). - Dữ liệu lịch chiếu phải được đồng bộ hóa để bảo đảm không hiển thị các suất chiếu đã kết thúc. Cơ chế giữ…",
+      "word_count": 167,
+      "stylometry_score": 0.4201,
+      "llm_audit_score": 0.5,
+      "combined_score": 0.4561,
+      "level": "moderate",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể.",
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": "Đoạn văn sử dụng cụm từ 'tối ưu hóa trải nghiệm' được đánh dấu là công thức đặc trưng của AI, nhưng ngữ cảnh và cấu trúc câu vẫn khá tự nhiên. Cụm từ này là một thuật ngữ phổ biến trong ngành công nghệ và không đủ để đánh giá là AI tạo sinh. Ngoài ra, đoạn văn vẫn có sự thay đổi trong cấu trúc câu và không quá sáo rỗng.",
+      "verification_question": "Đoạn văn có sử dụng cụm từ 'tối ưu hóa trải nghiệm' nhiều lần hay không?",
+      "metrics": {
+        "word_count": 167,
+        "sentence_count": 5,
+        "avg_sentence_length": 33.4,
+        "sentence_length_std": 10.48,
+        "burstiness_index": 0.4827,
+        "uniformity_score": 0.5173,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.0,
+        "template_marker_score": 0.2303,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.5513,
+        "matched_markers": [
+          "Cụm từ công thức 'tối ưu hóa trải nghiệm'"
+        ]
+      }
+    },
+    {
+      "segment_id": "5c203741-2752-4af4-adbe-e5742a5becbd",
+      "page_no": 4,
+      "section_title": "1.4 Bối cảnh dự án",
+      "text_excerpt": "1.4 Bối cảnh dự án Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vẻ thù công, quản lý lịch chiếu bằng bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực. Những vấn đề này dẫn đến sai sót vận hành, giảm trải nghiệm khác hàng và hạn chế khả năng mở rộng kinh doanh. Dự án Cinema Management…",
+      "word_count": 134,
+      "stylometry_score": 0.4479,
+      "llm_audit_score": 0.4,
+      "combined_score": 0.4263,
+      "level": "moderate",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể.",
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": "Đoạn văn sử dụng cụm từ 'trong bối cảnh số hóa mạnh mẽ' có dấu hiệu khuôn mẫu, nhưng nội dung vẫn mang tính cụ thể và chi tiết về vấn đề thực tế. Độ đồng đều và sự thay đổi trong phong cách diễn đạt cũng không cao, nên không đủ để đánh giá là AI tạo sinh.",
+      "verification_question": "Đoạn văn đề cập cụ thể đến vấn đề quản lý rập chiếu phim, có thể kiểm tra bằng cách hỏi về các hạn chế cụ thể được nêu trong báo cáo.",
+      "metrics": {
+        "word_count": 134,
+        "sentence_count": 3,
+        "avg_sentence_length": 44.67,
+        "sentence_length_std": 16.01,
+        "burstiness_index": 0.5513,
+        "uniformity_score": 0.4487,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.0187,
+        "template_marker_score": 0.287,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.7764,
+        "matched_markers": [
+          "Mở đoạn công thức 'trong bối cảnh số hóa'"
+        ]
+      }
+    },
+    {
+      "segment_id": "6e0a350a-81d8-4193-8ecc-072399df5c6e",
+      "page_no": 15,
+      "section_title": "8.2.1 Phân tích quy trình vận hành",
+      "text_excerpt": "8.2.1 Phân tích quy trình vận hành 8.2.2 Cơ chế kiểm soát tài nguyên và xung đột Kiểm soát chồng lấn thời gian: Hệ thống phải truy vấn đối soát để bảo đảm trong cùng một phòng chiếu, tại cùng một thời điểm, chỉ tồn tại duy nhất một suất chiếu. Ràng buộc với thực thể phim: Lịch chiếu chỉ được khởi tạo thành công nếu ngày chiếu năm trong khoảng thời gian công chiếu của phim. Đồng bộ hóa hạ tầng: Quy trình quản lý phụ t…",
+      "word_count": 119,
+      "stylometry_score": 0.3574,
+      "llm_audit_score": 0.5,
+      "combined_score": 0.4216,
+      "level": "moderate",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": "Đoạn văn này có mức độ đồng nhất và chuyển đổi cấu trúc câu thấp, nhưng không có dấu hiệu rõ ràng về khuôn mẫu sáo rỗng hoặc sử dụng thuật ngữ AI tạo sinh. Cấu trúc câu và thuật ngữ chuyên môn đều phù hợp với văn phong học thuật thông thường.",
+      "verification_question": "Đoạn văn này đề cập đến các khái niệm kỹ thuật cụ thể, có thể kiểm chứng bằng cách hỏi về các thuật ngữ như 'RESTful API' hay 'Spring Boot' có xuất hiện trong đoạn văn không.",
+      "metrics": {
+        "word_count": 119,
+        "sentence_count": 3,
+        "avg_sentence_length": 39.67,
+        "sentence_length_std": 11.9,
+        "burstiness_index": 0.4614,
+        "uniformity_score": 0.5386,
+        "lexical_diversity": 0.8879,
+        "repetition_score": 0.0168,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.5325,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "0de081bc-93e8-4c67-aa30-d722a62b8f42",
+      "page_no": 5,
+      "section_title": "3.2 Mục tiêu cụ thể",
+      "text_excerpt": "3.2 Mục tiêu cụ thể Tự động hóa quản lý phim, phòng chiếu, lịch chiếu. Loại bỏ xung đột lịch chiếu và trùng ghế. Quản lý doanh thu và kho dịch vụ đi kèm. • Đặt vé nhanh trong ≤ 5 bước. • Sơ đồ ghế trực quan theo thời gian thực. • Tương thích đa nền tảng (Desktop, Tablet, Mobile). • Xử lý đồng thời cao (High Concurrency). Kiến trúc mở, dễ tích hợp và mở rộng. Tuân thủ các tiêu chuẩn bảo mật OWASP. ĐỖ ĐỊN TỔNG HỢP HƯỚN…",
+      "word_count": 89,
+      "stylometry_score": 0.3545,
+      "llm_audit_score": null,
+      "combined_score": 0.3545,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 89,
+        "sentence_count": 10,
+        "avg_sentence_length": 8.9,
+        "sentence_length_std": 2.62,
+        "burstiness_index": 0.4537,
+        "uniformity_score": 0.5463,
+        "lexical_diversity": 0.9193,
+        "repetition_score": 0.0121,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.4969,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "c8e1a3d7-a850-4c29-88a5-278891794acf",
+      "page_no": 4,
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
+      "text_excerpt": "Những hạn chế phổ biến bao gồm: khó kiểm soát số lượng ghế trống theo thời gian thực, dễ xảy ra trùng lịch chiếu, báo cáo doanh thu chậm và thiếu dữ liệu hỗ trợ ra quyết định. Điều này không chỉ làm giảm hiệu quả vận hành mà còn ảnh hưởng tiêu cực đến trải nghiệm khách hàng. Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản…",
+      "word_count": 105,
+      "stylometry_score": 0.346,
+      "llm_audit_score": null,
+      "combined_score": 0.346,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 105,
+        "sentence_count": 3,
+        "avg_sentence_length": 35.0,
+        "sentence_length_std": 10.42,
+        "burstiness_index": 0.4582,
+        "uniformity_score": 0.5418,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.0,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.4522,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "acbf9224-239e-481d-82e5-3111f51047c0",
+      "page_no": 34,
+      "section_title": "14.3 Giới hạn",
+      "text_excerpt": "AI không được sử dụng để tạo ra toàn bộ nội dung báo cáo, không thay thế cho phân tích và thiết kế của nhóm. Tất cả các phần quan trọng (use-case, lược đồ UML, thiết kế lớp, mockup UI) đều do nhóm tự xây dựng và chỉnh sửa.",
+      "word_count": 50,
+      "stylometry_score": 0.3357,
+      "llm_audit_score": null,
+      "combined_score": 0.3357,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 50,
+        "sentence_count": 2,
+        "avg_sentence_length": 25.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.0,
+        "uniformity_score": 0.65,
+        "lexical_diversity": 0.6116,
+        "repetition_score": 0.0583,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.0367,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "6a9b13af-8d81-42fa-af81-2ee9d459cfcb",
+      "page_no": 4,
+      "section_title": "1.2 Mục tiêu tài liệu",
+      "text_excerpt": "1.2 Mục tiêu tài liệu Mô tả đầy đủ bối cảnh, mục tiêu và phạm vi của hệ thống. Xác định rõ các yêu cầu chức năng và phi chức năng. Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai. • Phục vụ đánh giá học phần, đồ án môn học.",
+      "word_count": 60,
+      "stylometry_score": 0.3288,
+      "llm_audit_score": null,
+      "combined_score": 0.3288,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 60,
+        "sentence_count": 4,
+        "avg_sentence_length": 15.0,
+        "sentence_length_std": 4.12,
+        "burstiness_index": 0.4229,
+        "uniformity_score": 0.5771,
+        "lexical_diversity": 0.6282,
+        "repetition_score": 0.0558,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.152,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "139e2b5a-9d9c-4fb2-aa28-568999376f9f",
+      "page_no": 34,
+      "section_title": "14.2 Phạm vi đóng góp",
+      "text_excerpt": "14.2 Phạm vi đóng góp 1. Gợi ý cấu trúc báo cáo, bổ cục các phần mục và cách trình bày. 2. Hỗ trợ tìm kiếm tài liệu tham khảo liên quan đến chủ đề dự án. 3. Hỗ trợ kiểm tra ngữ pháp, chính tả và cải thiện câu văn. 4. Đề xuất các công nghệ phù hợp cho phát triển ứng dụng. 5. Hỗ trợ xây dựng định hướng thiết kế hệ thống. 6. Hỗ trợ phân tích yêu cầu chức năng và phi chức năng bằng cách đưa ra ví dụ tham khảo. 7. Hỗ trợ …",
+      "word_count": 188,
+      "stylometry_score": 0.3242,
+      "llm_audit_score": null,
+      "combined_score": 0.3242,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 188,
+        "sentence_count": 12,
+        "avg_sentence_length": 14.92,
+        "sentence_length_std": 6.41,
+        "burstiness_index": 0.661,
+        "uniformity_score": 0.339,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.2633,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.3933,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "7dc51300-5d7b-4c8c-9f4c-8328a5b771b8",
+      "page_no": 35,
+      "section_title": "15.2 Hướng phát triển trong tương lai",
+      "text_excerpt": "15.2 Hướng phát triển trong tương lai Tích hợp trí tuệ nhân tạo (AI/ML) gợi ý phim dựa trên lịch sử xem và sở thích. • Phát triển ứng dụng di động (iOS / Android) với React Native. Mở rộng hỗ trợ sự kiện đặc biệt: chiếu phim ngoài trời, private screening. Hệ thống loyalty program nâng cao với nhiều tier thành viên. • Dashboard phân tích dữ liệu (BI) nâng cao cho ban lãnh đạo. Tích hợp API bên ngoài để phân phối vé qu…",
+      "word_count": 97,
+      "stylometry_score": 0.287,
+      "llm_audit_score": null,
+      "combined_score": 0.287,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 97,
+        "sentence_count": 7,
+        "avg_sentence_length": 13.86,
+        "sentence_length_std": 5.87,
+        "burstiness_index": 0.6512,
+        "uniformity_score": 0.3488,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.0,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.4115,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "5883b307-ed52-4e68-a77e-ed3cc2c3b47f",
+      "page_no": 5,
+      "section_title": "3.1 Mục tiêu tổng quát",
+      "text_excerpt": "3.1 Mục tiêu tổng quát Xây dựng một hệ thống quản lý rập chiếu phim ổn định, bảo mật, dễ sử dụng và có khả năng mở rộng, thay thế hoàn toàn các quy trình thủ công truyền thống.",
+      "word_count": 40,
+      "stylometry_score": 0.2738,
+      "llm_audit_score": null,
+      "combined_score": 0.2738,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 40,
+        "sentence_count": 1,
+        "avg_sentence_length": 40.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.5757,
+        "repetition_score": 0.0636,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.3306,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "13d5fbdc-433a-4f27-858f-edd8a7426867",
+      "page_no": 20,
+      "section_title": "Quan hệ:",
+      "text_excerpt": "- genres (Many-to-Many): Danh sách thể loại phim. – formats (Many-to-Many): Các định dạng phim hỗ trợ (2D, 3D...). – actors, directors (Many-to-Many): Danh sách diễn viên và đạo diễn. - showtimes (One-to-Many): Các suất chiếu của phim này.",
+      "word_count": 43,
+      "stylometry_score": 0.2726,
+      "llm_audit_score": null,
+      "combined_score": 0.2726,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 43,
+        "sentence_count": 2,
+        "avg_sentence_length": 21.5,
+        "sentence_length_std": 11.5,
+        "burstiness_index": 0.8229,
+        "uniformity_score": 0.1151,
+        "lexical_diversity": 0.2309,
+        "repetition_score": 0.4172,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.2801,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "50c57b1c-b622-48f7-ba0b-bb21da8ca8c8",
+      "page_no": 34,
+      "section_title": "14 Khai báo sử dụng AI trong dự án",
+      "text_excerpt": "14 Khai báo sử dụng AI trong dự án Trong quá trình thực hiện đồ án, nhóm có sử dụng công cụ Trí tuệ Nhân tạo (AI) như một nguồn hỗ trợ. Việc sử dụng AI được khai báo minh bạch và cụ thể như sau:",
+      "word_count": 46,
+      "stylometry_score": 0.2672,
+      "llm_audit_score": null,
+      "combined_score": 0.2672,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 46,
+        "sentence_count": 2,
+        "avg_sentence_length": 23.0,
+        "sentence_length_std": 9.0,
+        "burstiness_index": 0.602,
+        "uniformity_score": 0.2587,
+        "lexical_diversity": 0.366,
+        "repetition_score": 0.1513,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.2543,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "6c8e180e-c744-4697-9be1-20c73ae4785c",
+      "page_no": 4,
+      "section_title": "1.3 Phạm vi hệ thống",
+      "text_excerpt": "1.3 Phạm vi hệ thống Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
+      "word_count": 66,
+      "stylometry_score": 0.2623,
+      "llm_audit_score": null,
+      "combined_score": 0.2623,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 66,
+        "sentence_count": 2,
+        "avg_sentence_length": 33.0,
+        "sentence_length_std": 11.0,
+        "burstiness_index": 0.5128,
+        "uniformity_score": 0.3167,
+        "lexical_diversity": 0.6631,
+        "repetition_score": 0.0505,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.2127,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "37df237d-0a9c-4da5-b40d-353d73042cd3",
+      "page_no": 6,
+      "section_title": "5.2 Mô hình phân tầng",
+      "text_excerpt": "5.2 Mô hình phân tầng • Presentation Layer: Giao diện web/mobile cho Customer, Staff, Manager, Admin. API Gateway Layer: Routing, Authentication (JWT), Rate Limiting. • Application / Service Layer: Business Logic, Use-case Services. • Data Access Layer (DAL): Repository pattern, ORM (JPA/Hibernate). • Infrastructure Layer: Database, Cache, Email Service, Payment Gateway. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 57,
+      "stylometry_score": 0.2603,
+      "llm_audit_score": null,
+      "combined_score": 0.2603,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 57,
+        "sentence_count": 6,
+        "avg_sentence_length": 9.5,
+        "sentence_length_std": 3.4,
+        "burstiness_index": 0.5512,
+        "uniformity_score": 0.4488,
+        "lexical_diversity": 0.6827,
+        "repetition_score": 0.0476,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.3509,
+        "style_shift_score": 0.3011,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "d935e53b-f9d4-408d-872b-0f91616122a7",
+      "page_no": 5,
+      "section_title": "2.1 Mô tả hệ thống",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính • Nhân viên thực hiện bán vé, soát vé và bán dịch vụ tại quầy. Quản trị viên quản lý phim, lịch chiếu, phòng chiếu, nhân sự và doanh thu.",
+      "word_count": 46,
+      "stylometry_score": 0.26,
+      "llm_audit_score": null,
+      "combined_score": 0.26,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 46,
+        "sentence_count": 3,
+        "avg_sentence_length": 15.33,
+        "sentence_length_std": 7.76,
+        "burstiness_index": 0.7786,
+        "uniformity_score": 0.2214,
+        "lexical_diversity": 0.3928,
+        "repetition_score": 0.0911,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.3616,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "40225bc4-4eb6-48fe-ac51-e991af79c4db",
+      "page_no": 32,
+      "section_title": "10.2.3 Performance & Security (Kế hoạch)",
+      "text_excerpt": "10.2.3 Performance & Security (Kế hoạch) • Performance: Mục tiêu xử lý 500 request/giấy cho các API xem lịch chiếu. • Security: Đã cấu hình CORS, CSRF (vô hiệu hóa cho Stateless API) và bộ lọc JWT cho mọi request.",
+      "word_count": 40,
+      "stylometry_score": 0.2526,
+      "llm_audit_score": null,
+      "combined_score": 0.2526,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 40,
+        "sentence_count": 2,
+        "avg_sentence_length": 20.0,
+        "sentence_length_std": 1.0,
+        "burstiness_index": 0.0769,
+        "uniformity_score": 0.6,
+        "lexical_diversity": 0.432,
+        "repetition_score": 0.0852,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.5,
+        "style_shift_score": 0.2421,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "a63a5158-23cd-4166-a220-b3bff9d49e69",
+      "page_no": 22,
+      "section_title": "9.3.1 Quy ước API",
+      "text_excerpt": "9.3.1 Quy ước API RESTful API, dữ liệu trao đổi ở định dạng JSON. - Cơ chế xác thực: Bearer JWT Token trong header Authorization. • HTTP Status Code sử dụng thống nhất: 200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 500 Internal Server Error.",
+      "word_count": 51,
+      "stylometry_score": 0.2415,
+      "llm_audit_score": null,
+      "combined_score": 0.2415,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 51,
+        "sentence_count": 3,
+        "avg_sentence_length": 17.0,
+        "sentence_length_std": 6.16,
+        "burstiness_index": 0.5579,
+        "uniformity_score": 0.4421,
+        "lexical_diversity": 0.7275,
+        "repetition_score": 0.0409,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.3922,
+        "style_shift_score": 0.2169,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "7a614ca3-a996-44ed-8299-a0e7448f55e5",
+      "page_no": 34,
+      "section_title": "14.4 Trách nhiệm",
+      "text_excerpt": "Nhóm chịu trách nhiệm hoàn toàn về nội dung đã nộp, đảm bảo hiểu rõ và làm chủ các phần có sự hỗ trợ từ AI. Việc sử dụng AI chỉ mang tính chất tham khảo và hỗ trợ, không thay thế cho năng lực phân tích, sáng tạo và đóng góp cá nhân của các thành viên trong nhóm. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 67,
+      "stylometry_score": 0.2289,
+      "llm_audit_score": null,
+      "combined_score": 0.2289,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 67,
+        "sentence_count": 3,
+        "avg_sentence_length": 22.33,
+        "sentence_length_std": 11.32,
+        "burstiness_index": 0.78,
+        "uniformity_score": 0.22,
+        "lexical_diversity": 0.7873,
+        "repetition_score": 0.0319,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.185,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "a952edf1-db34-4fde-a2ba-afd8b033184e",
+      "page_no": 33,
+      "section_title": "13 Mã nguồn dự án",
+      "text_excerpt": "• Truy cấp vào đây để xem mã nguồn dự án Back-end trên GitHub • Truy cấp vào đây để xem mã nguồn dự án Front-end khách hàng trên GitHub • Truy cấp vào đây để xem mã nguồn dự án Front-end Dashboardtrên GitHub ĐỖ ĐỊN TỔNG HỢP HƯỚNG CNPM - HK252",
+      "word_count": 51,
+      "stylometry_score": 0.212,
+      "llm_audit_score": null,
+      "combined_score": 0.212,
+      "level": "low",
+      "reasons": [
+        "Cấu trúc cụm từ hoặc mở đầu câu có độ lặp cao.",
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 51,
+        "sentence_count": 1,
+        "avg_sentence_length": 51.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.091,
+        "repetition_score": 0.6863,
+        "template_marker_score": 0.0,
+        "specificity_score": 1.0,
+        "style_shift_score": 0.65,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "6f59f42c-52c4-4958-b56c-0a59556afba1",
+      "page_no": 15,
+      "section_title": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
+      "text_excerpt": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch Khóa dữ liệu vận hành: Ngay khi suất chiếu phát sinh vẻ bán đầu tiên, hệ thống sẽ khóa các thông tin trọng yếu của suất chiếu để bảo toàn tính nhất quán cho đơn hàng. • Phân quyền thực thi: Quy trình này chỉ dành cho vai trò quản lý nhằm ngăn người dùng không đủ quyền can thiệp vào kế hoạch vận hành của chi nhánh. ĐỖ ĐỊN TỔNG HỢP HƯỚNG CNPM - HK252",
+      "word_count": 86,
+      "stylometry_score": 0.2103,
+      "llm_audit_score": null,
+      "combined_score": 0.2103,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 86,
+        "sentence_count": 3,
+        "avg_sentence_length": 28.67,
+        "sentence_length_std": 16.82,
+        "burstiness_index": 0.9026,
+        "uniformity_score": 0.0974,
+        "lexical_diversity": 0.925,
+        "repetition_score": 0.0113,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.3432,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "8d772b5d-4d8b-4087-8925-d9fa514d5bf1",
+      "page_no": 4,
+      "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
+      "text_excerpt": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử…",
+      "word_count": 104,
+      "stylometry_score": 0.3793,
+      "llm_audit_score": 0.0,
+      "combined_score": 0.2086,
+      "level": "low",
+      "reasons": [
+        "Độ dài câu đồng đều bất thường (TB 34.7 từ, độ lệch chuẩn 7.6).",
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": "Đoạn văn này có mức độ cụ thể cao và không có dấu hiệu khuôn mẫu hoặc sáo rỗng. Nó mô tả một bối cảnh nghiên cứu cụ thể về ngành công nghiệp điện ảnh và giải trí, không có cấu trúc câu đối xứng lặp đều hay thiếu chi tiết gắn với cài đặt thực tế.",
+      "verification_question": "Đoạn văn có sử dụng thuật ngữ chuyên ngành cụ thể về ngành công nghiệp điện ảnh như 'hành vi tiêu dùng', 'rạp chiếu phim' không?",
+      "metrics": {
+        "word_count": 104,
+        "sentence_count": 3,
+        "avg_sentence_length": 34.67,
+        "sentence_length_std": 7.59,
+        "burstiness_index": 0.3367,
+        "uniformity_score": 0.6633,
+        "lexical_diversity": 1.0,
+        "repetition_score": 0.0,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.4465,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "9a47adf5-2bb9-44bc-907f-ad0090ddfce4",
+      "page_no": 15,
+      "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Quy tắc nghiệp vụ liên quan: Một phòng chiếu không thể có 2 suất chiếu trong cùng thời điểm. Mỗi phim cần có khoảng nghỉ tối thiểu 15 phút giữa các suất chiếu. Không thể xóa suất chiếu đã có vé được bán.",
+      "word_count": 60,
+      "stylometry_score": 0.2018,
+      "llm_audit_score": null,
+      "combined_score": 0.2018,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 60,
+        "sentence_count": 3,
+        "avg_sentence_length": 20.0,
+        "sentence_length_std": 11.43,
+        "burstiness_index": 0.8793,
+        "uniformity_score": 0.1207,
+        "lexical_diversity": 0.5812,
+        "repetition_score": 0.1055,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.0929,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "bfa0bb2a-eabe-4182-9423-ee3e382fbe0c",
+      "page_no": 17,
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 8: Mô tả thông tin về use-case 'U-ADM-03 Xem thông kê doanh thu' Bảng 9: Mô tả thông tin về use-case 'U-ADM-04 Cấu hình hệ thống' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 57,
+      "stylometry_score": 0.1964,
+      "llm_audit_score": null,
+      "combined_score": 0.1964,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 57,
+        "sentence_count": 1,
+        "avg_sentence_length": 57.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.4901,
+        "repetition_score": 0.3915,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.7018,
+        "style_shift_score": 0.5281,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "6bcee56a-0ebc-45fe-87c8-ac723ceba73b",
+      "page_no": 4,
+      "section_title": "2.1 Mô tả hệ thống",
+      "text_excerpt": "2.1 Mô tả hệ thống CMS là một hệ thống Web-based Full-stack Application, đóng vai trò như một hệ sinh thái số kết nối khách hàng - nhân viên, quản lý - quản trị viên. Hệ thống cho phép: Khách hàng tra cứu thông tin phim, đặt vé, thanh toán và nhận vé điện tử. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 63,
+      "stylometry_score": 0.1932,
+      "llm_audit_score": null,
+      "combined_score": 0.1932,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 63,
+        "sentence_count": 3,
+        "avg_sentence_length": 21.0,
+        "sentence_length_std": 11.86,
+        "burstiness_index": 0.8689,
+        "uniformity_score": 0.1311,
+        "lexical_diversity": 0.6457,
+        "repetition_score": 0.0531,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.0663,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "af2c95d2-e10d-40c6-a370-2c3b9970ef83",
+      "page_no": 10,
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 1: Mô tả thông tin về use-case 'Đăng ký tài khoản' Bảng 2: Mô tả thông tin về use-case 'Đăng nhập' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 48,
+      "stylometry_score": 0.1932,
+      "llm_audit_score": null,
+      "combined_score": 0.1932,
+      "level": "low",
+      "reasons": [
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 48,
+        "sentence_count": 1,
+        "avg_sentence_length": 48.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.3993,
+        "repetition_score": 0.4129,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8333,
+        "style_shift_score": 0.6189,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "b45c60c3-4a37-4ee3-8010-34401d8ded69",
+      "page_no": 22,
+      "section_title": "9.3.2 Các nhóm API chính",
+      "text_excerpt": "9.3.2 Các nhóm API chính Hệ thống cung cấp RESTful API với base URL: /api/v1. Tất cả các endpoint yêu cầu xác thực qua JWT, ngoại trừ các endpoint công khai như /auth/login và /auth/register. Tài liệu API chỉ tiết được công bố tại Swagger UI theo mẫu {endpoint}/swagger-ui/index.html. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 65,
+      "stylometry_score": 0.1932,
+      "llm_audit_score": null,
+      "combined_score": 0.1932,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 65,
+        "sentence_count": 4,
+        "avg_sentence_length": 16.25,
+        "sentence_length_std": 5.58,
+        "burstiness_index": 0.5287,
+        "uniformity_score": 0.4713,
+        "lexical_diversity": 0.6723,
+        "repetition_score": 0.0491,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.6154,
+        "style_shift_score": 0.1746,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "a55691fe-3596-4047-b746-d2e5a707d44e",
+      "page_no": 11,
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 3: Mô tả thông tin về use-case 'Đăng xuất' Bảng 4: Mô tả thông tin về use-case 'Đặt vé xem phim' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 48,
+      "stylometry_score": 0.1835,
+      "llm_audit_score": null,
+      "combined_score": 0.1835,
+      "level": "low",
+      "reasons": [
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 48,
+        "sentence_count": 1,
+        "avg_sentence_length": 48.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.4255,
+        "repetition_score": 0.3552,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8333,
+        "style_shift_score": 0.5927,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "bf9987d0-5a76-42ba-afd9-7685750e39e9",
+      "page_no": 16,
+      "section_title": "8.3 Use-case diagram and Use-case scenario Admin",
+      "text_excerpt": "8.3 Use-case diagram and Use-case scenario Admin Hình 4: Nhóm use-case quản trị hệ thống Bảng 6: Mô tả thông tin về use-case 'U-ADM-01 Quản lý nhân viên' Bảng 7: Mô tả thông tin về use-case 'U-ADM-02 Quản lý phân quyền' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 58,
+      "stylometry_score": 0.1748,
+      "llm_audit_score": null,
+      "combined_score": 0.1748,
+      "level": "low",
+      "reasons": [
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 58,
+        "sentence_count": 1,
+        "avg_sentence_length": 58.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.3856,
+        "repetition_score": 0.4015,
+        "template_marker_score": 0.0,
+        "specificity_score": 1.0,
+        "style_shift_score": 0.6325,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "ffb49845-f14c-4746-b729-40c5cf55436f",
+      "page_no": 16,
+      "section_title": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Cấp nhất hiện thị thời gian thực: Mọi thay đổi của lịch chiếu phải được phản hồi ngay lên giao diện đặt vẻ của khách hàng và giao diện bán vẻ của nhân viên tại quầy.",
+      "word_count": 53,
+      "stylometry_score": 0.1652,
+      "llm_audit_score": null,
+      "combined_score": 0.1652,
+      "level": "low",
+      "reasons": [
+        "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 53,
+        "sentence_count": 2,
+        "avg_sentence_length": 26.5,
+        "sentence_length_std": 20.5,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.5534,
+        "repetition_score": 0.067,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.0,
+        "style_shift_score": 0.1207,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "7c44acea-f81f-45a6-b591-5c3529f42b51",
+      "page_no": 25,
+      "section_title": "9.4.1 Wireframe chính Front-end Customer",
+      "text_excerpt": "9.4.1 Wireframe chính Front-end Customer Hình 7: Các màn hình chính của phía khách hàng: Trang chủ và Chi tiết phim Hình 8: Các màn hình đặt vé của khách hàng: Chọn ghế và Thanh toán ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 46,
+      "stylometry_score": 0.1529,
+      "llm_audit_score": null,
+      "combined_score": 0.1529,
+      "level": "low",
+      "reasons": [
+        "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 46,
+        "sentence_count": 1,
+        "avg_sentence_length": 46.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.4196,
+        "repetition_score": 0.1433,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8696,
+        "style_shift_score": 0.5899,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "42bc3ac1-180a-4561-80b4-23dd136f5dad",
+      "page_no": 14,
+      "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager",
+      "text_excerpt": "8.2 Use-case diagram and Use-case scenario Staff and Manager Hình 3: Nhóm use-case các chức năng chính của nhân sự Bảng 5: Mô tả thông tin về use-case 'Quản lý lịch chiếu' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 44,
+      "stylometry_score": 0.1328,
+      "llm_audit_score": null,
+      "combined_score": 0.1328,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 44,
+        "sentence_count": 1,
+        "avg_sentence_length": 44.0,
+        "sentence_length_std": 0.0,
+        "burstiness_index": 0.55,
+        "uniformity_score": 0.3,
+        "lexical_diversity": 0.4687,
+        "repetition_score": 0.0797,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.9091,
+        "style_shift_score": 0.5064,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "7a8e37a7-10a0-4ee7-b10e-c9a890ba9fa4",
+      "page_no": 19,
+      "section_title": "9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema.",
+      "text_excerpt": "9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema. - id: Thường cố định là 1. - emailNotification: Bật/tất thông báo qua email. – orderExpirationMinutes: Thời gian hết hạn của đơn hàng chờ thanh toán. - autoCancelEnabled: Tự động hủy đơn hàng quá hạn. – seatSyncInterval: Khoảng thời gian đồng bộ trạng thái ghế. - primaryColor: Màu sắc chủ đạo của giao diện. - currency, cu…",
+      "word_count": 87,
+      "stylometry_score": 0.1307,
+      "llm_audit_score": null,
+      "combined_score": 0.1307,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 87,
+        "sentence_count": 6,
+        "avg_sentence_length": 14.5,
+        "sentence_length_std": 5.5,
+        "burstiness_index": 0.5836,
+        "uniformity_score": 0.4164,
+        "lexical_diversity": 0.8775,
+        "repetition_score": 0.0184,
+        "template_marker_score": 0.0,
+        "specificity_score": 1.0,
+        "style_shift_score": 0.4005,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "cf282004-bcd1-49cc-979a-2dd90ce9dee6",
+      "page_no": 9,
+      "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính 8.1 Use-case diagram and Use-case scenario Customer Hình 1: Nhóm use-case quản lý tài khoản và thông tin cơ bản ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 48,
+      "stylometry_score": 0.1126,
+      "llm_audit_score": null,
+      "combined_score": 0.1126,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 48,
+        "sentence_count": 2,
+        "avg_sentence_length": 24.0,
+        "sentence_length_std": 18.0,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.478,
+        "repetition_score": 0.0783,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.4167,
+        "style_shift_score": 0.1531,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "d111e574-afdb-4233-8884-bdc81261351b",
+      "page_no": 19,
+      "section_title": "9.2.1.3 Seat (Ghế) Đại diện cho một vị trí ngồi trong phòng chiếu.",
+      "text_excerpt": "9.2.1.3 Seat (Ghế) Đại diện cho một vị trí ngồi trong phòng chiếu. – id (Composite PK): Bao gồm branchId, roomNumber, row và number. - sType: Loại ghế (1: Standard, 2: VIP, 3: Sweetbox). - sPrice: Giá phụ thu hoặc giá cụ thể của ghế. - sStatus: Trạng thái ghế (đang sử dụng hoặc bảo trì). – screenRoom (Many-to-One): Phòng chiếu chứa ghế này.",
+      "word_count": 64,
+      "stylometry_score": 0.094,
+      "llm_audit_score": null,
+      "combined_score": 0.094,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 64,
+        "sentence_count": 4,
+        "avg_sentence_length": 16.0,
+        "sentence_length_std": 6.96,
+        "burstiness_index": 0.6696,
+        "uniformity_score": 0.3304,
+        "lexical_diversity": 0.6591,
+        "repetition_score": 0.0511,
+        "template_marker_score": 0.0,
+        "specificity_score": 1.0,
+        "style_shift_score": 0.1657,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "c1e03320-daeb-4bd6-8c12-9a3a14542bcf",
+      "page_no": 22,
+      "section_title": "9.2.5 Phân hệ Products (Sản phẩm phụ trợ)",
+      "text_excerpt": "9.2.5 Phân hệ Products (Sản phẩm phụ trợ) 9.2.5.1 AddonItem (Sản phẩm đi kèm) Lớp cơ sở cho các sản phẩm bán thêm. Kế thừa: Được chia thành FoodDrink và Merchandise thông qua chiến lược JOINED. Quan hệ: Thuộc về một Order.",
+      "word_count": 47,
+      "stylometry_score": 0.0786,
+      "llm_audit_score": null,
+      "combined_score": 0.0786,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 47,
+        "sentence_count": 3,
+        "avg_sentence_length": 15.67,
+        "sentence_length_std": 9.18,
+        "burstiness_index": 0.9012,
+        "uniformity_score": 0.0988,
+        "lexical_diversity": 0.4889,
+        "repetition_score": 0.1317,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8511,
+        "style_shift_score": 0.2597,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "ee1840b6-dd52-4fde-995a-8839bb5b4d2d",
+      "page_no": 21,
+      "section_title": "Thuộc tính:",
+      "text_excerpt": "- total: Tổng số tiền thanh toán. - orderStatus: Trang thái (PENDING, PAID, CANCELLED). - customer (Many-to-One): Khách hàng đặt vé (có thể null nếu khách lẻ tại quầy). - employee (Many-to-One): Nhân viên thực hiện bán vế tại quầy. – tickets (One-to-Many): Danh sách vé trong đơn hàng. – addonItems (One-to-Many): Các sản phẩm bắp nước mua kèm.",
+      "word_count": 61,
+      "stylometry_score": 0.0759,
+      "llm_audit_score": null,
+      "combined_score": 0.0759,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 61,
+        "sentence_count": 4,
+        "avg_sentence_length": 15.25,
+        "sentence_length_std": 11.03,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.5487,
+        "repetition_score": 0.1516,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.6557,
+        "style_shift_score": 0.2071,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "ca255495-c13b-4149-bb78-802e4e078dea",
+      "page_no": 18,
+      "section_title": "9.2.1 Phân hệ Cinema (Quản lý Rap)",
+      "text_excerpt": "9.2.1 Phân hệ Cinema (Quản lý Rap) 9.2.1.1 Branch (Chi nhánh) Lớp đại diện cho một chi nhánh rap chiếu phim. - branchId: ID định danh duy nhất (Primary Key). - isActive: Trạng thái hoạt động của chi nhánh. - phoneNumbers: Danh sách các số điện thoại liên lạc (thuộc tính đa trị). – manager (Many-to-One): Nhân viên quản lý chi nhánh. – screenRooms (One-to-Many): Danh sách các phòng chiếu thuộc chi nhánh. 9.2.1.2 Screen…",
+      "word_count": 102,
+      "stylometry_score": 0.0576,
+      "llm_audit_score": null,
+      "combined_score": 0.0576,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 102,
+        "sentence_count": 6,
+        "avg_sentence_length": 17.0,
+        "sentence_length_std": 10.55,
+        "burstiness_index": 0.9549,
+        "uniformity_score": 0.0451,
+        "lexical_diversity": 0.6247,
+        "repetition_score": 0.28,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.9804,
+        "style_shift_score": 0.1141,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "0155a645-16e9-4a61-8400-8ee81e86df76",
+      "page_no": 19,
+      "section_title": "9.2.1 Phân hệ Cinema (Quản lý Rap)",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính – id (Composite PK): Bao gồm branchId và roomNumber. - rType: Loại phòng (Standard, IMAX, 3D...). - basePrice: Giá vé cơ bản cho phòng này. - rCapacity: Sức chưa (tổng số ghế). - branch (Many-to-One): Chi nhánh sở hữu phòng chiếu này. – seats (One-to-Many): Danh sách các ghế trong phòng.",
+      "word_count": 66,
+      "stylometry_score": 0.0523,
+      "llm_audit_score": null,
+      "combined_score": 0.0523,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 66,
+        "sentence_count": 6,
+        "avg_sentence_length": 11.0,
+        "sentence_length_std": 6.43,
+        "burstiness_index": 0.8992,
+        "uniformity_score": 0.1008,
+        "lexical_diversity": 0.6631,
+        "repetition_score": 0.0505,
+        "template_marker_score": 0.0,
+        "specificity_score": 1.0,
+        "style_shift_score": 0.2557,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "5fcbd769-ed74-4b50-baaf-cbbab8a733ea",
+      "page_no": 28,
+      "section_title": "9.4.2 Wireframe chính Front-end Dashboard",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Hình 12: Dashboard quản lý đơn vé và báo cáo phân tích Hình 13: Dashboard quản lý nhân sự và cấu hình hệ thống ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 48,
+      "stylometry_score": 0.052,
+      "llm_audit_score": null,
+      "combined_score": 0.052,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 48,
+        "sentence_count": 2,
+        "avg_sentence_length": 24.0,
+        "sentence_length_std": 18.0,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.4518,
+        "repetition_score": 0.136,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8333,
+        "style_shift_score": 0.1793,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "ddc51203-66a2-4712-9d8e-c3a5ed0aee76",
+      "page_no": 29,
+      "section_title": "9.4.2 Wireframe chính Front-end Dashboard",
+      "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Hình 14: Dashboard quản lý chi nhánh và khách hàng Hình 15: Dashboard quản lý mã giảm giá và sản phẩm phụ trợ ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 47,
+      "stylometry_score": 0.0482,
+      "llm_audit_score": null,
+      "combined_score": 0.0482,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 47,
+        "sentence_count": 2,
+        "avg_sentence_length": 23.5,
+        "sentence_length_std": 17.5,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.4623,
+        "repetition_score": 0.1356,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.8511,
+        "style_shift_score": 0.1602,
+        "matched_markers": []
+      }
+    },
+    {
+      "segment_id": "fd9f4119-c28d-4cff-ae8b-9f613f1e00c8",
+      "page_no": 19,
+      "section_title": "9.2.2 Phân hệ Movie (Quản lý Phim)",
+      "text_excerpt": "9.2.2 Phân hệ Movie (Quản lý Phim) 9.2.2.1 Movie (Phim) Lớp trung tâm lưu trữ thông tin về các bộ phim. – releaseDate, closingDate: Ngày khởi chiếu và kết thúc. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
+      "word_count": 41,
+      "stylometry_score": 0.0444,
+      "llm_audit_score": null,
+      "combined_score": 0.0444,
+      "level": "low",
+      "reasons": [
+        "Văn phong nằm trong ngưỡng bình thường của báo cáo kỹ thuật."
+      ],
+      "llm_rationale": null,
+      "verification_question": null,
+      "metrics": {
+        "word_count": 41,
+        "sentence_count": 2,
+        "avg_sentence_length": 20.5,
+        "sentence_length_std": 13.5,
+        "burstiness_index": 1.0,
+        "uniformity_score": 0.0,
+        "lexical_diversity": 0.42,
+        "repetition_score": 0.1505,
+        "template_marker_score": 0.0,
+        "specificity_score": 0.9756,
+        "style_shift_score": 0.2455,
+        "matched_markers": []
+      }
+    }
+  ],
+  "instructor_notes": [],
+  "created_at": "2026-11-27T12:15:32.068996Z"
+}

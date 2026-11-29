@@ -12,6 +12,10 @@ from app.repositories.pipeline_repository import PipelineRepository
 from app.repositories.submission_repository import SubmissionRepository
 from app.schemas.p1_schema import (
     CriterionScoringResult,
+    DefenseQuestion,
+    DefenseQuestionCreateRequest,
+    DefenseQuestionsResponse,
+    GenerateDefenseQuestionsRequest,
     P1ResultStatus,
     Pipeline1Config,
     Pipeline1DetailResult,
@@ -190,22 +194,67 @@ class Pipeline1Service:
             total_normalized < 0.5
         )
 
-        # 10. Tạo Executive Summary tổng hợp
-        criteria_summaries = [
-            {
-                "code": r.criterion_code,
-                "title": r.criterion_title,
-                "mean_score": r.mean_raw_score,
-                "strengths": r.strengths,
-                "weaknesses": r.weaknesses,
-                "consensus_rationale": r.consensus_rationale,
-            }
-            for r in criteria_results
-        ]
-        executive_summary = await self.evaluator.generate_executive_summary(
-            submission_title=sections[0].title if sections else None,
-            criteria_summaries=criteria_summaries,
+        # 10. Tạo Executive Summary + Điểm mạnh/yếu chính + Câu hỏi phản biện cho giảng viên
+        pack_by_crit = {p.criterion_id: p for p in evidence_packs}
+        criteria_summaries = []
+        for r in criteria_results:
+            matched_pack = pack_by_crit.get(r.criterion_id)
+            first_ev = (
+                next((e for e in matched_pack.evidence_items if e.page_no), None)
+                if matched_pack
+                else None
+            )
+            criteria_summaries.append(
+                {
+                    "code": r.criterion_code,
+                    "title": r.criterion_title,
+                    "mean_score": r.mean_raw_score,
+                    "uncertainty_flag": r.uncertainty_flag,
+                    "variance": r.variance,
+                    "strengths": r.strengths[:2],
+                    "weaknesses": r.weaknesses[:2],
+                    "suggestions": r.improvement_suggestions[:2],
+                    "top_page": first_ev.page_no if first_ev else None,
+                    "top_section": first_ev.section_title if first_ev else None,
+                }
+            )
+
+        project_title: str | None = None
+        if hasattr(self.p1_repository, "get_project_title"):
+            raw_title = await self.p1_repository.get_project_title(submission.project_id)
+            if isinstance(raw_title, str) and raw_title.strip():
+                project_title = raw_title.strip()
+
+        clean_title = project_title or next(
+            (
+                s.title
+                for s in sections[:5]
+                if s.title and "mục lục" not in s.title.lower() and len(s.title) <= 120
+            ),
+            None,
         )
+        if hasattr(self.evaluator, "generate_review_synthesis"):
+            synthesis = await self.evaluator.generate_review_synthesis(
+                submission_title=clean_title,
+                criteria_summaries=criteria_summaries,
+            )
+        else:
+            fallback = LLMRubricEvaluator._build_fallback_synthesis(criteria_summaries)
+            summary_str = await self.evaluator.generate_executive_summary(
+                submission_title=clean_title,
+                criteria_summaries=criteria_summaries,
+            )
+            synthesis = {
+                **fallback,
+                "executive_summary": summary_str or fallback["executive_summary"],
+            }
+        executive_summary = str(synthesis.get("executive_summary") or "")
+        key_strengths = list(synthesis.get("key_strengths") or [])
+        key_weaknesses = list(synthesis.get("key_weaknesses") or [])
+        defense_questions = [
+            DefenseQuestion.model_validate(q)
+            for q in (synthesis.get("defense_questions") or [])
+        ]
 
         # 11. Lưu kết quả chi tiết tổng thể
         finished_at = datetime.now(UTC)
@@ -219,7 +268,11 @@ class Pipeline1Service:
             submission_id=submission_id,
             rubric_version_id=submission.rubric_version_id,
             pipeline_run_id=run.id,
-            status=P1ResultStatus.REQUIRES_REVIEW.value if requires_human_review else P1ResultStatus.SUCCEEDED.value,
+            status=(
+                P1ResultStatus.REQUIRES_REVIEW.value
+                if requires_human_review
+                else P1ResultStatus.SUCCEEDED.value
+            ),
             scoring_method=scoring_config.scoring_method,
             total_raw_score=round(total_raw, 3),
             total_max_score=10.0,
@@ -227,6 +280,9 @@ class Pipeline1Service:
             mean_variance=round(mean_variance, 4),
             requires_human_review=requires_human_review,
             executive_summary=executive_summary,
+            key_strengths=key_strengths,
+            key_weaknesses=key_weaknesses,
+            defense_questions=defense_questions,
             model_version=self.evaluator.model or None,
             started_at=run.started_at,
             finished_at=finished_at,
@@ -264,6 +320,115 @@ class Pipeline1Service:
     async def get_results(self, submission_id: UUID) -> Pipeline1DetailResult | None:
         """Lấy kết quả đánh giá chi tiết Pipeline 1."""
         return await self.p1_repository.get_latest_detail_result(submission_id)
+
+    async def generate_more_defense_questions(
+        self,
+        submission_id: UUID,
+        req: GenerateDefenseQuestionsRequest,
+    ) -> DefenseQuestionsResponse:
+        """Sinh thêm câu hỏi phản biện mới (1 lượt LLM) và lưu vào kết quả P1 hiện tại."""
+        detail = await self.p1_repository.get_latest_detail_result(submission_id)
+        if detail is None:
+            raise AppError(
+                ErrorCode.NOT_FOUND,
+                "Bài nộp chưa có kết quả đánh giá Pipeline 1 để sinh thêm câu hỏi phản biện",
+            )
+
+        submission = await self.submission_repository.get(submission_id)
+        project_title: str | None = None
+        if submission is not None and hasattr(self.p1_repository, "get_project_title"):
+            raw_title = await self.p1_repository.get_project_title(submission.project_id)
+            if isinstance(raw_title, str) and raw_title.strip():
+                project_title = raw_title.strip()
+
+        criteria_summaries = []
+        for c in detail.criteria_results:
+            first_ev = next((e for e in c.evidence_items if e.page_no), None)
+            criteria_summaries.append(
+                {
+                    "code": c.criterion_code,
+                    "title": c.criterion_title,
+                    "mean_score": c.mean_raw_score,
+                    "uncertainty_flag": c.uncertainty_flag,
+                    "variance": c.variance,
+                    "strengths": c.strengths[:2],
+                    "weaknesses": c.weaknesses[:2],
+                    "suggestions": c.improvement_suggestions[:2],
+                    "top_page": first_ev.page_no if first_ev else None,
+                    "top_section": first_ev.section_title if first_ev else None,
+                }
+            )
+
+        existing = [q.model_dump(mode="json") for q in detail.defense_questions]
+        new_items = await self.evaluator.generate_additional_defense_questions(
+            submission_title=project_title,
+            criteria_summaries=criteria_summaries,
+            existing_questions=existing,
+            count=req.count,
+            criterion_code=req.criterion_code,
+            focus_note=req.focus_note,
+        )
+        merged = existing + new_items
+        await self.p1_repository.update_latest_defense_questions(submission_id, merged)
+        validated = [DefenseQuestion.model_validate(item) for item in merged]
+        return DefenseQuestionsResponse(
+            submission_id=submission_id,
+            added_count=len(new_items),
+            defense_questions=validated,
+        )
+
+    async def add_manual_defense_question(
+        self,
+        submission_id: UUID,
+        req: DefenseQuestionCreateRequest,
+    ) -> DefenseQuestionsResponse:
+        """Giảng viên tự thêm câu hỏi phản biện riêng và lưu vào kết quả P1."""
+        detail = await self.p1_repository.get_latest_detail_result(submission_id)
+        if detail is None:
+            raise AppError(
+                ErrorCode.NOT_FOUND,
+                "Bài nộp chưa có kết quả đánh giá Pipeline 1",
+            )
+
+        existing = [q.model_dump(mode="json") for q in detail.defense_questions]
+        new_q = DefenseQuestion(
+            topic=req.topic.strip(),
+            related_criterion_code=(
+                req.related_criterion_code.strip() if req.related_criterion_code else None
+            ),
+            page_no=req.page_no,
+            section_title=req.section_title.strip() if req.section_title else None,
+            question=req.question.strip(),
+            expected_points=req.expected_points.strip(),
+        )
+        merged = existing + [new_q.model_dump(mode="json")]
+        await self.p1_repository.update_latest_defense_questions(submission_id, merged)
+        return DefenseQuestionsResponse(
+            submission_id=submission_id,
+            added_count=1,
+            defense_questions=[DefenseQuestion.model_validate(item) for item in merged],
+        )
+
+    async def delete_defense_question(
+        self,
+        submission_id: UUID,
+        question_index: int,
+    ) -> DefenseQuestionsResponse:
+        """Xóa 1 câu hỏi phản biện theo vị trí trong danh sách."""
+        detail = await self.p1_repository.get_latest_detail_result(submission_id)
+        if detail is None:
+            raise AppError(ErrorCode.NOT_FOUND, "Bài nộp chưa có kết quả đánh giá Pipeline 1")
+        if question_index < 0 or question_index >= len(detail.defense_questions):
+            raise AppError(ErrorCode.BAD_REQUEST, "Vị trí câu hỏi không hợp lệ")
+
+        existing = [q.model_dump(mode="json") for q in detail.defense_questions]
+        existing.pop(question_index)
+        await self.p1_repository.update_latest_defense_questions(submission_id, existing)
+        return DefenseQuestionsResponse(
+            submission_id=submission_id,
+            added_count=0,
+            defense_questions=[DefenseQuestion.model_validate(item) for item in existing],
+        )
 
     @staticmethod
     def _fingerprint(payload: object) -> str:

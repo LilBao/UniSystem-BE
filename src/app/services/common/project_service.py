@@ -13,7 +13,7 @@ from app.schemas.project_schema import (
     ProjectUpdate,
 )
 
-_DEFAULT_LOCAL_USER_ID = UUID("00000000-0000-4000-8000-000000000001")
+_DEFAULT_LOCAL_USER_ID = UUID("00000000-0000-4000-8000-000000000101")
 
 _VALID_PROJECT_TRANSITIONS: dict[str, set[str]] = {
     "draft": {"open", "archived"},

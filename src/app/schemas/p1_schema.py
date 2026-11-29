@@ -74,7 +74,38 @@ class CriterionScoringResult(BaseModel):
     strengths: list[str] = Field(default_factory=list)
     weaknesses: list[str] = Field(default_factory=list)
     cited_evidence: list[str] = Field(default_factory=list)
+    evidence_items: list[CriterionEvidenceItem] = Field(default_factory=list)
     improvement_suggestions: list[str] = Field(default_factory=list)
+
+
+class DefenseQuestion(BaseModel):
+    topic: str = Field(min_length=1)
+    related_criterion_code: str | None = None
+    page_no: int | None = None
+    section_title: str | None = None
+    question: str = Field(min_length=1)
+    expected_points: str = ""
+
+
+class GenerateDefenseQuestionsRequest(BaseModel):
+    count: int = Field(default=3, ge=1, le=5)
+    criterion_code: str | None = None
+    focus_note: str | None = Field(default=None, max_length=500)
+
+
+class DefenseQuestionCreateRequest(BaseModel):
+    topic: str = Field(min_length=1, max_length=200)
+    related_criterion_code: str | None = None
+    page_no: int | None = Field(default=None, ge=1)
+    section_title: str | None = None
+    question: str = Field(min_length=1, max_length=2000)
+    expected_points: str = Field(default="", max_length=1000)
+
+
+class DefenseQuestionsResponse(BaseModel):
+    submission_id: UUID
+    added_count: int = 0
+    defense_questions: list[DefenseQuestion] = Field(default_factory=list)
 
 
 class Pipeline1DetailResult(BaseModel):
@@ -89,6 +120,9 @@ class Pipeline1DetailResult(BaseModel):
     mean_variance: float = Field(default=0.0, ge=0.0)
     requires_human_review: bool = False
     executive_summary: str
+    key_strengths: list[str] = Field(default_factory=list)
+    key_weaknesses: list[str] = Field(default_factory=list)
+    defense_questions: list[DefenseQuestion] = Field(default_factory=list)
     model_version: str | None = None
     started_at: datetime | None = None
     finished_at: datetime | None = None

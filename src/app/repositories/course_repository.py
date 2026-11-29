@@ -123,3 +123,28 @@ class CourseRepository:
 
     async def get_user(self, user_id: UUID) -> User | None:
         return await self.session.get(User, user_id)
+
+    async def ensure_shadow_user(
+        self,
+        *,
+        user_id: UUID,
+        email: str,
+        display_name: str,
+        global_role: str,
+        is_active: bool = True,
+    ) -> User:
+        existing = await self.session.get(User, user_id)
+        if existing is not None:
+            return existing
+        normalized_email = email.strip().lower() or f"{user_id}@auth.local"
+        user = User(
+            id=user_id,
+            email=normalized_email,
+            display_name=display_name.strip() or normalized_email,
+            global_role=global_role,
+            is_active=is_active,
+        )
+        self.session.add(user)
+        await self.session.flush()
+        await self.session.refresh(user)
+        return user

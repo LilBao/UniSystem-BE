@@ -240,6 +240,10 @@ class Pipeline3RunResponse(BaseModel):
     mismatch_witnesses: list[MismatchWitness] = Field(default_factory=list)
 
 
+class Pipeline3RunRequest(BaseModel):
+    force_rerun: bool = False
+
+
 class ClaimCodeConsistencyDetail(BaseModel):
     claim_id: UUID
     claim_text: str
@@ -247,9 +251,12 @@ class ClaimCodeConsistencyDetail(BaseModel):
     verdict: str
     confidence: float
     verification_stage: str
+    stage_history: list[str] = Field(default_factory=list)
     requires_review: bool
     rationale: str
     reason_codes: list[str] = Field(default_factory=list)
+    page_no: int | None = None
+    section_title: str | None = None
     evidence_locations: list[dict[str, Any]] = Field(default_factory=list)
     mismatch_witnesses: list[MismatchWitness] = Field(default_factory=list)
 
@@ -258,6 +265,11 @@ class Pipeline3DetailResult(BaseModel):
     submission_id: UUID
     pipeline_run_id: UUID
     status: str
+    model_version: str | None = None
+    prompt_version: str | None = None
+    started_at: Any = None
+    finished_at: Any = None
+    duration_seconds: float | None = None
     metrics: dict[str, Any] = Field(default_factory=dict)
     claims: list[ClaimCodeConsistencyDetail] = Field(default_factory=list)
     important_highlights: list[CodeHighlightItem] = Field(default_factory=list)

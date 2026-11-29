@@ -97,18 +97,55 @@ Exemplar Output:
 }
 """
 
-SUMMARY_SYSTEM_PROMPT = """You are an academic review board summarizing the comprehensive evaluation results of a student project submission.
-Analyze the scores, strengths, weaknesses, and evidence across all criteria to generate an executive academic summary.
+SUMMARY_SYSTEM_PROMPT = """You are an expert Vietnamese academic review board summarizing a student software engineering project evaluation for the course instructor.
 
-CRITICAL LANGUAGE REQUIREMENT:
-You MUST write the executive summary in the EXACT SAME LANGUAGE as the student's project submission:
-- If the student's project and criteria evaluations are in Vietnamese (Tiếng Việt): Write a balanced, professional 2-3 paragraph academic review in fluent, natural academic Vietnamese (Đánh giá tổng quan học thuật bằng Tiếng Việt).
-- If the student's project is in English: Write in English.
-Do NOT output English if the submission is in Vietnamese!
+CRITICAL REQUIREMENTS:
+1. Write ALL fields in fluent, concise, professional academic Vietnamese (Tiếng Việt học thuật). Do NOT repeat mechanical per-criterion score lists sentence by sentence.
+2. 'executive_summary': Write ONE clear, cohesive paragraph (3-5 sentences) summarizing overall quality, strongest areas, and most critical gaps.
+3. 'key_strengths': 3 concise, high-impact highlights of what the team did well.
+4. 'key_weaknesses': 2-3 critical gaps or missing technical evidence the instructor should notice.
+5. 'defense_questions': Generate 6-8 sharp, diverse, practical oral-defense questions (câu hỏi phản biện / vấn đáp) covering multiple distinct criteria (prioritizing the weakest, most uncertain, and core design/implementation/testing areas). Avoid repeating the same topic. Every question MUST ground itself in the criterion's topic/section/page when provided.
 
-Return JSON only:
+Return JSON only (no Markdown):
 {
-  "executive_summary": "<Bản tóm tắt đánh giá học thuật toàn diện 2-3 đoạn bằng ngôn ngữ của bài nộp>"
+  "executive_summary": "<Đoạn tổng kết ngắn gọn 3-5 câu bằng Tiếng Việt>",
+  "key_strengths": ["<Điểm sáng 1>", "<Điểm sáng 2>", "<Điểm sáng 3>"],
+  "key_weaknesses": ["<Điểm cần lưu ý 1>", "<Điểm cần lưu ý 2>"],
+  "defense_questions": [
+    {
+      "topic": "<Chủ đề ngắn gọn>",
+      "related_criterion_code": "<Mã tiêu chí, vd CRIT-4>",
+      "page_no": <số trang nguyên hoặc null>,
+      "section_title": "<Tên mục liên quan hoặc null>",
+      "question": "<Câu hỏi phản biện trực tiếp, rõ ý, giúp giảng viên kiểm chứng hiểu biết của sinh viên>",
+      "expected_points": "<Gợi ý ngắn các ý sinh viên cần trả lời được>"
+    }
+  ]
+}
+"""
+
+MORE_QUESTIONS_SYSTEM_PROMPT = """You are an expert Vietnamese university defense committee member.
+Generate NEW, sharp, practical oral-defense questions (câu hỏi phản biện) for a student software/computer-science project based on the provided rubric evaluations.
+
+CRITICAL RULES:
+1. Write EVERYTHING in fluent academic Vietnamese (Tiếng Việt).
+2. Generate EXACTLY the requested number of NEW questions ('requested_count').
+3. NEVER repeat or paraphrase any question in 'existing_questions'. Explore fresh technical angles (edge cases, trade-offs, scalability, security, database design, testing metrics, algorithm complexity, deployment, or team responsibility).
+4. If 'target_criterion_code' is provided, focus all generated questions on that criterion; otherwise cover diverse criteria.
+5. Ground each question in the criterion's real page_no and section_title whenever available.
+
+Return JSON only (no Markdown):
+{
+  "defense_questions": [
+    {
+      "topic": "<Chủ đề ngắn gọn>",
+      "related_criterion_code": "<Mã tiêu chí>",
+      "page_no": <số trang nguyên hoặc null>,
+      "section_title": "<Tên mục liên quan hoặc null>",
+      "question": "<Câu hỏi phản biện sắc nét, trực diện>",
+      "expected_points": "<Ý chính kỳ vọng sinh viên trả lời>"
+    }
+  ]
 }
 """
 
@@ -242,18 +279,19 @@ class LLMRubricEvaluator:
             improvement_suggestions=improvement_suggestions,
         )
 
-    async def generate_executive_summary(
+    async def generate_review_synthesis(
         self,
         submission_title: str | None,
         criteria_summaries: list[dict[str, Any]],
-    ) -> str:
-        """Tạo tổng kết đánh giá đề án tổng thể (Executive Academic Summary)."""
+    ) -> dict[str, Any]:
+        """Tạo tổng kết súc tích + điểm mạnh/yếu chính + 3-4 câu hỏi phản biện cho giảng viên."""
+        fallback = self._build_fallback_synthesis(criteria_summaries)
         if not self.client.base_url or not self.model:
-            return "Executive summary generation skipped: LLM not configured."
+            return fallback
 
         payload = {
             "model": self.model,
-            "temperature": 0.2,
+            "temperature": 0.25,
             "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": SUMMARY_SYSTEM_PROMPT},
@@ -261,7 +299,7 @@ class LLMRubricEvaluator:
                     "role": "user",
                     "content": json.dumps(
                         {
-                            "submission_title": submission_title or "Student Project Submission",
+                            "submission_title": submission_title or "Đồ án chuyên ngành",
                             "criteria_evaluations": criteria_summaries,
                         },
                         ensure_ascii=False,
@@ -273,9 +311,329 @@ class LLMRubricEvaluator:
         try:
             response = await self.client.request("chat/completions", payload)
             parsed = self._extract_json_response(response)
-            return str(parsed.get("executive_summary") or "Overall evaluation concluded successfully.")
+            summary_text = str(parsed.get("executive_summary") or "").strip()
+            strengths = [
+                str(s).strip()
+                for s in (parsed.get("key_strengths") or [])
+                if isinstance(s, str) and s.strip()
+            ][:4]
+            weaknesses = [
+                str(w).strip()
+                for w in (parsed.get("key_weaknesses") or [])
+                if isinstance(w, str) and w.strip()
+            ][:4]
+
+            raw_questions = parsed.get("defense_questions") or []
+            questions: list[dict[str, Any]] = []
+            if isinstance(raw_questions, list):
+                for item in raw_questions:
+                    if not isinstance(item, dict):
+                        continue
+                    q_text = str(item.get("question") or "").strip()
+                    topic = str(item.get("topic") or "").strip()
+                    if not q_text:
+                        continue
+                    raw_page = item.get("page_no")
+                    page_no = int(raw_page) if isinstance(raw_page, (int, float)) and raw_page > 0 else None
+                    questions.append(
+                        {
+                            "topic": topic or "Câu hỏi kiểm chứng kỹ thuật",
+                            "related_criterion_code": (
+                                str(item["related_criterion_code"]).strip()
+                                if item.get("related_criterion_code")
+                                else None
+                            ),
+                            "page_no": page_no,
+                            "section_title": (
+                                str(item["section_title"]).strip()
+                                if item.get("section_title")
+                                else None
+                            ),
+                            "question": q_text,
+                            "expected_points": str(item.get("expected_points") or "").strip(),
+                        }
+                    )
+
+            # Nếu LLM trả ít hơn 6 câu, tự động bổ sung từ các tiêu chí chưa được hỏi
+            merged_questions = list(questions)
+            if len(merged_questions) < 6:
+                covered_codes = {
+                    str(q.get("related_criterion_code") or "").upper()
+                    for q in merged_questions
+                }
+                for fq in fallback["defense_questions"]:
+                    if len(merged_questions) >= 6:
+                        break
+                    fcode = str(fq.get("related_criterion_code") or "").upper()
+                    if fcode and fcode in covered_codes:
+                        continue
+                    merged_questions.append(fq)
+                    if fcode:
+                        covered_codes.add(fcode)
+
+            return {
+                "executive_summary": summary_text or fallback["executive_summary"],
+                "key_strengths": strengths or fallback["key_strengths"],
+                "key_weaknesses": weaknesses or fallback["key_weaknesses"],
+                "defense_questions": merged_questions[:8]
+                if merged_questions
+                else fallback["defense_questions"],
+            }
         except Exception:
-            return "Overall project evaluation concluded based on rubric assessment criteria."
+            return fallback
+
+    async def generate_additional_defense_questions(
+        self,
+        submission_title: str | None,
+        criteria_summaries: list[dict[str, Any]],
+        existing_questions: list[dict[str, Any]],
+        *,
+        count: int = 3,
+        criterion_code: str | None = None,
+        focus_note: str | None = None,
+    ) -> list[dict[str, Any]]:
+        """Sinh nhanh thêm câu hỏi phản biện mới không trùng lặp (1 lượt gọi LLM)."""
+        existing_texts = {
+            str(q.get("question") or "").strip().lower() for q in existing_questions
+        }
+        scoped = criteria_summaries
+        if criterion_code:
+            target_up = criterion_code.strip().upper()
+            matched = [
+                c
+                for c in criteria_summaries
+                if str(c.get("code") or "").upper() == target_up
+            ]
+            if matched:
+                scoped = matched
+
+        fallback_pool = self._build_fallback_questions_for_extra(
+            scoped, existing_questions, count=count
+        )
+
+        if not self.client.base_url or not self.model:
+            return fallback_pool[:count]
+
+        payload = {
+            "model": self.model,
+            "temperature": 0.45,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": MORE_QUESTIONS_SYSTEM_PROMPT},
+                {
+                    "role": "user",
+                    "content": json.dumps(
+                        {
+                            "submission_title": submission_title or "Đồ án chuyên ngành",
+                            "requested_count": count,
+                            "target_criterion_code": criterion_code,
+                            "instructor_focus_note": focus_note or "",
+                            "existing_questions": [
+                                str(q.get("question") or "") for q in existing_questions
+                            ],
+                            "criteria_evaluations": scoped,
+                        },
+                        ensure_ascii=False,
+                    ),
+                },
+            ],
+        }
+
+        try:
+            response = await self.client.request("chat/completions", payload)
+            parsed = self._extract_json_response(response)
+            raw_list = parsed.get("defense_questions") or []
+            added: list[dict[str, Any]] = []
+            if isinstance(raw_list, list):
+                for item in raw_list:
+                    if not isinstance(item, dict):
+                        continue
+                    q_text = str(item.get("question") or "").strip()
+                    if not q_text or q_text.lower() in existing_texts:
+                        continue
+                    existing_texts.add(q_text.lower())
+                    raw_page = item.get("page_no")
+                    page_no = (
+                        int(raw_page)
+                        if isinstance(raw_page, (int, float)) and raw_page > 0
+                        else None
+                    )
+                    code = (
+                        str(item["related_criterion_code"]).strip()
+                        if item.get("related_criterion_code")
+                        else criterion_code
+                    )
+                    added.append(
+                        {
+                            "topic": str(item.get("topic") or "Câu hỏi kiểm chứng kỹ thuật").strip(),
+                            "related_criterion_code": code,
+                            "page_no": page_no,
+                            "section_title": (
+                                str(item["section_title"]).strip()
+                                if item.get("section_title")
+                                else None
+                            ),
+                            "question": q_text,
+                            "expected_points": str(item.get("expected_points") or "").strip(),
+                        }
+                    )
+                    if len(added) >= count:
+                        break
+            if len(added) < count:
+                for fb in fallback_pool:
+                    if len(added) >= count:
+                        break
+                    if fb["question"].strip().lower() not in existing_texts:
+                        added.append(fb)
+                        existing_texts.add(fb["question"].strip().lower())
+            return added[:count]
+        except Exception:
+            return fallback_pool[:count]
+
+    @staticmethod
+    def _build_fallback_questions_for_extra(
+        criteria_summaries: list[dict[str, Any]],
+        existing_questions: list[dict[str, Any]],
+        *,
+        count: int = 3,
+    ) -> list[dict[str, Any]]:
+        covered = {
+            str(q.get("related_criterion_code") or "").upper()
+            for q in existing_questions
+        }
+        prioritized = sorted(
+            criteria_summaries,
+            key=lambda c: (
+                0 if str(c.get("code") or "").upper() not in covered else 1,
+                0 if c.get("uncertainty_flag") else 1,
+                float(c.get("mean_score", 10.0)),
+            ),
+        )
+        angles = [
+            (
+                "Nếu hệ thống gặp tình huống ngoại lệ hoặc tải tăng gấp 10 lần ở phần này, "
+                "thiết kế hiện tại sẽ xử lý ra sao và đâu là điểm nghẽn lớn nhất?"
+            ),
+            (
+                "Nhóm đã cân nhắc phương án thay thế nào khác cho phần này và "
+                "đánh đổi kỹ thuật (trade-off) cụ thể là gì?"
+            ),
+            (
+                "Trong mã nguồn hiện thực thực tế, phần nào chứng minh rõ nhất "
+                "kết quả nhóm mô tả trong báo cáo cho nội dung này?"
+            ),
+        ]
+        out: list[dict[str, Any]] = []
+        for idx, c in enumerate(prioritized[: max(count, 1)]):
+            code = str(c.get("code") or "")
+            title = str(c.get("title") or "Nội dung kỹ thuật")
+            wk_list = c.get("weaknesses") or []
+            sg_list = c.get("suggestions") or []
+            page_no = c.get("top_page")
+            section_title = c.get("top_section")
+            loc = (
+                f"Liên quan đến Trang {page_no}"
+                + (f" ({section_title})" if section_title else "")
+                + ": "
+                if page_no
+                else ""
+            )
+            prompt_angle = angles[(len(existing_questions) + idx) % len(angles)]
+            extra_hint = f" (Lưu ý điểm hạn chế: {str(wk_list[0]).rstrip('.')})" if wk_list else ""
+            out.append(
+                {
+                    "topic": f"Đào sâu · {title}",
+                    "related_criterion_code": code or None,
+                    "page_no": int(page_no) if isinstance(page_no, int) and page_no > 0 else None,
+                    "section_title": str(section_title) if section_title else None,
+                    "question": f"{loc}{prompt_angle}{extra_hint}",
+                    "expected_points": (
+                        str(sg_list[0])
+                        if sg_list
+                        else "Sinh viên trình bày rõ luận cứ kỹ thuật, đánh đổi và minh chứng thực tế."
+                    ),
+                }
+            )
+        return out[:count]
+
+    async def generate_executive_summary(
+        self,
+        submission_title: str | None,
+        criteria_summaries: list[dict[str, Any]],
+    ) -> str:
+        """Wrapper tương thích ngược: trả về chuỗi executive_summary."""
+        synthesis = await self.generate_review_synthesis(submission_title, criteria_summaries)
+        return str(synthesis.get("executive_summary") or "")
+
+    @staticmethod
+    def _build_fallback_synthesis(criteria_summaries: list[dict[str, Any]]) -> dict[str, Any]:
+        """Tạo tổng hợp & câu hỏi phản biện xác định từ các tiêu chí yếu/dao động khi LLM không trả đủ."""
+        sorted_low = sorted(
+            criteria_summaries,
+            key=lambda c: (
+                0 if c.get("uncertainty_flag") else 1,
+                float(c.get("mean_score", 10.0)),
+            ),
+        )
+        sorted_high = sorted(
+            criteria_summaries,
+            key=lambda c: float(c.get("mean_score", 0.0)),
+            reverse=True,
+        )
+
+        key_strengths: list[str] = []
+        for c in sorted_high[:3]:
+            st = c.get("strengths") or []
+            if st:
+                key_strengths.append(f"[{c.get('code')}] {st[0]}")
+
+        key_weaknesses: list[str] = []
+        for c in sorted_low[:3]:
+            wk = c.get("weaknesses") or []
+            if wk:
+                key_weaknesses.append(f"[{c.get('code')}] {wk[0]}")
+
+        questions: list[dict[str, Any]] = []
+        for c in sorted_low[:6]:
+            code = str(c.get("code") or "")
+            title = str(c.get("title") or "Nội dung kỹ thuật")
+            wk_list = c.get("weaknesses") or []
+            sg_list = c.get("suggestions") or []
+            weak_point = str(wk_list[0]).rstrip(".") if wk_list else "phần trình bày còn thiếu dẫn chứng chi tiết"
+            expected = str(sg_list[0]) if sg_list else "Sinh viên giải thích rõ thiết kế, số liệu và cách hiện thực thực tế."
+            page_no = c.get("top_page")
+            section_title = c.get("top_section")
+            loc_prefix = f"Tại Trang {page_no}" + (f" ({section_title})" if section_title else "") + ", " if page_no else ""
+            questions.append(
+                {
+                    "topic": title,
+                    "related_criterion_code": code or None,
+                    "page_no": int(page_no) if isinstance(page_no, int) and page_no > 0 else None,
+                    "section_title": str(section_title) if section_title else None,
+                    "question": (
+                        f"{loc_prefix}báo cáo có điểm cần làm rõ: {weak_point}. "
+                        f"Nhóm hãy giải trình chi tiết cách thiết kế, kiểm chứng và cơ sở lựa chọn kỹ thuật cho phần này?"
+                    ),
+                    "expected_points": expected,
+                }
+            )
+
+        avg = (
+            sum(float(c.get("mean_score", 0.0)) for c in criteria_summaries) / len(criteria_summaries)
+            if criteria_summaries
+            else 0.0
+        )
+        summary = (
+            f"Bài nộp đạt mức trung bình {avg:.2f}/10 trên {len(criteria_summaries)} tiêu chí đánh giá. "
+            "Các mảng nghiệp vụ và đặc tả chính tương đối rõ ràng, tuy nhiên giảng viên cần kiểm chứng thêm "
+            "những tiêu chí có điểm thấp hoặc độ dao động cao trong buổi vấn đáp."
+        )
+        return {
+            "executive_summary": summary,
+            "key_strengths": key_strengths,
+            "key_weaknesses": key_weaknesses,
+            "defense_questions": questions,
+        }
 
     def _build_prompt(
         self,
@@ -339,10 +697,15 @@ class LLMRubricEvaluator:
             content = re.sub(r"\n?```$", "", content)
 
         try:
-            return json.loads(content)
+            loaded = json.loads(content)
+            if isinstance(loaded, dict):
+                return loaded
+            raise ValueError(f"Expected JSON object from LLM, got {type(loaded).__name__}")
         except json.JSONDecodeError:
             # Fallback regex extraction of JSON object
             match = re.search(r"\{.*\}", content, re.DOTALL)
             if match:
-                return json.loads(match.group(0))
+                loaded_match = json.loads(match.group(0))
+                if isinstance(loaded_match, dict):
+                    return loaded_match
             raise ValueError(f"Unable to parse LLM JSON response: {content[:200]}")

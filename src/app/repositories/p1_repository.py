@@ -5,6 +5,7 @@ from uuid import UUID, uuid4
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.models.academic_model import Project
 from app.models.evaluation_model import (
     EvidenceItem,
     EvidencePack,
@@ -15,21 +16,24 @@ from app.models.evaluation_model import (
 from app.models.layer1_model import Claim, DocumentBlock, DocumentSection
 from app.models.pipeline_model import PipelineRun
 from app.models.rubric_model import RubricCriterion
-from app.models.submission_model import Artifact, Submission
+from app.models.submission_model import Artifact
 from app.schemas.p1_schema import (
+    CriterionEvidenceItem,
     CriterionEvidencePack,
     CriterionScoringResult,
     Pipeline1DetailResult,
-    ScoringMethod,
-    SingleScoreRun,
 )
 
 
 class P1Repository:
-    """Repository phụ trách truy xuất dữ liệu báo cáo/rubric và lưu trữ kết quả đánh giá Pipeline 1."""
+    """Repository truy xuất báo cáo/rubric và lưu trữ kết quả đánh giá Pipeline 1."""
 
     def __init__(self, session: AsyncSession) -> None:
         self.session = session
+
+    async def get_project_title(self, project_id: UUID) -> str | None:
+        project = await self.session.get(Project, project_id)
+        return project.title if project is not None else None
 
     async def list_criteria(self, rubric_version_id: UUID) -> list[RubricCriterion]:
         statement = (
@@ -75,7 +79,7 @@ class P1Repository:
         pack: CriterionEvidencePack,
         result: CriterionScoringResult,
     ) -> UUID:
-        """Lưu EvidencePack, EvidenceItems, PipelineResult, và RubricCriterionScore cho một tiêu chí."""
+        """Lưu EvidencePack, EvidenceItems, PipelineResult và RubricCriterionScore."""
         # 1. Tạo EvidencePack
         evidence_pack = EvidencePack(
             id=uuid4(),
@@ -149,7 +153,10 @@ class P1Repository:
                 "min_score": result.min_score,
                 "max_score": result.max_score,
                 "scoring_method": result.scoring_method.value,
-                "verdict": result.verdict or ("PASS" if result.mean_normalized_score >= 0.5 else "FAIL"),
+                "verdict": (
+                    result.verdict
+                    or ("PASS" if result.mean_normalized_score >= 0.5 else "FAIL")
+                ),
                 "mean_raw_score": result.mean_raw_score,
                 "mean_normalized_score": result.mean_normalized_score,
                 "quality_band": result.quality_band,
@@ -258,11 +265,99 @@ class P1Repository:
                     (pipeline_run.finished_at - pipeline_run.started_at).total_seconds(), 2
                 )
 
-        # Đảm bảo mỗi criterion có trường verdict
+        # Tải evidence_items từ evidence_packs của lượt chạy P1 này để FE hiển thị & highlight PDF
+        evidence_by_criterion: dict[str, list[dict[str, Any]]] = {}
+        if pipeline_run:
+            ev_stmt = (
+                select(EvidencePack.rubric_criterion_id, EvidenceItem)
+                .join(EvidenceItem, EvidenceItem.evidence_pack_id == EvidencePack.id)
+                .where(
+                    EvidencePack.pipeline_run_id == pipeline_run.id,
+                    EvidencePack.rubric_criterion_id.is_not(None),
+                )
+                .order_by(EvidenceItem.retrieval_score.desc().nullslast())
+            )
+            ev_rows = (await self.session.execute(ev_stmt)).all()
+            for crit_id, ev_item in ev_rows:
+                if crit_id is None or not ev_item.text_snapshot:
+                    continue
+                loc = ev_item.location if isinstance(ev_item.location, dict) else {}
+                is_block = ev_item.source_type == "submission_block"
+                item_obj = CriterionEvidenceItem(
+                    block_id=ev_item.source_id if is_block else None,
+                    claim_id=ev_item.source_id if not is_block else None,
+                    text=ev_item.text_snapshot,
+                    section_title=loc.get("section_title"),
+                    page_no=loc.get("page_no"),
+                    block_type=str(loc.get("block_type") or "text"),
+                    relevance_score=float(ev_item.retrieval_score)
+                    if ev_item.retrieval_score is not None
+                    else None,
+                )
+                evidence_by_criterion.setdefault(str(crit_id), []).append(
+                    item_obj.model_dump(mode="json")
+                )
+
+        # Đảm bảo mỗi criterion có trường verdict và evidence_items
         criteria = result_data.get("criteria_results", [])
         for c in criteria:
             if not c.get("verdict"):
                 norm_score = c.get("mean_normalized_score", 0.0)
                 c["verdict"] = "PASS" if norm_score >= 0.5 else "FAIL"
+            crit_key = str(c.get("criterion_id", ""))
+            if not c.get("evidence_items") and crit_key in evidence_by_criterion:
+                c["evidence_items"] = evidence_by_criterion[crit_key]
+
+        # Tương thích các lượt chạy P1 cũ chưa có defense_questions / key_strengths / key_weaknesses
+        if criteria and not result_data.get("defense_questions"):
+            from app.adapters.llm_rubric_evaluator import LLMRubricEvaluator
+
+            compact_summaries = []
+            for c in criteria:
+                ev_items = c.get("evidence_items") or []
+                first_ev = next((e for e in ev_items if e.get("page_no")), None)
+                compact_summaries.append(
+                    {
+                        "code": c.get("criterion_code"),
+                        "title": c.get("criterion_title"),
+                        "mean_score": c.get("mean_raw_score", 0.0),
+                        "uncertainty_flag": bool(c.get("uncertainty_flag", False)),
+                        "strengths": c.get("strengths") or [],
+                        "weaknesses": c.get("weaknesses") or [],
+                        "suggestions": c.get("improvement_suggestions") or [],
+                        "top_page": first_ev.get("page_no") if first_ev else None,
+                        "top_section": first_ev.get("section_title") if first_ev else None,
+                    }
+                )
+            fallback = LLMRubricEvaluator._build_fallback_synthesis(compact_summaries)
+            result_data.setdefault("key_strengths", fallback["key_strengths"])
+            result_data.setdefault("key_weaknesses", fallback["key_weaknesses"])
+            result_data["defense_questions"] = fallback["defense_questions"]
 
         return Pipeline1DetailResult.model_validate(result_data)
+
+    async def update_latest_defense_questions(
+        self,
+        submission_id: UUID,
+        defense_questions: list[dict[str, Any]],
+    ) -> bool:
+        """Cập nhật danh sách defense_questions trong bản ghi Pipeline 1 mới nhất."""
+        statement = (
+            select(PipelineResult)
+            .join(PipelineRun, PipelineRun.id == PipelineResult.pipeline_run_id)
+            .where(
+                PipelineRun.submission_id == submission_id,
+                PipelineRun.pipeline == "P1",
+                PipelineResult.subject_type == "submission",
+            )
+            .order_by(PipelineResult.created_at.desc())
+        )
+        pipeline_result = (await self.session.scalars(statement)).first()
+        if pipeline_result is None or not isinstance(pipeline_result.result, dict):
+            return False
+
+        updated_payload = dict(pipeline_result.result)
+        updated_payload["defense_questions"] = defense_questions
+        pipeline_result.result = updated_payload
+        await self.session.flush()
+        return True

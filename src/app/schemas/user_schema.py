@@ -4,7 +4,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, Field
 
-GlobalRoleLiteral = Literal["user", "admin"]
+GlobalRoleLiteral = Literal["user", "student", "instructor", "admin"]
 
 
 class UserCreate(BaseModel):
@@ -36,3 +36,26 @@ class UserListResponse(BaseModel):
     total: int
     limit: int
     offset: int
+
+
+class CourseMembershipSummaryResponse(BaseModel):
+    course_id: UUID
+    course_code: str
+    course_name: str
+    term: str
+    role: str
+    project_id: UUID | None = None
+    project_title: str | None = None
+
+
+class GroupMembershipSummaryResponse(BaseModel):
+    group_id: UUID
+    project_id: UUID
+    group_name: str
+    role: str
+
+
+class UserMembershipsResponse(BaseModel):
+    user: UserResponse
+    course_memberships: list[CourseMembershipSummaryResponse]
+    group_memberships: list[GroupMembershipSummaryResponse]

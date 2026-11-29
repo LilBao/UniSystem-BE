@@ -1,10 +1,18 @@
+import builtins
 from typing import Any
 from uuid import UUID
 
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.models.academic_model import User
+from app.models.academic_model import (
+    Course,
+    CourseMembership,
+    GroupMember,
+    Project,
+    ProjectGroup,
+    User,
+)
 
 
 class UserRepository:
@@ -64,3 +72,76 @@ class UserRepository:
         await self.session.flush()
         await self.session.refresh(user)
         return user
+
+    async def upsert_from_auth(
+        self,
+        *,
+        user_id: UUID,
+        email: str,
+        display_name: str,
+        global_role: str,
+        is_active: bool = True,
+    ) -> User:
+        """Ensure an authenticated user from UniSystem-Auth exists as a local shadow user."""
+        normalized_email = email.strip().lower()
+        clean_name = display_name.strip() or normalized_email
+        existing = await self.get(user_id)
+        if existing is not None:
+            changed = False
+            if normalized_email and existing.email != normalized_email:
+                other = await self.get_by_email(normalized_email)
+                if other is None or other.id == existing.id:
+                    existing.email = normalized_email
+                    changed = True
+            if existing.display_name != clean_name:
+                existing.display_name = clean_name
+                changed = True
+            if existing.global_role != global_role:
+                existing.global_role = global_role
+                changed = True
+            if existing.is_active != is_active:
+                existing.is_active = is_active
+                changed = True
+            if changed:
+                await self.session.flush()
+                await self.session.refresh(existing)
+            return existing
+
+        by_email = await self.get_by_email(normalized_email) if normalized_email else None
+        if by_email is not None:
+            return by_email
+
+        return await self.create(
+            {
+                "id": user_id,
+                "email": normalized_email or f"{user_id}@auth.local",
+                "display_name": clean_name,
+                "global_role": global_role,
+                "is_active": is_active,
+            }
+        )
+
+    async def list_course_memberships(
+        self, user_id: UUID
+    ) -> builtins.list[tuple[CourseMembership, Course, Project | None]]:
+        statement = (
+            select(CourseMembership, Course, Project)
+            .join(Course, Course.id == CourseMembership.course_id)
+            .outerjoin(Project, Project.course_id == Course.id)
+            .where(CourseMembership.user_id == user_id)
+            .order_by(Course.created_at.desc())
+        )
+        rows = (await self.session.execute(statement)).all()
+        return [(row[0], row[1], row[2]) for row in rows]
+
+    async def list_group_memberships(
+        self, user_id: UUID
+    ) -> builtins.list[tuple[GroupMember, ProjectGroup]]:
+        statement = (
+            select(GroupMember, ProjectGroup)
+            .join(ProjectGroup, ProjectGroup.id == GroupMember.group_id)
+            .where(GroupMember.user_id == user_id)
+            .order_by(GroupMember.joined_at.desc())
+        )
+        rows = (await self.session.execute(statement)).all()
+        return [(row[0], row[1]) for row in rows]

@@ -18,7 +18,7 @@ from app.schemas.course_schema import (
     CourseUpdate,
 )
 
-_DEFAULT_LOCAL_USER_ID = UUID("00000000-0000-4000-8000-000000000001")
+_DEFAULT_LOCAL_USER_ID = UUID("00000000-0000-4000-8000-000000000101")
 
 _VALID_COURSE_TRANSITIONS: dict[str, set[str]] = {
     "draft": {"active", "archived"},
@@ -61,7 +61,16 @@ class CourseService:
             current_user.id if current_user is not None else _DEFAULT_LOCAL_USER_ID
         )
         if not await self.repository.user_exists(creator_id):
-            raise AppError(ErrorCode.NOT_FOUND, "Creator user not found")
+            if current_user is not None and creator_id == current_user.id:
+                await self.repository.ensure_shadow_user(
+                    user_id=current_user.id,
+                    email=current_user.email,
+                    display_name=current_user.display_name,
+                    global_role=current_user.global_role.value,
+                    is_active=current_user.is_active,
+                )
+            else:
+                raise AppError(ErrorCode.NOT_FOUND, "Creator user not found")
 
         code = data.code.strip()
         term = data.term.strip()

@@ -17,6 +17,8 @@ from app.schemas.group_schema import (
     GroupUpdate,
 )
 
+MAX_GROUP_MEMBERS = 3
+
 
 class GroupService:
     def __init__(self, repository: GroupRepository) -> None:
@@ -141,6 +143,12 @@ class GroupService:
                 initial_members.append((member_id, "member"))
                 seen_ids.add(member_id)
 
+        if len(initial_members) > MAX_GROUP_MEMBERS:
+            raise AppError(
+                ErrorCode.BAD_REQUEST,
+                f"Mỗi nhóm đồ án chỉ cho phép tối đa {MAX_GROUP_MEMBERS} sinh viên",
+            )
+
         validated_users: dict[UUID, User] = {}
         for uid, _role in initial_members:
             validated_users[uid] = await self._validate_user_can_join_project_group(
@@ -239,6 +247,13 @@ class GroupService:
 
         if await self.repository.get_member(group_id, data.user_id) is not None:
             raise AppError(ErrorCode.DUPLICATE_RESOURCE, "User is already in this group")
+
+        current_members = await self.repository.list_members(group_id)
+        if len(current_members) >= MAX_GROUP_MEMBERS:
+            raise AppError(
+                ErrorCode.CONFLICT,
+                f"Mỗi nhóm đồ án chỉ cho phép tối đa {MAX_GROUP_MEMBERS} sinh viên",
+            )
 
         user = await self._validate_user_can_join_project_group(
             course_id=project.course_id,

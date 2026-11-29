@@ -13,7 +13,7 @@ CREATE TABLE users (
   id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
   email text NOT NULL UNIQUE,
   display_name text NOT NULL,
-  global_role text NOT NULL DEFAULT 'user' CHECK (global_role IN ('user','admin')),
+  global_role text NOT NULL DEFAULT 'user' CHECK (global_role IN ('user','student','instructor','admin')),
   is_active boolean NOT NULL DEFAULT true,
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now()

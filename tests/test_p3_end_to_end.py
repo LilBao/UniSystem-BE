@@ -12,12 +12,15 @@ from app.models.submission_model import Submission
 from app.schemas.code_graph_schema import CodeGraph, GraphLocation, GraphNode
 from app.schemas.layer1_schema import CodeProvenance
 from app.schemas.p3_schema import (
+    ClaimCodeConsistencyDetail,
     P3WorkItem,
+    Pipeline3DetailResult,
     VisualGraphMetrics,
     VisualGraphNode,
     VisualGraphNodeData,
     VisualGraphResponse,
 )
+from app.schemas.pipeline_schema import PipelineRunResponse
 from app.services.layer2.pipeline3.cascade_execution_service import CascadeExecutionService
 from app.services.layer2.pipeline3.code_highlight_service import CodeHighlightService
 from app.services.layer2.pipeline3.code_semantic_judge_service import CodeSemanticJudgeService
@@ -174,5 +177,79 @@ async def test_pipeline3_api_graph_endpoint() -> None:
             assert data["submission_id"] == str(submission_id)
             assert len(data["nodes"]) == 1
             assert data["metrics"]["total_nodes"] == 1
+    finally:
+        app.dependency_overrides.clear()
+
+
+@pytest.mark.asyncio
+async def test_pipeline3_api_results_and_force_rerun() -> None:
+    submission_id = uuid4()
+    run_id = uuid4()
+    claim_id = uuid4()
+
+    mock_service = AsyncMock()
+    mock_service.run.return_value = PipelineRunResponse(
+        id=run_id,
+        submission_id=submission_id,
+        pipeline="P3",
+        status="requires_review",
+        attempt_no=2,
+        code_version="p3-2",
+        schema_version="1.0",
+        policy_version="p3-consistency-verification-2",
+        input_fingerprint="fp",
+    )
+    mock_service.get_results.return_value = Pipeline3DetailResult(
+        submission_id=submission_id,
+        pipeline_run_id=run_id,
+        status="requires_review",
+        model_version="qwen2.5:7b",
+        prompt_version="code-term-expansion-1+code-judge-2",
+        duration_seconds=42.5,
+        metrics={"total_claims": 1, "consistent_count": 1, "consistency_score": 1.0},
+        claims=[
+            ClaimCodeConsistencyDetail(
+                claim_id=claim_id,
+                claim_text="Backend sử dụng Spring Boot và JWT.",
+                claim_type="implementation",
+                verdict="CONSISTENT",
+                confidence=0.95,
+                verification_stage="SEMANTIC",
+                stage_history=["STRUCTURAL", "SEMANTIC"],
+                requires_review=False,
+                rationale="Khớp với JwtTokenProvider.java",
+                page_no=12,
+                section_title="Kiến trúc hệ thống",
+                evidence_locations=[
+                    {"path": "src/JwtTokenProvider.java", "start_line": 1, "end_line": 50}
+                ],
+            )
+        ],
+        important_highlights=[],
+        mismatch_witnesses=[],
+    )
+
+    app.dependency_overrides[get_pipeline3_service] = lambda: mock_service
+
+    try:
+        transport = ASGITransport(app=app)
+        async with AsyncClient(transport=transport, base_url="http://test") as client:
+            post_resp = await client.post(
+                f"/api/v1/submissions/{submission_id}/pipelines/p3",
+                json={"force_rerun": True},
+            )
+            assert post_resp.status_code == 200
+            mock_service.run.assert_awaited_once_with(submission_id, force_rerun=True)
+
+            get_resp = await client.get(
+                f"/api/v1/submissions/{submission_id}/pipelines/p3/results"
+            )
+            assert get_resp.status_code == 200
+            payload = get_resp.json()
+            assert payload["model_version"] == "qwen2.5:7b"
+            assert payload["duration_seconds"] == 42.5
+            assert payload["claims"][0]["page_no"] == 12
+            assert payload["claims"][0]["section_title"] == "Kiến trúc hệ thống"
+            assert payload["claims"][0]["stage_history"] == ["STRUCTURAL", "SEMANTIC"]
     finally:
         app.dependency_overrides.clear()

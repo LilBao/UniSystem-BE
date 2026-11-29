@@ -4,13 +4,18 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
+from app.controllers.course_controller import router as course_router
+from app.controllers.group_controller import router as group_router
 from app.controllers.pipeline1_controller import router as pipeline1_router
 from app.controllers.pipeline2_controller import router as pipeline2_router
 from app.controllers.pipeline3_controller import router as pipeline3_router
+from app.controllers.pipeline4_controller import router as pipeline4_router
 from app.controllers.project_controller import router as project_router
 from app.controllers.reference_controller import router as reference_router
+from app.controllers.rubric_controller import router as rubric_router
 from app.controllers.submission_controller import router as submission_router
 from app.controllers.submission_controller import scoped_router as submission_scoped_router
 from app.controllers.upload_controller import router as upload_router
@@ -32,11 +37,20 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     yield
 
 
-app = FastAPI(title=get_settings().app_name, version="0.1.0", lifespan=lifespan)
+_settings = get_settings()
+app = FastAPI(title=_settings.app_name, version="0.1.0", lifespan=lifespan)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_settings.cors_origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 app.include_router(user_router)
 app.include_router(course_router)
 app.include_router(project_router)
 app.include_router(group_router)
+app.include_router(rubric_router)
 app.include_router(submission_router)
 app.include_router(submission_scoped_router)
 app.include_router(upload_router)
@@ -44,6 +58,7 @@ app.include_router(reference_router)
 app.include_router(pipeline1_router)
 app.include_router(pipeline2_router)
 app.include_router(pipeline3_router)
+app.include_router(pipeline4_router)
 
 
 @app.exception_handler(RequestValidationError)

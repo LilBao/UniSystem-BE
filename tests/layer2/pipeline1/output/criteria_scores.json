@@ -2,83 +2,82 @@
   {
     "code": "CRIT-1",
     "title": "Đặt vấn đề, Bối cảnh & Mục tiêu đề tài",
-    "weight": 0.1,
-    "quality_band": "good",
-    "mean_raw_score": 7.5,
-    "mean_normalized_score": 0.75,
-    "variance": 0.0,
-    "uncertainty_flag": false,
+    "weight": 0.08,
+    "quality_band": "average",
+    "mean_raw_score": 6.833,
+    "mean_normalized_score": 0.6833,
+    "variance": 1.3333,
+    "uncertainty_flag": true,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.50/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.000)):\nBài báo cáo đã nêu rõ bối cảnh nghiên cứu, lý do chọn đề tài, mục tiêu và phạm vi hệ thống. Tuy nhiên, phân tích về tính cấp thiết thực tiễn của đề tài chưa thật sự sâu sắc. Các bằng chứng từ Trang 4, Mục 1.4 và 1.1 cung cấp thông tin về bối cảnh và lý do chọn đề tài, nhưng chưa phân tích kỹ về thách thức thực tế và sự cấp thiết của đề tài.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 6.83/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 1.333)):\nĐề tài đã nêu rõ bối cảnh thực tiễn và lý do chọn đề tài, mục tiêu và phạm vi của hệ thống. Tuy nhiên, các mục tiêu cụ thể chưa được định lượng rõ ràng. Các bằng chứng từ Trang 4, Mục 1.1, 1.2, 1.4 và 14.2 cung cấp thông tin chi tiết về bối cảnh, mục tiêu và phạm vi của hệ thống. Tuy nhiên, việc thiếu định lượng mục tiêu cụ thể làm giảm mức độ hoàn thiện của nội dung.",
     "cited_evidence": [
-      "Trích dẫn từ BẰNG CHỨNG [TEXT] (Trang 4 | Mục: 1.4 Bối cảnh dự án) và BẰNG CHỨNG [TEXT] (Trang 4 | Mục: 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài)",
-      "Trích dẫn từ Mục 1.4 Bối cảnh dự án (Trang 4)",
-      "Trang 4, Mục 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
-      "Trang 31, Mục 10.2.2 Integration Test",
-      "Trang 12, Mục 7.6 Bảo trì & hỗ trợ"
+      "[Trang 4 | Mục: 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài]",
+      "[Trang 4 | Mục: 1.2 Mục tiêu tài liệu]",
+      "[Trang 4 | Mục: 1.4 Bối cảnh dự án]",
+      "[Trang 4 | Mục: 1.3 Phạm vi hệ thống]",
+      "[Trang 34 | Mục: 14.2 Phạm vi đóng góp]"
     ],
     "strengths": [
-      "Báo cáo đã nêu rõ bối cảnh nghiên cứu và lý do chọn đề tài.",
-      "Đã xác định mục tiêu và phạm vi hệ thống một cách rõ ràng.",
-      "Cung cấp thông tin chi tiết về bối cảnh và lý do chọn đề tài"
+      "Nêu rõ bối cảnh thực tiễn và lý do chọn đề tài",
+      "Mô tả đầy đủ bối cảnh, mục tiêu và phạm vi của hệ thống",
+      "Nêu rõ lý do chọn đề tài, mục tiêu và phạm vi",
+      "Thông tin về bối cảnh thực tiễn và thực trạng quản lý rạp chiếu phim truyền thống",
+      "Đề tài đã nêu rõ bối cảnh thực tế của ngành công nghiệp giải trí, lý do chọn đề tài và mục tiêu cụ thể."
     ],
     "weaknesses": [
-      "Phân tích về tính cấp thiết thực tế của đề tài chưa thật sự sâu sắc.",
-      "Chưa nêu rõ bài toán cốt lõi cần giải quyết.",
-      "Vẫn còn thiếu thông tin về các thách thức cụ thể và cách đề tài giải quyết chúng",
-      "Nội dung chưa sâu sắc về tính cấp thiết thực tiễn và thách thức thực tế"
+      "Thiếu định lượng mục tiêu cụ thể",
+      "Phạm vi giới hạn chưa được khoanh vùng rõ ràng",
+      "Chưa đầy đủ về mục tiêu đo lường được và phạm vi giới hạn",
+      "Mục tiêu và phạm vi chưa được khoanh vùng rõ ràng",
+      "Phạm vi của đề tài chưa được khoanh vùng rõ ràng."
     ],
     "improvement_suggestions": [
-      "Nâng cao phân tích về thách thức thực tế và sự cấp thiết của đề tài, ví dụ bằng cách nêu rõ những vấn đề cụ thể mà hệ thống hiện tại đang gặp phải.",
-      "Xây dựng các mục tiêu cụ thể hơn và thể hiện rõ cách đề tài sẽ giải quyết các thách thức đó.",
-      "Nâng cao phân tích về tính cấp thiết thực tế, đưa ra các ví dụ cụ thể về thách thức và cách đề tài giải quyết chúng",
-      "Tăng cường mô tả về mục tiêu cụ thể và cách đo lường hiệu quả của hệ thống",
-      "Xây dựng phân tích sâu sắc về tính cấp thiết thực tiễn và thách thức thực tế"
+      "Nêu rõ các mục tiêu cụ thể và khả năng đo lường",
+      "Khoanh vùng phạm vi giới hạn rõ ràng hơn",
+      "Xác định mục tiêu đo lường được và cụ thể",
+      "Khoanh vùng phạm vi giới hạn của đề tài",
+      "Đề xuất định lượng các mục tiêu cụ thể để đảm bảo khả năng đo lường và đánh giá."
     ],
     "runs_count": 3
   },
   {
     "code": "CRIT-2",
     "title": "Tổng quan tài liệu & Khảo sát giải pháp liên quan",
-    "weight": 0.1,
-    "quality_band": "good",
-    "mean_raw_score": 7.167,
-    "mean_normalized_score": 0.7167,
-    "variance": 0.3333,
+    "weight": 0.07,
+    "quality_band": "poor",
+    "mean_raw_score": 4.5,
+    "mean_normalized_score": 0.45,
+    "variance": 4.75,
     "uncertainty_flag": true,
-    "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.17/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.333)):\nĐề tài đã nêu rõ bối cảnh nghiên cứu và lý do chọn đề tài, cũng như liệt kê một số hạn chế trong quản lý rạp chiếu phim truyền thống. Tuy nhiên, nội dung khảo sát liên quan và cơ sở lý thuyết chưa được trình bày chi tiết và sâu rộng. Các bảng và bảng so sánh cũng chưa được đưa ra để so sánh ưu nhược điểm giữa các giải pháp hiện có và đề xuất.",
+    "verdict": "FAIL",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 4.50/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 4.750)):\nĐiểm số 5.5 được gán vì báo cáo đã nêu rõ bối cảnh nghiên cứu và lý do chọn đề tài, cũng như giải pháp đề xuất. Tuy nhiên, chưa có khảo sát công trình nghiên cứu hoặc hệ thống/sản phẩm tương tự, do đó không đạt yêu cầu của tiêu chí.",
     "cited_evidence": [
+      "[Claim: factual] Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản lý rập chiếu phim hiện đại, toàn diện và có khả năng triển khai trong thực tế. [Mục 1.1, Trang 4]",
+      "[Claim: factual] Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. [Mục 1.1, Trang 4]",
       "[Trang 4, Mục: 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài]",
-      "[Trang 5, Mục: 3.1 Mục tiêu tổng quát]",
-      "[Trang 14, Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)]",
-      "[Trang 33, Mục: 12.2 Tiến độ dự án và đóng góp]"
+      "[Trang 6, Mục: 4.2 Giải pháp đề xuất (To-Be)]"
     ],
     "strengths": [
-      "Đề tài đã nêu rõ bối cảnh nghiên cứu và lý do chọn đề tài.",
-      "Đã nêu ra một số hạn chế trong quản lý rạp chiếu phim truyền thống.",
-      "Đề tài đã đề cập đến một số hạn chế của hệ thống quản lý hiện tại và mục tiêu của đề tài.",
-      "Nêu rõ một số quy trình nghiệp vụ và tiến độ dự án"
+      "Đề tài đã đề cập đến bối cảnh nghiên cứu và lý do chọn đề tài",
+      "Đề tài đã đề xuất giải pháp đề xuất"
     ],
     "weaknesses": [
-      "Nội dung khảo sát liên quan và cơ sở lý thuyết chưa được trình bày chi tiết và sâu rộng.",
-      "Chưa có bảng so sánh ưu nhược điểm giữa các giải pháp hiện có và đề xuất.",
-      "Nội dung khảo sát hiện trạng nghiệp vụ và phân tích các công trình nghiên cứu hoặc hệ thống/giải pháp hiện có trên thị trường còn hạn chế, chỉ đơn thuần liệt kê một số quy tắc và yêu cầu áp dụng.",
-      "Các bảng so sánh ưu nhược điểm và phân tích sâu rộng chưa được thực hiện đầy đủ.",
-      "Thiếu khảo sát sâu rộng các hệ thống liên quan và phân tích so sánh ưu nhược điểm"
+      "Không có khảo sát công trình nghiên cứu hoặc hệ thống/sản phẩm tương tự",
+      "Không có bảng so sánh ưu nhược điểm và chỉ rõ điểm cải tiến của đề tài",
+      "Vắng mặt so sánh ưu nhược điểm và chỉ rõ điểm cải tiến"
     ],
     "improvement_suggestions": [
-      "Nâng cao độ chi tiết và độ sâu kỹ thuật trong phần khảo sát liên quan và cơ sở lý thuyết.",
-      "Thực hiện so sánh ưu nhược điểm giữa các giải pháp hiện có và đề xuất trong hệ thống quản lý rạp chiếu phim.",
-      "Nâng cao độ chi tiết và độ sâu của phân tích so sánh các hệ thống hiện có và công trình nghiên cứu liên quan, đưa ra các bảng so sánh ưu nhược điểm rõ ràng.",
-      "Xây dựng một phần khảo sát chi tiết hơn về các hệ thống quản lý hiện tại và công nghệ tương tự, từ đó chỉ ra được điểm khác biệt và cải tiến của đề tài.",
-      "Nâng cao độ chi tiết và độ sâu kỹ thuật bằng cách khảo sát và phân tích các hệ thống quản lý rập chiếu phim hiện có trên thị trường, so sánh ưu nhược điểm và chỉ ra điểm khác biệt của đề tài."
+      "Nghiên cứu và khảo sát các công trình nghiên cứu hoặc hệ thống/sản phẩm tương tự trong ngành công nghiệp điện ảnh và giải trí",
+      "Tạo bảng so sánh ưu nhược điểm và chỉ rõ điểm cải tiến của đề tài",
+      "Nghiên cứu và phân tích các hệ thống quản lý rạp chiếu phim hiện có",
+      "Tạo bảng so sánh ưu nhược điểm giữa các giải pháp và đề xuất của mình",
+      "Nêu rõ khảo sát công trình nghiên cứu hoặc hệ thống/sản phẩm tương tự"
     ],
     "runs_count": 3
   },
   {
     "code": "CRIT-3",
-    "title": "Phân tích Yêu cầu Chức năng & Phi chức năng",
+    "title": "Phân tích Yêu cầu, Bài toán & Dữ liệu đầu vào",
     "weight": 0.1,
     "quality_band": "good",
     "mean_raw_score": 7.5,
@@ -86,189 +85,195 @@
     "variance": 0.0,
     "uncertainty_flag": false,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.50/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.000)):\nĐề xuất đã đặc tả Use-case chi tiết, bao gồm luồng chính, luồng ngoại lệ, tiền điều kiện, hậu điều kiện, và danh sách yêu cầu chức năng, phi chức năng. Tuy nhiên, một số luồng ngoại lệ hoặc ràng buộc nghiệp vụ chưa được chi tiết. Do đó, đề xuất đạt mức good với điểm số 7.5.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.50/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.000)):\nBài viết đạt 7.5 điểm vì đã mô tả chi tiết các Use-case, luồng ngoại lệ, và quy tắc nghiệp vụ. Tuy nhiên, bài viết chưa đầy đủ về yêu cầu phi chức năng và không có thông tin về dữ liệu đầu vào, do đó không đạt được mức excellent.",
     "cited_evidence": [
-      "Bằng chứng [TABLE] (Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow))",
-      "Bằng chứng [TABLE] (Trang 15 | Mục: 8.2 Use-case diagram and Use-case scenario Staff and Manager)",
-      "Trang 16 | Mục: 8.3 Use-case diagram and Use-case scenario Admin",
-      "Mục 9.3.2 Mô tả các nhóm API [Trang 17]"
+      "Trang 9 | Mục: 7.6 Bảo trì & hỗ trợ (Maintainability)",
+      "Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)",
+      "Trang 16 | Mục: 8.3 Use-case diagram and Use-case scenario Admin"
     ],
     "strengths": [
-      "Đặc tả Use-case chi tiết",
-      "Danh sách yêu cầu chức năng và phi chức năng đầy đủ",
-      "Cung cấp các luồng nghiệp vụ chi tiết",
-      "Mô tả Use-case chi tiết về luồng chính",
-      "Bản đồ API được mô tả chi tiết"
+      "Mô tả chi tiết các Use-case",
+      "Luồng ngoại lệ được mô tả rõ ràng",
+      "Quy tắc nghiệp vụ được đặc tả",
+      "Cung cấp thông tin chi tiết về use-case",
+      "Mô tả luồng ngoại lệ và ràng buộc nghiệp vụ"
     ],
     "weaknesses": [
-      "Một số luồng ngoại lệ hoặc ràng buộc nghiệp vụ chưa chi tiết",
-      "Cần bổ sung các luồng ngoại lệ trong quy trình nghiệp vụ",
-      "Thiếu mô tả tiền điều kiện và hậu điều kiện trong Use-case"
+      "Yêu cầu phi chức năng chưa được mô tả đầy đủ",
+      "Dữ liệu đầu vào chưa được đề cập",
+      "Thiếu luồng ngoại lệ và ràng buộc phi chức năng",
+      "Mô tả bài toán ở mức khái quát",
+      "Một số luồng ngoại lệ và yêu cầu phi chức năng còn thiếu"
     ],
     "improvement_suggestions": [
-      "Nâng cao chi tiết của luồng ngoại lệ và ràng buộc nghiệp vụ",
-      "Xác định rõ ràng hơn các yêu cầu chức năng và phi chức năng liên quan đến luồng ngoại lệ",
-      "Xác định và mô tả các luồng ngoại lệ trong quy trình nghiệp vụ",
-      "Tăng cường chi tiết về ràng buộc nghiệp vụ",
-      "Nâng cao độ chi tiết của luồng ngoại lệ, tiền điều kiện và hậu điều kiện trong Use-case"
+      "Nêu rõ yêu cầu phi chức năng",
+      "Thêm thông tin về dữ liệu đầu vào",
+      "Tăng cường mô tả luồng ngoại lệ và ràng buộc phi chức năng",
+      "Chi tiết hóa hơn về bài toán và yêu cầu chức năng",
+      "Bổ sung các luồng ngoại lệ"
     ],
     "runs_count": 3
   },
   {
     "code": "CRIT-4",
     "title": "Thiết kế Kiến trúc tổng thể & Mô hình hệ thống",
-    "weight": 0.15,
+    "weight": 0.12,
+    "quality_band": "good",
+    "mean_raw_score": 7.5,
+    "mean_normalized_score": 0.75,
+    "variance": 0.0,
+    "uncertainty_flag": false,
+    "verdict": "PASS",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.50/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.000)):\nĐề xuất của nhóm đã có mô tả kiến trúc phân tầng và sơ đồ tuần tự cho quy trình đặt vé trực tuyến, thể hiện sự hiểu biết về kiến trúc hệ thống. Tuy nhiên, thiếu sơ đồ triển khai chi tiết và phân tích kỹ thuật về đánh đổi và phân rã module, do đó đạt mức good theo quy định.",
+    "cited_evidence": [
+      "Trang 7 | Mục: 5.2 Mô hình phân tầng",
+      "Trang 30 | Mục: 9.5.1 Sequence Diagram: Đặt vé trực tuyến",
+      "[Trang 18 | Mục: 9.2 Mô tả thực thể chi tiết]",
+      "[Trang 35 | Mục: 15.1 Kết luận]"
+    ],
+    "strengths": [
+      "Có mô tả kiến trúc phân tầng",
+      "Có sơ đồ tuần tự cho quy trình đặt vé trực tuyến",
+      "Nêu rõ cấu hình hệ thống và phân hệ chính",
+      "Phân tích kỹ thuật và yêu cầu nghiệp vụ được nêu rõ",
+      "Đề xuất đã cung cấp các mô hình kiến trúc và sơ đồ triển khai, bao gồm cả phân hệ Cinema và các module Backend API, Database, và Frontend."
+    ],
+    "weaknesses": [
+      "Thiếu sơ đồ triển khai chi tiết",
+      "Thiếu phân tích kỹ thuật về đánh đổi và phân rã module",
+      "Sơ đồ kiến trúc chi tiết và phân tích đánh đổi kỹ thuật chưa đầy đủ",
+      "Chưa trình bày rõ ràng về luồng tương tác giữa các module",
+      "Phân tách trách nhiệm module chưa rõ ràng"
+    ],
+    "improvement_suggestions": [
+      "Nâng cao chất lượng sơ đồ triển khai và mô tả chi tiết hơn về các module",
+      "Thêm phân tích kỹ thuật về đánh đổi và phân rã module",
+      "Nâng cao độ chi tiết và độ sâu kỹ thuật bằng cách trình bày sơ đồ kiến trúc chi tiết và phân tích đánh đổi kỹ thuật",
+      "Tăng cường trình bày luồng tương tác giữa các module và phân tách trách nhiệm module",
+      "Xây dựng các sơ đồ triển khai và mô hình hệ thống rõ ràng hơn"
+    ],
+    "runs_count": 3
+  },
+  {
+    "code": "CRIT-5",
+    "title": "Thiết kế Chi tiết: Dữ liệu, Thuật toán & Giao diện/API",
+    "weight": 0.13,
+    "quality_band": "good",
+    "mean_raw_score": 7.167,
+    "mean_normalized_score": 0.7167,
+    "variance": 0.3333,
+    "uncertainty_flag": true,
+    "verdict": "PASS",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.17/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.333)):\nBằng chứng từ Trang 23, Mục 9.3.2 cung cấp thông tin chi tiết về các nhóm API chính, và Trang 22, Mục 9.3.1 nêu quy ước API RESTful và định dạng JSON. Tuy nhiên, thiếu thiết kế chi tiết CSDL (ERD, Schema, ràng buộc toàn vẹn), luồng xử lý/thuật toán cốt lõi, và đặc tả đầy đủ API/thuật toán, do đó không đạt được mức xếp loại 'excellent'.",
+    "cited_evidence": [
+      "Trang 23, Mục 9.3.2 Các nhóm API chính",
+      "Trang 22, Mục 9.3.1 Quy ước API",
+      "Trang 19 | Mục: 9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema.",
+      "Trang 15 | Mục: 8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
+      "Trang 18 | Mục: 9.2 Mô tả thực thể chi tiết"
+    ],
+    "strengths": [
+      "Cung cấp thông tin chi tiết về các nhóm API chính",
+      "Nêu quy ước API RESTful và định dạng JSON",
+      "Đã cung cấp thông tin về các nhóm API chính và cấu hình hệ thống.",
+      "Đã đề cập đến việc sử dụng RESTful API và xác thực JWT.",
+      "Nêu rõ các phân hệ trong thiết kế dữ liệu"
+    ],
+    "weaknesses": [
+      "Thiếu thiết kế chi tiết CSDL (ERD, Schema, ràng buộc toàn vẹn)",
+      "Thiếu luồng xử lý/thuật toán cốt lõi",
+      "Thiếu đặc tả đầy đủ API/thuật toán",
+      "Thiếu thông tin chi tiết về CSDL, bao gồm ERD, schema, và ràng buộc toàn vẹn.",
+      "Thiếu thông tin về thiết kế giao diện người dùng (UI/UX)."
+    ],
+    "improvement_suggestions": [
+      "Xây dựng ERD, Schema và ràng buộc toàn vẹn cho CSDL",
+      "Chi tiết hóa luồng xử lý và thuật toán cốt lõi",
+      "Đặc tả đầy đủ API và thu thập các trường hợp biên",
+      "Cần bổ sung thông tin chi tiết về CSDL, bao gồm ERD, schema, và ràng buộc toàn vẹn.",
+      "Nêu rõ luồng xử lý và thuật toán cốt lõi để tăng độ sâu kỹ thuật."
+    ],
+    "runs_count": 3
+  },
+  {
+    "code": "CRIT-6",
+    "title": "Hiện thực hóa, Công nghệ & Độ khớp Mã nguồn",
+    "weight": 0.16,
+    "quality_band": "good",
+    "mean_raw_score": 7.167,
+    "mean_normalized_score": 0.7167,
+    "variance": 0.3333,
+    "uncertainty_flag": true,
+    "verdict": "PASS",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.17/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.333)):\nĐiểm số 7.5 được gán dựa trên việc mô tả chi tiết các use-case và chức năng, nhưng thiếu thông tin về công nghệ/framework được sử dụng. Các use-case được trình bày đầy đủ, bao gồm các bước thực hiện và điều kiện tiên quyết, nhưng không có mã nguồn cụ thể để kiểm tra độ khớp với báo cáo.",
+    "cited_evidence": [
+      "[Trang 16 | Mục: 8.3 Use-case diagram and Use-case scenario Admin]",
+      "[Trang 10 | Mục: 7.6 Bảo trì & hỗ trợ (Maintainability)]",
+      "[Trang 15 | Mục: 8.2 Use-case diagram and Use-case scenario Staff and Manager]",
+      "Trích dẫn từ các bảng use-case và kịch bản sử dụng (Trang 10, 11, 15, 16, 17 | Mục: 7.6 Bảo trì & hỗ trợ, 8.2 Use-case diagram and Use-case scenario Staff and Manager, 8.3 Use-case diagram and Use-case scenario Admin).",
+      "Bằng chứng [TABLE] (Trang 11 | Mục: 7.6 Bảo trì & hỗ trợ (Maintainability))"
+    ],
+    "strengths": [
+      "Mô tả chi tiết các use-case và chức năng",
+      "Bao gồm các bước thực hiện và điều kiện tiên quyết",
+      "Mô tả chi tiết các use-case và kịch bản sử dụng",
+      "Trình bày rõ ràng các bước thực hiện các use-case",
+      "Công nghệ/framework được lựa chọn phù hợp"
+    ],
+    "weaknesses": [
+      "Thiếu thông tin về công nghệ/framework được sử dụng",
+      "Không có mã nguồn cụ thể để kiểm tra độ khớp với báo cáo",
+      "Thiếu mã nguồn hiện thực các chức năng/thuật toán cốt lõi",
+      "Một số use-case thiếu luồng ngoại lệ",
+      "Một số use-case không đầy đủ"
+    ],
+    "improvement_suggestions": [
+      "Nêu rõ công nghệ/framework được sử dụng",
+      "Cung cấp mã nguồn cụ thể để kiểm tra độ khớp với báo cáo",
+      "Cung cấp thông tin về công nghệ/framework được sử dụng",
+      "Hiện thực đầy đủ mã nguồn tương ứng với các use-case và kịch bản sử dụng",
+      "Nâng cao độ chi tiết của các use-case bằng cách bổ sung luồng ngoại lệ"
+    ],
+    "runs_count": 3
+  },
+  {
+    "code": "CRIT-7",
+    "title": "Kiểm thử Phần mềm, Thực nghiệm & So sánh Baseline",
+    "weight": 0.14,
     "quality_band": "good",
     "mean_raw_score": 7.7,
     "mean_normalized_score": 0.77,
     "variance": 0.03,
     "uncertainty_flag": false,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.70/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.030)):\nĐề xuất giải pháp tổng thể và thiết kế kiến trúc hệ thống được trình bày đầy đủ, nhưng thiếu phân tích đánh đổi (trade-off) hoặc sơ đồ triển khai chi tiết. Các bằng chứng từ Trang 35, Mục 15.1 và Trang 4, Mục 1.1 cung cấp thông tin về kiến trúc hiện đại và yêu cầu nghiệp vụ, nhưng không đi sâu vào chi tiết về kiến trúc phân tầng. Các bằng chứng từ Trang 14, Mục 8.1.2 và Trang 32, Mục 12.1 cung cấp thông tin về quy trình nghiệp vụ và phân công nhiệm vụ, nhưng không đề cập đến kiến trúc hệ thống.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.70/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.030)):\nBằng chứng cung cấp chiến lược kiểm thử chi tiết và bảng test case Pass/Fail, nhưng thiếu số liệu thực nghiệm và phân tích hiệu năng. Các chiến lược kiểm thử được đề xuất và thực hiện đầy đủ, nhưng không có kết quả thực nghiệm hoặc phân tích hiệu năng cụ thể.",
     "cited_evidence": [
-      "[Trang 35 | Mục 15.1 Kết luận]: Đề xuất giải pháp tổng thể và kiến trúc hệ thống được trình bày đầy đủ.",
-      "[Trang 14 | Mục 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)]: Đề cập đến các quy trình nghiệp vụ, nhưng không liên quan trực tiếp đến kiến trúc hệ thống.",
-      "[Trang 4 | Mục 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài]: Đề cập đến kiến thức về kiến trúc phân tầng hiện đại, nhưng không đi sâu vào chi tiết về kiến trúc.",
-      "[BẰNG CHỨNG [TEXT] (Trang 35 | Mục: 15.1 Kết luận)]",
-      "[BẰNG CHỨNG [TEXT] (Trang 4 | Mục: 1.1 Bối cảnh nghiên cứu và lý do chọn đề tài)]"
+      "[BẰNG CHỨNG [TABLE] (Trang 31 | Mục: 10.1 Chiến lược kiểm thử)]",
+      "[BẰNG CHỨNG [TABLE] (Trang 31 | Mục: 10.2.1 Unit Test (Kiểm thử đơn vị))]",
+      "[BẰNG CHỨNG [CLAIM] (Trang 32 | Mục: 10.2.3 Performance & Security (Kế hoạch))]",
+      "[Trang 31 | Mục: 10.1 Chiến lược kiểm thử]: Chiến lược kiểm thử được đề xuất chi tiết.",
+      "[Trang 31 | Mục: 10.2.1 Unit Test (Kiểm thử đơn vị)]: Bảng test case Pass/Fail cho unit test đầy đủ và chi tiết."
     ],
     "strengths": [
-      "Đề xuất giải pháp tổng thể và kiến trúc hệ thống được trình bày đầy đủ.",
-      "Kiến thức về kiến trúc phân tầng hiện đại được áp dụng trong hệ thống.",
-      "Đề xuất giải pháp tổng thể và mô tả kiến trúc hiện đại.",
-      "Phân tích và thiết kế các chức năng nghiệp vụ chi tiết.",
-      "Đảm bảo các yêu cầu phi chức năng như bảo mật, khả năng mở rộng."
+      "Chiến lược kiểm thử được đề xuất chi tiết và đầy đủ, bao gồm các loại kiểm thử như Unit, Integration, Performance và Security.",
+      "Bảng test case Pass/Fail được cung cấp, đảm bảo tính toàn diện của kiểm thử đơn vị.",
+      "Chiến lược kiểm thử được đề xuất chi tiết và phù hợp với mô hình Test Pyramid.",
+      "Bảng test case Pass/Fail cho unit test đầy đủ và chi tiết.",
+      "Đã đề xuất chiến lược kiểm thử và bảng test case Pass/Fail cho các loại kiểm thử đơn vị, tích hợp và hiệu năng."
     ],
     "weaknesses": [
-      "Thiếu phân tích đánh đổi (trade-off) về kiến trúc.",
-      "Sơ đồ triển khai chi tiết chưa được cung cấp.",
-      "Không có sơ đồ kiến trúc và triển khai chi tiết.",
-      "Chưa mô tả mạch lạc về phân tách trách nhiệm các tầng/module.",
-      "Sơ đồ triển khai chi tiết chưa được đề cập."
+      "Thiếu số liệu thực nghiệm hoặc phân tích hiệu năng, không thể đánh giá hiệu suất thực tế của hệ thống.",
+      "Không có so sánh baseline hoặc phân tích kết quả kiểm thử.",
+      "Thiếu thực nghiệm định lượng và so sánh với baseline.",
+      "Không có phân tích kết quả kiểm thử.",
+      "Thiếu kết quả thực nghiệm và so sánh baseline."
     ],
     "improvement_suggestions": [
-      "Nâng cao độ chi tiết trong việc trình bày kiến trúc hệ thống, bao gồm các tầng và thành phần.",
-      "Thêm vào các sơ đồ triển khai chi tiết để hỗ trợ việc hiểu rõ hơn về kiến trúc tổng thể.",
-      "Nâng cao chi tiết về phân tách trách nhiệm các tầng/module và lý giải lựa chọn kiến trúc.",
-      "Thêm sơ đồ kiến trúc và triển khai chi tiết vào báo cáo.",
-      "Xây dựng các ví dụ thực tế về cách hệ thống hoạt động để tăng cường liên kết với bài toán thực tế."
-    ],
-    "runs_count": 3
-  },
-  {
-    "code": "CRIT-5",
-    "title": "Thiết kế Chi tiết: Cơ sở dữ liệu, Luồng xử lý & API",
-    "weight": 0.15,
-    "quality_band": "good",
-    "mean_raw_score": 7.267,
-    "mean_normalized_score": 0.7267,
-    "variance": 0.4633,
-    "uncertainty_flag": true,
-    "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.27/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.463)):\nĐánh giá dựa trên việc cung cấp thông tin về các nhóm API chính, quy trình nghiệp vụ đặt vé, và use-case diagram cho quản lý nhân viên, báo cáo doanh thu, cấu hình hệ thống, quản lý phân quyền. Tuy nhiên, thiếu thiết kế cơ sở dữ liệu chi tiết như ERD, lược đồ quan hệ Schema, và đặc tả bảng dữ liệu. Do đó, xếp loại là good với điểm số 7.5.",
-    "cited_evidence": [
-      "Trang 23 | Mục: 9.3.2 Các nhóm API chính",
-      "Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)",
-      "Trang 16 | Mục: 8.3 Use-case diagram and Use-case scenario Admin",
-      "Trích dẫn Mục 9.3.2, Trang 23: Thiết kế API chi tiết",
-      "Trích dẫn Mục 8.1.2, Trang 14: Quy trình nghiệp vụ và use-case diagram rõ ràng"
-    ],
-    "strengths": [
-      "Cung cấp thông tin chi tiết về các nhóm API chính",
-      "Quy trình nghiệp vụ đặt vé được mô tả rõ ràng",
-      "Use-case diagram cho quản lý nhân viên, báo cáo doanh thu, cấu hình hệ thống, quản lý phân quyền được cung cấp",
-      "Quy trình nghiệp vụ và use-case diagram được đề cập",
-      "Thiết kế API chi tiết và rõ ràng"
-    ],
-    "weaknesses": [
-      "Thiếu thiết kế cơ sở dữ liệu chi tiết như ERD, lược đồ quan hệ Schema, và đặc tả bảng dữ liệu",
-      "Thiếu thiết kế chi tiết CSDL (ERD, Schema, đặc tả bảng dữ liệu, kiểu dữ liệu và ràng buộc toàn vẹn)",
-      "Thiếu giải thích về luồng xử lý nghiệp vụ và thuật toán",
-      "Thiếu luồng xử lý nghiệp vụ"
-    ],
-    "improvement_suggestions": [
-      "Nâng cấp thiết kế cơ sở dữ liệu chi tiết như ERD, lược đồ quan hệ Schema, và đặc tả bảng dữ liệu",
-      "Tăng cường mô tả chi tiết về các luồng xử lý và API",
-      "Nâng cao thiết kế CSDL bằng cách cung cấp ERD, Schema, đặc tả bảng dữ liệu, kiểu dữ liệu và ràng buộc toàn vẹn",
-      "Chi tiết hóa luồng xử lý nghiệp vụ và thuật toán",
-      "Nâng cao thiết kế cơ sở dữ liệu, bao gồm ERD, Schema, bảng dữ liệu, khóa chính, kiểu dữ liệu và ràng buộc"
-    ],
-    "runs_count": 3
-  },
-  {
-    "code": "CRIT-6",
-    "title": "Hiện thực hóa, Công nghệ & Triển khai Mã nguồn",
-    "weight": 0.1,
-    "quality_band": "good",
-    "mean_raw_score": 7.0,
-    "mean_normalized_score": 0.7,
-    "variance": 0.75,
-    "uncertainty_flag": true,
-    "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.00/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.750)):\nĐiểm số 7.5 được gán dựa trên việc nêu rõ các nhóm API, chức năng chính và công nghệ sử dụng, nhưng chưa đi sâu vào cách cài đặt công nghệ và tổ chức mã nguồn. Các bằng chứng chỉ nêu ngắn gọn chức năng và không đi sâu vào kỹ thuật.",
-    "cited_evidence": [
-      "Bảng API (Trang 23 | Mục: 9.3.2 Các nhóm API chính)",
-      "Kết luận (Trang 35 | Mục: 15.1 Kết luận)",
-      "Bảng quản lý rủi ro (Trang 32 | Mục: Quản lý rủi ro)",
-      "Quy trình nghiệp vụ Đặt vé (Booking Workflow) (Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow))",
-      "Trang 32, Mục: 10.2.2 Integration Test (Kiểm thử tích hợp)"
-    ],
-    "strengths": [
-      "Nêu rõ các nhóm API và chức năng chính",
-      "Công nghệ sử dụng được liệt kê",
-      "Lựa chọn công nghệ phù hợp và giải thích rõ vai trò của từng công nghệ",
-      "Hiện thực hóa các chức năng chính của hệ thống",
-      "Danh sách công nghệ và chức năng chính của hệ thống được nêu rõ"
-    ],
-    "weaknesses": [
-      "Thiếu giải thích kỹ thuật về cách cài đặt công nghệ",
-      "Tổ chức mã nguồn chưa được trình bày rõ",
-      "Phần giải thích cách cài đặt công nghệ kỹ thuật khó chưa sâu",
-      "Cách tổ chức mã nguồn không được đề cập"
-    ],
-    "improvement_suggestions": [
-      "Cải thiện bằng cách giải thích kỹ thuật về cách cài đặt công nghệ",
-      "Tổ chức mã nguồn và cấu trúc thư mục được trình bày rõ ràng",
-      "Nâng cao độ chi tiết trong phần giải thích cách cài đặt công nghệ kỹ thuật khó",
-      "Tăng cường trình bày cách tích hợp các công nghệ vào hệ thống",
-      "Tăng cường giải thích về cách cài đặt và tích hợp công nghệ"
-    ],
-    "runs_count": 3
-  },
-  {
-    "code": "CRIT-7",
-    "title": "Kiểm thử Phần mềm & Đánh giá Thực nghiệm",
-    "weight": 0.1,
-    "quality_band": "average",
-    "mean_raw_score": 5.833,
-    "mean_normalized_score": 0.5833,
-    "variance": 0.0833,
-    "uncertainty_flag": false,
-    "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 5.83/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.083)):\nĐề xuất của nhóm đã trình bày chi tiết về API, quy trình nghiệp vụ và use-case, nhưng không có kế hoạch kiểm thử hay kịch bản kiểm thử. Theo tiêu chí CRIT-7, mức độ hiện tại thuộc vào mức average, vì đã có một số thông tin về API và quy trình nghiệp vụ, nhưng thiếu kế hoạch kiểm thử và kịch bản kiểm thử.",
-    "cited_evidence": [
-      "Bảng API (Trang 23 | Mục: 9.3.2 Các nhóm API chính)",
-      "Quy trình nghiệp vụ Đặt vé (Booking Workflow) (Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow))",
-      "Use-case diagram và use-case scenario Staff and Manager (Trang 15 | Mục: 8.2 Use-case diagram and Use-case scenario Staff and Manager)",
-      "Mục: 15.1 Kết luận (Trang 35)",
-      "Mục: 8.3 Use-case diagram and Use-case scenario Admin (Trang 17)"
-    ],
-    "strengths": [
-      "Đã trình bày chi tiết về API, quy trình nghiệp vụ và use-case",
-      "Đề xuất về các nhóm API và quy trình nghiệp vụ cung cấp thông tin chi tiết và đầy đủ.",
-      "Đề cập đến các nhóm API và quy trình nghiệp vụ"
-    ],
-    "weaknesses": [
-      "Thiếu kế hoạch kiểm thử và kịch bản kiểm thử",
-      "Thiếu thông tin về quy trình kiểm thử và kịch bản test case, làm giảm độ toàn diện của báo cáo.",
-      "Không có thông tin về quy trình kiểm thử phần mềm hay đánh giá thực nghiệm"
-    ],
-    "improvement_suggestions": [
-      "Nên xây dựng kế hoạch kiểm thử chi tiết ở nhiều mức độ (Unit, Integration, E2E) kèm bảng Test Case",
-      "Nên thiết kế kịch bản kiểm thử (Test Case) cho những luồng chức năng chính",
-      "Nên bổ sung quy trình kiểm thử và kịch bản test case cho các luồng chức năng chính.",
-      "Thực hiện đánh giá thực nghiệm và phân tích số liệu để so sánh với baseline.",
-      "Thực hiện đánh giá thực nghiệm và so sánh kết quả với baseline"
+      "Cần thực hiện và ghi chép kết quả thực nghiệm, bao gồm số liệu về hiệu năng và khả năng mở rộng.",
+      "Phân tích và so sánh kết quả kiểm thử với baseline để đánh giá hiệu quả của các chiến lược kiểm thử.",
+      "Thực hiện các bài kiểm thử tích hợp (Integration Test) và kiểm thử tích hợp (End-to-End Test) để đánh giá toàn bộ hệ thống.",
+      "Thực hiện các bài kiểm thử hiệu năng (Performance Test) và so sánh với baseline để đánh giá hiệu suất hệ thống.",
+      "Phân tích kết quả kiểm thử và đưa ra các khuyến nghị cải tiến cho hệ thống."
     ],
     "runs_count": 3
   },
@@ -277,110 +282,120 @@
     "title": "Hiệu năng, Bảo mật, Khả năng mở rộng & Độ tin cậy",
     "weight": 0.08,
     "quality_band": "average",
-    "mean_raw_score": 6.167,
-    "mean_normalized_score": 0.6167,
-    "variance": 1.5833,
+    "mean_raw_score": 6.867,
+    "mean_normalized_score": 0.6867,
+    "variance": 0.4033,
     "uncertainty_flag": true,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 6.17/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 1.583)):\nĐiểm số 6.0 được gán vì báo cáo đề cập đến các use-case chi tiết về quy trình sử dụng hệ thống, nhưng thiếu các giải pháp kỹ thuật cụ thể về bảo mật, tối ưu hiệu năng và khả năng mở rộng. Các use-case chỉ nêu yêu cầu và quy trình thực hiện, không đi sâu vào các biện pháp kỹ thuật cần thiết.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 6.87/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 0.403)):\nĐề xuất giải pháp bảo mật và mục tiêu hiệu năng/bảo mật được nêu, nhưng thiếu giải pháp kỹ thuật cụ thể. Thiếu phân tích sâu về hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy.",
     "cited_evidence": [
-      "Mục 7.6 Bảo trì & hỗ trợ (Maintainability) - Trang 9, Trang 10, Trang 11, Trang 12, Trang 14",
-      "[Trang 9 | Mục: 7.6 Bảo trì & hỗ trợ (Maintainability)] - Đề cập đến xác thực, phân quyền, và xử lý ngoại lệ.",
-      "[Trang 10 | Mục: 7.6 Bảo trì & hỗ trợ (Maintainability)] - Đề cập đến xử lý ngoại lệ và flow sử dụng."
+      "Trang 7 | Mục: 7.1 Hiệu năng (Performance)",
+      "Trang 8 | Mục: 7.3 Bảo mật (Security)",
+      "Trang 8 | Mục: 7.2 Độ tin cậy & sẵn sàng (Reliability & Availability)",
+      "[Mục 7.3, Trang 8] RBAC phân quyền",
+      "[Mục 7.1, Trang 7] Xử lý ≥ 1.000-2.000 users đồng thời"
     ],
     "strengths": [
-      "Các use-case được trình bày chi tiết về các bước thực hiện và điều kiện tiên quyết.",
-      "Đề cập đến các use-case và flow sử dụng, bao gồm xác thực, phân quyền, và xử lý ngoại lệ.",
-      "Hiểu biết cơ bản về bảo mật và xử lý ngoại lệ."
+      "Đề xuất đã nêu rõ mục tiêu hiệu năng, bảo mật, độ tin cậy và khả năng mở rộng.",
+      "Các bằng chứng cung cấp thông tin về mục tiêu của hệ thống CMS.",
+      "Đề xuất phân quyền RBAC",
+      "Mục tiêu xử lý đồng thời và độ tin cậy được nêu",
+      "Đề cập đến yêu cầu về hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy"
     ],
     "weaknesses": [
-      "Thiếu các giải pháp kỹ thuật cụ thể về bảo mật, xử lý truy cập đồng thời, tối ưu hiệu năng và khả năng mở rộng.",
-      "Chưa đề cập đến giải pháp kỹ thuật cụ thể như JWT, phân quyền role, và tối ưu hóa hiệu năng.",
-      "Độ chi tiết về cách xử lý ngoại lệ và khắc phục chưa đầy đủ."
+      "Giải pháp kỹ thuật cụ thể chưa được đề cập, chỉ nêu mục tiêu mà không có giải pháp triển khai.",
+      "Chưa cung cấp thông tin về cách thực hiện các mục tiêu đã đề ra.",
+      "Thiếu giải pháp kỹ thuật cụ thể",
+      "Thiếu phân tích sâu về hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy",
+      "Thiếu dẫn chứng triển khai hoặc số liệu đo"
     ],
     "improvement_suggestions": [
-      "Nêu rõ các biện pháp bảo mật như JWT, phân quyền Role, mã hóa thông tin nhạy cảm.",
-      "Đưa vào các giải pháp tối ưu hiệu năng như Caching, Indexing.",
-      "Xây dựng các cơ chế kiểm soát giao dịch đồng thời (Transaction/Locking).",
-      "Nêu rõ hơn về giải pháp kỹ thuật như JWT, phân quyền role, và tối ưu hóa hiệu năng.",
-      "Chi tiết hơn về cách xử lý ngoại lệ và khắc phục, ví dụ thông qua mã nguồn hoặc thiết kế hệ thống."
+      "Nêu rõ các giải pháp kỹ thuật cụ thể để đạt được mục tiêu hiệu năng, bảo mật, độ tin cậy và khả năng mở rộng.",
+      "Cung cấp thông tin về cách triển khai các giải pháp đã đề ra.",
+      "Phân tích sâu về hiệu năng, bảo mật, khả năng mở rộng và độ tin cậy",
+      "Cung cấp giải pháp kỹ thuật cụ thể cho từng yêu cầu",
+      "Thêm dẫn chứng triển khai hoặc số liệu đo"
     ],
     "runs_count": 3
   },
   {
     "code": "CRIT-9",
-    "title": "Kết luận, Đóng góp & Hướng phát triển",
-    "weight": 0.05,
+    "title": "Quản lý Dự án, Kết luận & Hướng phát triển",
+    "weight": 0.06,
     "quality_band": "good",
-    "mean_raw_score": 7.5,
-    "mean_normalized_score": 0.75,
-    "variance": 0.0,
+    "mean_raw_score": 7.333,
+    "mean_normalized_score": 0.7333,
+    "variance": 0.0833,
     "uncertainty_flag": false,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.50/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.000)):\nĐiểm số 7.5 được gán cho bài luận vì đã tổng kết rõ ràng các kết quả đạt được so với mục tiêu đề ra, và phân tích khách quan các hạn chế kỹ thuật. Tuy nhiên, phần đề xuất hướng phát triển tương lai còn ngắn gọn, chưa cung cấp các ý tưởng cụ thể và khả thi.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.33/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.083)):\nĐề xuất đạt điểm 7.5 do có tổng kết về quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS, và có bảng quản lý rủi ro chi tiết. Tuy nhiên, vẫn còn thiếu phân công nhóm, quản lý tiến độ/rủi ro, tổng kết kết quả đối chiếu mục tiêu, đánh giá khách quan hạn chế và đề xuất hướng phát triển.",
     "cited_evidence": [
       "Trang 35 | Mục: 15.1 Kết luận",
-      "Trong Bằng chứng [TABLE] (Trang 32 | Mục: Quản lý rủi ro), đề tài đã nêu rõ các hạn chế kỹ thuật nhưRace condition, tấn công SQL Injection / XSS, gián đoạn cổng thanh toán, trễ tiến độ phát triển, và mất dữ liệu."
+      "Trang 32 | Mục: Quản lý rủi ro",
+      "[BẰNG CHỨNG [TEXT] (Trang 4 | Mục: 1.4 Bối cảnh dự án)]",
+      "[BẰNG CHỨNG [TEXT] (Trang 5 | Mục: 3.1 Mục tiêu tổng quát)]",
+      "[BẰNG CHỨNG [TEXT] (Trang 5 | Mục: 3.2 Mục tiêu cụ thể)]"
     ],
     "strengths": [
-      "Tổng kết rõ ràng các kết quả đạt được so với mục tiêu đề ra",
-      "Phân tích khách quan các hạn chế kỹ thuật",
-      "Nêu rõ các hạn chế kỹ thuật nhưRace condition, tấn công SQL Injection / XSS, gián đoạn cổng thanh toán, trễ tiến độ phát triển, và mất dữ liệu",
-      "Đã nêu rõ kết quả đạt được",
-      "Đã đề xuất hướng phát triển tương lai"
+      "Có tổng kết về quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS",
+      "Có bảng quản lý rủi ro chi tiết",
+      "Đề xuất đã trình bày rõ ràng về việc phân công nhiệm vụ và quản lý tiến độ/rủi ro.",
+      "Hệ thống quản lý rập chiếu phim CMS được xây dựng trên kiến thức phân tầng hiện đại, đáp ứng yêu cầu nghiệp vụ và phi chức năng.",
+      "Đề cập đến toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho hệ thống CMS"
     ],
     "weaknesses": [
-      "Phần đề xuất hướng phát triển tương lai còn ngắn gọn",
-      "Chưa cung cấp các ý tưởng cụ thể và khả thi",
-      "Phần phân tích hạn chế và hướng phát triển còn ngắn gọn, chưa đề xuất các hướng mở rộng cụ thể và khả thi",
-      "Chưa nêu rõ các hướng phát triển cụ thể cho tương lai",
-      "Phần phân tích hạn chế của đề tài còn ngắn gọn"
+      "Thiếu phân công nhóm",
+      "Thiếu quản lý tiến độ/rủi ro",
+      "Thiếu tổng kết kết quả đối chiếu mục tiêu",
+      "Thiếu đánh giá khách quan hạn chế",
+      "Thiếu đề xuất hướng phát triển"
     ],
     "improvement_suggestions": [
-      "Nâng cao độ chi tiết và độ sâu trong phân tích hạn chế và hướng phát triển",
-      "Cung cấp các ý tưởng cụ thể và khả thi cho các hướng phát triển tương lai",
-      "Nêu rõ các hướng phát triển cụ thể cho tương lai, dựa trên các hạn chế đã nêu",
-      "Tăng cường phân tích sâu về các hướng mở rộng khả thi, dựa trên kiến thức và kỹ năng đã có",
-      "Nâng cao độ chi tiết và độ sâu kỹ thuật trong phần phân tích hạn chế của đề tài"
+      "Nêu rõ phân công nhiệm vụ cho từng thành viên nhóm",
+      "Điều chỉnh tiến độ và quản lý rủi ro trong quá trình phát triển hệ thống",
+      "Tổng kết kết quả đối chiếu mục tiêu và đánh giá hiệu quả của hệ thống",
+      "Đánh giá khách quan hạn chế của hệ thống và đề xuất hướng phát triển",
+      "Tổng kết và đề xuất hướng phát triển cho hệ thống quản lý rập chiếu phim CMS"
     ],
     "runs_count": 3
   },
   {
     "code": "CRIT-10",
-    "title": "Hình thức Trình bày, Văn phong & Chuẩn trích dẫn",
-    "weight": 0.07,
-    "quality_band": "good",
-    "mean_raw_score": 7.6,
-    "mean_normalized_score": 0.76,
-    "variance": 0.03,
-    "uncertainty_flag": false,
+    "title": "Trình bày Học thuật, Trích dẫn & Minh bạch (AI)",
+    "weight": 0.06,
+    "quality_band": "average",
+    "mean_raw_score": 6.833,
+    "mean_normalized_score": 0.6833,
+    "variance": 1.3333,
+    "uncertainty_flag": true,
     "verdict": "PASS",
-    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 7.60/10 qua 3 lượt chấm G-EVAL (Độ ổn định cao, phương sai 0.030)):\nBáo cáo đã trình bày rõ ràng, dễ theo dõi với cấu trúc mạch lạc và văn phong học thuật. Các bảng biểu và sơ đồ được định dạng và chú thích rõ ràng, như bảng API và quy trình đặt vé. Tuy nhiên, vẫn còn một vài lỗi chính tả nhỏ và thiếu đồng nhất trong định dạng trích dẫn.",
+    "consensus_rationale": "Đánh giá đồng thuận (Điểm TB: 6.83/10 qua 3 lượt chấm G-EVAL (Có độ dao động giữa các lượt chấm, phương sai 1.333)):\nĐiểm số 7.5 cho tiêu chí trình bày học thuật, trích dẫn và minh bạch sử dụng AI là phù hợp. Bằng chứng cung cấp thông tin chi tiết về việc sử dụng AI và minh bạch về trách nhiệm, nhưng không có trích dẫn trong văn bản và danh mục tài liệu tham khảo chưa được khai báo. Điều này phù hợp với mức độ good trong grading_rules.",
     "cited_evidence": [
-      "[TABLE] (Trang 23 | Mục: 9.3.2 Các nhóm API chính)",
-      "[TABLE] (Trang 14 | Mục: 8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow))",
-      "[TABLE] (Trang 32 | Mục: 12.1 Phân công nhiệm vụ)"
+      "Trong quá trình thực hiện đồ án, nhóm có sử dụng công cụ Trí tuệ Nhân tạo (AI) như một nguồn hỗ trợ. Việc sử dụng AI được khai báo minh bạch và cụ thể như sau: [Mục 14 Khai báo sử dụng AI trong dự án, Trang 34]",
+      "AI được dùng để gợi ý ý tưởng, tham khảo tài liệu, hỗ trợ viết nội dung báo cáo, và kiểm tra ngữ pháp/ngôn ngữ. [Mục 14.1 Mục đích sử dụng, Trang 34]",
+      "AI không được sử dụng để tạo ra toàn bộ nội dung báo cáo, không thay thế cho phân tích và thiết kế của nhóm. Tất cả các phần quan trọng (use-case, lược đồ UML, thiết kế lớp, mockup UI) đều do nhóm tự xây dựng và chỉnh sửa. [Mục 14.3 Giới hạn, Trang 34]",
+      "Trang 34 | Mục: 14 Khai báo sử dụng AI trong dự án",
+      "Trang 34 | Mục: 14.4 Trách nhiệm"
     ],
     "strengths": [
-      "Báo cáo có cấu trúc mạch lạc và văn phong học thuật.",
-      "Các bảng biểu và sơ đồ được định dạng và chú thích rõ ràng.",
-      "Bảng biểu và sơ đồ được trình bày rõ ràng và đánh số, chú thích đầy đủ",
-      "Phân công nhiệm vụ nhóm và mục tiêu tổng quát được nêu rõ",
-      "Cấu trúc báo cáo mạch lạc"
+      "Bố cục mạch lạc và dễ hiểu",
+      "Minh bạch về việc sử dụng AI, bao gồm mục đích, phạm vi, và trách nhiệm",
+      "Thông tin về việc sử dụng AI được cung cấp chi tiết",
+      "Trách nhiệm và phạm vi đóng góp của nhóm được minh bạch",
+      "Trình bày minh bạch về việc sử dụng AI"
     ],
     "weaknesses": [
-      "Có một vài lỗi chính tả nhỏ trong văn bản.",
-      "Định dạng trích dẫn chưa đồng nhất.",
-      "Còn một số lỗi chính tả nhỏ",
-      "Trích dẫn tài liệu tham khảo chưa đầy đủ và đồng nhất",
-      "Có một số đoạn văn bản lặp lại"
+      "Thiếu trích dẫn tài liệu chuẩn IEEE/APA",
+      "Không có trích dẫn trong văn bản",
+      "Danh mục tài liệu tham khảo chưa được khai báo",
+      "Chưa đánh số chú thích"
     ],
     "improvement_suggestions": [
-      "Kiểm tra và sửa lỗi chính tả trong toàn bộ văn bản.",
-      "Đảm bảo đồng nhất trong định dạng trích dẫn theo chuẩn IEEE/APA.",
-      "Nâng cao độ chi tiết và đồng nhất trong trích dẫn tài liệu tham khảo",
-      "Loại bỏ các đoạn văn bản lặp lại",
-      "Xác định và áp dụng một định dạng trích dẫn thống nhất"
+      "Thêm trích dẫn tài liệu chuẩn IEEE/APA vào nội dung",
+      "Kiểm tra và bổ sung các ví dụ từ tài liệu tham khảo để tăng độ tin cậy",
+      "Thêm trích dẫn trong văn bản theo chuẩn IEEE/APA",
+      "Khai báo danh mục tài liệu tham khảo",
+      "Nên đánh số chú thích cho hình/bảng"
     ],
     "runs_count": 3
   }

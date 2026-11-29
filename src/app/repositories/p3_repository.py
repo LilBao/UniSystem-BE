@@ -17,7 +17,7 @@ from app.models.evaluation_model import (
     PipelineResult,
     PipelineResultEvidence,
 )
-from app.models.layer1_model import Claim, CodeGraphSnapshot
+from app.models.layer1_model import Claim, CodeGraphSnapshot, DocumentBlock, DocumentSection
 from app.models.pipeline_model import PipelineRun
 from app.models.submission_model import Artifact
 from app.schemas.code_graph_schema import CodeGraph
@@ -46,10 +46,35 @@ class P3Repository:
         claims = list((await self.session.scalars(statement)).all())
         
         tech_keywords = {
-            "api", "restful", "jwt", "token", "auth", "cors", "csrf", "spring", "docker",
-            "k8s", "redis", "database", "rdbms", "cinema", "frontend", "backend", "react",
-            "controller", "service", "repository", "model", "scaling", "multi-cinema", "status code",
-            "request", "json", "endpoint", "architecture", "kiến trúc"
+            "api",
+            "restful",
+            "jwt",
+            "token",
+            "auth",
+            "cors",
+            "csrf",
+            "spring",
+            "docker",
+            "k8s",
+            "redis",
+            "database",
+            "rdbms",
+            "cinema",
+            "frontend",
+            "backend",
+            "react",
+            "controller",
+            "service",
+            "repository",
+            "model",
+            "scaling",
+            "multi-cinema",
+            "status code",
+            "request",
+            "json",
+            "endpoint",
+            "architecture",
+            "kiến trúc",
         }
 
         def is_code_relevant(c: Claim) -> bool:
@@ -281,22 +306,40 @@ class P3Repository:
         self, submission_id: UUID
     ) -> Pipeline3DetailResult | None:
         """Truy vấn kết quả Pipeline 3 chi tiết mới nhất của submission."""
-        run_stmt = (
+        completed_stmt = (
             select(PipelineRun)
             .where(
                 PipelineRun.submission_id == submission_id,
                 PipelineRun.pipeline == "P3",
+                PipelineRun.status.in_(("succeeded", "partial", "requires_review", "abstained")),
             )
             .order_by(PipelineRun.started_at.desc())
         )
-        run = (await self.session.scalars(run_stmt)).first()
+        run = (await self.session.scalars(completed_stmt)).first()
+        if not run:
+            fallback_stmt = (
+                select(PipelineRun)
+                .where(
+                    PipelineRun.submission_id == submission_id,
+                    PipelineRun.pipeline == "P3",
+                )
+                .order_by(PipelineRun.started_at.desc())
+            )
+            run = (await self.session.scalars(fallback_stmt)).first()
         if not run:
             return None
 
-        # 1. Truy vấn PipelineResults cho từng claim
+        # 1. Truy vấn PipelineResults cho từng claim kèm page_no và section_title từ Layer 1
         pr_stmt = (
-            select(PipelineResult, Claim)
+            select(
+                PipelineResult,
+                Claim,
+                DocumentBlock.page_no,
+                DocumentSection.title,
+            )
             .join(Claim, Claim.id == PipelineResult.subject_id)
+            .outerjoin(DocumentBlock, DocumentBlock.id == Claim.source_block_id)
+            .outerjoin(DocumentSection, DocumentSection.id == DocumentBlock.section_id)
             .where(
                 PipelineResult.pipeline_run_id == run.id,
                 PipelineResult.subject_type == "claim",
@@ -306,7 +349,7 @@ class P3Repository:
         rows = list((await self.session.execute(pr_stmt)).all())
 
         # 2. Truy vấn EvidenceItems theo pipeline_result
-        pr_ids = [pr.id for pr, _ in rows]
+        pr_ids = [pr.id for pr, _, _, _ in rows]
         evidence_by_pr: dict[UUID, list[dict[str, Any]]] = defaultdict(list)
         if pr_ids:
             ev_stmt = (
@@ -315,19 +358,24 @@ class P3Repository:
                 .where(PipelineResultEvidence.pipeline_result_id.in_(pr_ids))
             )
             for pr_id, ev in (await self.session.execute(ev_stmt)).all():
-                evidence_by_pr[pr_id].append({
-                    "id": str(ev.id),
-                    "path": ev.source_uri or (ev.location or {}).get("path", ""),
-                    "start_line": (ev.location or {}).get("start_line", 1),
-                    "end_line": (ev.location or {}).get("end_line", 1),
-                    "source_type": ev.source_type,
-                    "retrieval_score": float(ev.retrieval_score) if ev.retrieval_score else None,
-                })
+                loc = ev.location or {}
+                evidence_by_pr[pr_id].append(
+                    {
+                        "id": str(ev.id),
+                        "path": ev.source_uri or loc.get("path", ""),
+                        "start_line": loc.get("start_line", 1),
+                        "end_line": loc.get("end_line", 1),
+                        "source_type": ev.source_type,
+                        "retrieval_score": (
+                            float(ev.retrieval_score) if ev.retrieval_score is not None else None
+                        ),
+                    }
+                )
 
         claims_detail: list[ClaimCodeConsistencyDetail] = []
         all_mismatches: list[MismatchWitness] = []
 
-        for pr, claim in rows:
+        for pr, claim, block_page_no, section_title in rows:
             res_dict = pr.result if isinstance(pr.result, dict) else {}
             raw_mismatches = res_dict.get("mismatch_witnesses", [])
             mismatch_objs = []
@@ -339,6 +387,12 @@ class P3Repository:
                 except Exception:
                     pass
 
+            resolved_page = block_page_no
+            if resolved_page is None and isinstance(claim.source_span, dict):
+                span_page = claim.source_span.get("page") or claim.source_span.get("page_no")
+                if isinstance(span_page, int) and span_page > 0:
+                    resolved_page = span_page
+
             claims_detail.append(
                 ClaimCodeConsistencyDetail(
                     claim_id=claim.id,
@@ -347,17 +401,20 @@ class P3Repository:
                     verdict=pr.verdict,
                     confidence=float(pr.confidence) if pr.confidence is not None else 0.0,
                     verification_stage=res_dict.get("verification_stage", "STRUCTURAL"),
-                    requires_review=res_dict.get("requires_review", False),
+                    stage_history=list(pr.escalation_history or []),
+                    requires_review=bool(res_dict.get("requires_review", False)),
                     rationale=res_dict.get("rationale") or "",
-                    reason_codes=pr.reason_codes or [],
+                    reason_codes=list(pr.reason_codes or []),
+                    page_no=resolved_page,
+                    section_title=section_title,
                     evidence_locations=evidence_by_pr.get(pr.id, []),
                     mismatch_witnesses=mismatch_objs,
                 )
             )
 
-        # 3. Lấy important_highlights từ run.metrics
-        metrics = run.metrics or {}
-        raw_highlights = metrics.get("important_highlights", [])
+        # 3. Lấy important_highlights và rút gọn metrics (tránh nhúng visual_graph nhiều MB)
+        raw_metrics = run.metrics or {}
+        raw_highlights = raw_metrics.get("important_highlights", [])
         highlights_objs = []
         for h in raw_highlights:
             try:
@@ -365,11 +422,40 @@ class P3Repository:
             except Exception:
                 pass
 
+        light_metrics: dict[str, Any] = {
+            k: v
+            for k, v in raw_metrics.items()
+            if k not in ("visual_graph", "important_highlights")
+        }
+        light_metrics["important_highlights_count"] = len(highlights_objs)
+
+        vg_raw = raw_metrics.get("visual_graph")
+        if isinstance(vg_raw, dict) and isinstance(vg_raw.get("metrics"), dict):
+            vg_m = vg_raw["metrics"]
+            light_metrics["graph_total_nodes"] = vg_m.get("total_nodes", 0)
+            light_metrics["graph_total_edges"] = vg_m.get("total_edges", 0)
+            light_metrics["graph_important_nodes"] = vg_m.get("important_nodes_count", 0)
+            light_metrics["consistency_score"] = vg_m.get("consistency_score")
+
+        if light_metrics.get("consistency_score") is None:
+            total_c = len(claims_detail)
+            cons_c = sum(1 for c in claims_detail if c.verdict == "CONSISTENT")
+            light_metrics["consistency_score"] = round(cons_c / total_c, 4) if total_c > 0 else 0.0
+
+        duration_seconds: float | None = None
+        if run.started_at and run.finished_at:
+            duration_seconds = round((run.finished_at - run.started_at).total_seconds(), 2)
+
         return Pipeline3DetailResult(
             submission_id=submission_id,
             pipeline_run_id=run.id,
             status=run.status,
-            metrics=metrics,
+            model_version=run.model_version,
+            prompt_version=run.prompt_version,
+            started_at=run.started_at,
+            finished_at=run.finished_at,
+            duration_seconds=duration_seconds,
+            metrics=light_metrics,
             claims=claims_detail,
             important_highlights=highlights_objs,
             mismatch_witnesses=all_mismatches,
