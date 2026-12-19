@@ -1,12 +1,16 @@
+import re
 from datetime import UTC, datetime
+from pathlib import Path
 from uuid import UUID
 
 from sqlalchemy.exc import IntegrityError
 
+from app.core.config import Settings
 from app.core.error_codes import ErrorCode
 from app.core.exceptions import AppError
 from app.core.security import AuthenticatedUser
 from app.models.submission_model import Artifact
+from app.repositories.artifact_repository import ArtifactRepository
 from app.repositories.submission_repository import SubmissionRepository
 from app.schemas.artifact_schema import ArtifactCreate, ArtifactResponse
 from app.schemas.submission_schema import (
@@ -20,8 +24,15 @@ from app.schemas.submission_schema import (
 
 
 class SubmissionService:
-    def __init__(self, repository: SubmissionRepository) -> None:
+    def __init__(
+        self,
+        repository: SubmissionRepository,
+        artifact_repository: ArtifactRepository | None = None,
+        settings: Settings | None = None,
+    ) -> None:
         self.repository = repository
+        self.artifact_repository = artifact_repository
+        self.settings = settings
 
     async def create_submission(
         self, data: SubmissionCreate, idempotency_key: str | None
@@ -156,6 +167,35 @@ class SubmissionService:
             raise AppError(ErrorCode.SUBMISSION_NOT_FOUND)
         artifacts = await self.repository.list_artifacts(submission_id)
         return [self._to_artifact_response(artifact) for artifact in artifacts]
+
+    async def get_report_pdf_file(self, submission_id: UUID) -> tuple[Path, str]:
+        if await self.repository.get(submission_id) is None:
+            raise AppError(ErrorCode.SUBMISSION_NOT_FOUND)
+        artifact = await self.repository.get_latest_artifact(submission_id, "report_pdf")
+        if artifact is None:
+            raise AppError(ErrorCode.ARTIFACT_NOT_FOUND, "Report PDF artifact not found")
+        if self.artifact_repository is None or self.settings is None:
+            raise AppError(
+                ErrorCode.SERVICE_UNAVAILABLE,
+                "Artifact storage reader is not configured",
+            )
+        pdf_path = await self.artifact_repository.ensure_cached(
+            artifact,
+            self.settings.max_report_bytes,
+        )
+        raw_name = (
+            artifact.metadata_json.get("original_filename")
+            if isinstance(artifact.metadata_json, dict)
+            else None
+        )
+        safe_name = (
+            re.sub(r"[^A-Za-z0-9._-]", "_", str(raw_name)).strip("._")
+            if raw_name
+            else ""
+        )
+        if not safe_name.lower().endswith(".pdf"):
+            safe_name = f"report-{submission_id}.pdf"
+        return pdf_path, safe_name
 
     async def resubmit_submission(
         self,

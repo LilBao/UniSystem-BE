@@ -143,6 +143,30 @@ class ArtifactRepository:
             logger.exception("Failed to download artifact %s from %s: %s", artifact.id, url, exc)
             raise AppError(ErrorCode.STORAGE_ERROR, "Could not download artifact") from exc
 
+    async def ensure_cached(self, artifact: Artifact, max_bytes: int) -> Path:
+        if artifact.byte_size <= 0 or artifact.byte_size > max_bytes:
+            raise AppError(ErrorCode.PAYLOAD_TOO_LARGE)
+
+        cache_dir = self.settings.cache_dir / "artifacts"
+        cache_file = cache_dir / artifact.sha256
+        if cache_file.exists() and cache_file.stat().st_size == artifact.byte_size:
+            logger.info("Artifact %s found in local cache, serving cached file", artifact.id)
+            return cache_file
+
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        tmp_file = cache_dir / f"{artifact.sha256}.tmp"
+        try:
+            await self.download_to(artifact, tmp_file, max_bytes)
+            if not cache_file.exists():
+                tmp_file.replace(cache_file)
+            return cache_file
+        finally:
+            if tmp_file.exists():
+                try:
+                    tmp_file.unlink()
+                except OSError:
+                    pass
+
 
 class GraphArtifactWriter:
     def __init__(self, storage: CloudinaryRepository, settings: Settings) -> None:

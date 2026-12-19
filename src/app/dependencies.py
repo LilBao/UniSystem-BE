@@ -92,7 +92,12 @@ def get_file_upload_service() -> FileUploadService:
 def get_submission_service(
     session: Annotated[AsyncSession, Depends(get_session)],
 ) -> SubmissionService:
-    return SubmissionService(SubmissionRepository(session))
+    settings = get_settings()
+    return SubmissionService(
+        SubmissionRepository(session),
+        ArtifactRepository(session, settings),
+        settings,
+    )
 
 
 def get_user_service(

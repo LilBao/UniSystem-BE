@@ -3,6 +3,7 @@ from typing import Annotated
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, Header, Query, status
+from fastapi.responses import FileResponse
 
 from app.core.error_codes import ErrorCode
 from app.core.exceptions import AppError
@@ -104,6 +105,26 @@ async def list_submission_artifacts(
     ] = None,
 ) -> list[ArtifactResponse]:
     return await service.list_submission_artifacts(submission_id)
+
+
+@router.get("/{submission_id}/report-pdf")
+async def get_submission_report_pdf(
+    submission_id: UUID,
+    service: Annotated[SubmissionService, Depends(get_submission_service)],
+    _current_user: Annotated[
+        AuthenticatedUser | None,
+        Depends(get_optional_current_user),
+    ] = None,
+) -> FileResponse:
+    pdf_path, filename = await service.get_report_pdf_file(submission_id)
+    return FileResponse(
+        path=pdf_path,
+        media_type="application/pdf",
+        headers={
+            "Content-Disposition": f'inline; filename="{filename}"',
+            "Cache-Control": "private, max-age=3600",
+        },
+    )
 
 
 @router.post(
