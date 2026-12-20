@@ -67,7 +67,7 @@ class LocalParserAdapter:
 
     def _create_pipeline(self) -> Any:
         try:
-            import paddleocr  # type: ignore[import-untyped]
+            import paddleocr
 
             logger.info(
                 "LocalOCR: initializing PaddleOCR-VL, device=%s, version=%s",

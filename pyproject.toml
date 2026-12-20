@@ -61,5 +61,5 @@ strict = true
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["cloudinary", "cloudinary.*", "bs4", "bs4.*", "networkx", "networkx.*"]
+module = ["cloudinary", "cloudinary.*", "bs4", "bs4.*", "networkx", "networkx.*", "paddleocr", "paddleocr.*"]
 ignore_missing_imports = true

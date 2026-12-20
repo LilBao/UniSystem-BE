@@ -152,7 +152,10 @@ def extract_feature_key(path: str) -> str:
     stem = posix.stem
 
     # Tách các từ trong stem (PascalCase / camelCase)
-    tokens = re.findall(r"[A-Z]+(?=[A-Z][a-z0-9]|\b)|[A-Z]?[a-z0-9]+|[A-Z]+", stem)
+    tokens: list[str] = [
+        str(t)
+        for t in re.findall(r"[A-Z]+(?=[A-Z][a-z0-9]|\b)|[A-Z]?[a-z0-9]+|[A-Z]+", stem)
+    ]
     if not tokens:
         tokens = [stem]
 

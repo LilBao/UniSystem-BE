@@ -1,7 +1,7 @@
 {
-  "submission_id": "2387a33f-cb2d-40ef-808b-291348cb17c9",
-  "pipeline_run_id": "385fb735-28f6-4c4b-abd8-97d3477d3785",
-  "ai_signal_id": "ba7de617-f1d9-4eb0-87be-7c8ef381e37a",
+  "submission_id": "e1c1cf03-c319-40e6-9cbf-b4711e4522ee",
+  "pipeline_run_id": "ff90ad0f-2214-40a4-90d0-83a2a2c9ba16",
+  "ai_signal_id": "7858d8ac-d23a-4098-8b9d-da3781f7d476",
   "status": "succeeded",
   "level": "low",
   "raw_score": 0.2965,
@@ -13,7 +13,7 @@
   "threshold_profile": "cse-vi-en-fpr5-v1",
   "detector_version": "hybrid-stylometry-llm-v1",
   "model_version": "qwen2.5:7b",
-  "duration_seconds": 14.58,
+  "duration_seconds": 12.72,
   "academic_score_effect": 0.0,
   "disclaimer": "Đây là tín hiệu văn phong tham khảo, không phải kết luận vi phạm học thuật. Không tự động trừ điểm và không tham gia tính điểm học thuật.",
   "recommendation": "Tín hiệu văn phong ở mức thấp, diễn đạt tự nhiên và nhất quán với đặc thù báo cáo kỹ thuật CSE. Không cần lưu ý đặc biệt.",
@@ -23,8 +23,9 @@
   ],
   "eligibility": {
     "total_blocks": 559,
-    "eligible_blocks": 42,
-    "excluded_blocks": 517,
+    "eligible_blocks": 191,
+    "excluded_blocks": 368,
+    "analyzed_segments": 42,
     "analyzed_word_count": 3019,
     "exclusion_breakdown": {
       "empty_or_short": 303,
@@ -340,7 +341,7 @@
   ],
   "segments": [
     {
-      "segment_id": "dd70cf76-2d93-42f2-b100-8a342ce954b1",
+      "segment_id": "5e42a6eb-c838-41cb-bfc5-9638495616fc",
       "page_no": 35,
       "section_title": "15.1 Kết luận",
       "text_excerpt": "Đồ án đã trình bày toàn diện quá trình phân tích, thiết kế và đề xuất giải pháp cho Hệ thống quản lý rập chiếu phim CMS. Hệ thống được xây dựng trên kiến thức phân tầng hiện đại (Spring Boot + React/Next.js + RDBMS + Redis), đáp ứng đầy đủ các yêu cầu nghiệp vụ cốt lôi: quản lý phim, lịch chiếu, phòng chiếu, đặt vẻ trực tuyến, thanh toán điện tử và báo cáo doanh thu. Các yêu cầu phi chức năng về hiệu năng, bảo mật, k…",
@@ -353,8 +354,8 @@
         "Độ dài câu đồng đều bất thường (TB 40.0 từ, độ lệch chuẩn 8.9).",
         "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
       ],
-      "llm_rationale": "Đoạn văn có cấu trúc đối xứng với cụm từ 'không chỉ ... mà còn', thể hiện dấu hiệu khuôn mẫu. Tuy nhiên, nội dung vẫn mang tính cụ thể và chi tiết về hệ thống CMS, nên không đánh điểm cao.",
-      "verification_question": "Hệ thống được xây dựng dựa trên các công nghệ cụ thể nào và có chi tiết về cài đặt thực tế không?",
+      "llm_rationale": "Đoạn văn có cấu trúc đối xứng với cụm từ 'không chỉ ... mà còn', đồng thời sử dụng thuật ngữ công nghệ như Spring Boot, React/Next.js, RDBMS, Redis, nhưng không có dấu hiệu sáo rỗng hoặc khuôn mẫu rõ ràng. Cấu trúc câu đối xứng này có thể là dấu hiệu của AI tạo sinh, nhưng không đủ mạnh để đánh giá cao.",
+      "verification_question": "Hệ thống quản lý rập chiếu phim CMS được đề cập có sử dụng cụ thể các công nghệ nào và có thể cung cấp ví dụ về cách triển khai không?",
       "metrics": {
         "word_count": 160,
         "sentence_count": 4,
@@ -373,7 +374,7 @@
       }
     },
     {
-      "segment_id": "3454c588-328d-4d0f-a020-f7fb9db1dcf9",
+      "segment_id": "ff893585-450c-444b-8e0b-f6ede721536e",
       "page_no": 13,
       "section_title": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow)",
       "text_excerpt": "8.1.2 Quy trình nghiệp vụ Đặt vé (Booking Workflow) Quy trình đặt vế được thiết kế nhằm tối ưu hóa trải nghiệm người dùng và đảm bảo tính toàn vện dữ liệu trong môi trường đa người dùng. Truy vấn và lọc (Search & Filter): Hệ thống cho phép người dùng lọc phim theo chi nhánh rạp, ngày chiếu và định dạng (2D/3D). - Dữ liệu lịch chiếu phải được đồng bộ hóa để bảo đảm không hiển thị các suất chiếu đã kết thúc. Cơ chế giữ…",
@@ -386,8 +387,8 @@
         "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể.",
         "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
       ],
-      "llm_rationale": "Đoạn văn sử dụng cụm từ 'tối ưu hóa trải nghiệm' được đánh dấu là công thức đặc trưng của AI, nhưng ngữ cảnh và cấu trúc câu vẫn khá tự nhiên. Cụm từ này là một thuật ngữ phổ biến trong ngành công nghệ và không đủ để đánh giá là AI tạo sinh. Ngoài ra, đoạn văn vẫn có sự thay đổi trong cấu trúc câu và không quá sáo rỗng.",
-      "verification_question": "Đoạn văn có sử dụng cụm từ 'tối ưu hóa trải nghiệm' nhiều lần hay không?",
+      "llm_rationale": "Đoạn văn sử dụng cụm từ 'tối ưu hóa trải nghiệm' - một dấu hiệu khuôn mẫu thường thấy trong văn phong của hệ thống AI. Tuy nhiên, nội dung vẫn mang tính cụ thể và chi tiết về yêu cầu kỹ thuật, không có dấu hiệu sáo rỗng hoặc cấu trúc câu đối xứng lặp đều.",
+      "verification_question": "Câu truy vấn có thể đặt là: 'Đoạn văn đề cập đến các chức năng cụ thể của hệ thống đặt vé như thế nào?'",
       "metrics": {
         "word_count": 167,
         "sentence_count": 5,
@@ -406,7 +407,7 @@
       }
     },
     {
-      "segment_id": "5c203741-2752-4af4-adbe-e5742a5becbd",
+      "segment_id": "893ed439-5b7b-48b6-be0c-db1747978db5",
       "page_no": 4,
       "section_title": "1.4 Bối cảnh dự án",
       "text_excerpt": "1.4 Bối cảnh dự án Trong bối cảnh số hóa mạnh mẽ của ngành công nghiệp giải trí, các rập chiếu phim đang đối mặt với nhiều hạn chế từ phương thức quản lý truyền thống như bán vẻ thù công, quản lý lịch chiếu bằng bằng tính rời rạc và thiếu khả năng phân tích dữ liệu theo thời gian thực. Những vấn đề này dẫn đến sai sót vận hành, giảm trải nghiệm khác hàng và hạn chế khả năng mở rộng kinh doanh. Dự án Cinema Management…",
@@ -419,8 +420,8 @@
         "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể.",
         "Văn phong lệch đáng kể so với mặt bằng chung của chính báo cáo này."
       ],
-      "llm_rationale": "Đoạn văn sử dụng cụm từ 'trong bối cảnh số hóa mạnh mẽ' có dấu hiệu khuôn mẫu, nhưng nội dung vẫn mang tính cụ thể và chi tiết về vấn đề thực tế. Độ đồng đều và sự thay đổi trong phong cách diễn đạt cũng không cao, nên không đủ để đánh giá là AI tạo sinh.",
-      "verification_question": "Đoạn văn đề cập cụ thể đến vấn đề quản lý rập chiếu phim, có thể kiểm tra bằng cách hỏi về các hạn chế cụ thể được nêu trong báo cáo.",
+      "llm_rationale": "Đoạn văn sử dụng cụm từ 'trong bối cảnh số hóa mạnh mẽ' có dấu hiệu khuôn mẫu, nhưng nội dung vẫn mang tính cụ thể và chi tiết về vấn đề thực tế. Độ đồng đều và sự thay đổi trong phong cách diễn đạt cũng không cao, nên không đánh điểm quá cao.",
+      "verification_question": "Đoạn văn đề cập cụ thể đến vấn đề nào trong quản lý rạp chiếu phim? Có thể kiểm tra bằng cách xem xét các chi tiết cụ thể được nêu trong đoạn văn.",
       "metrics": {
         "word_count": 134,
         "sentence_count": 3,
@@ -439,7 +440,7 @@
       }
     },
     {
-      "segment_id": "6e0a350a-81d8-4193-8ecc-072399df5c6e",
+      "segment_id": "0c736bb8-d8ff-4e49-b05c-47f0e23538ec",
       "page_no": 15,
       "section_title": "8.2.1 Phân tích quy trình vận hành",
       "text_excerpt": "8.2.1 Phân tích quy trình vận hành 8.2.2 Cơ chế kiểm soát tài nguyên và xung đột Kiểm soát chồng lấn thời gian: Hệ thống phải truy vấn đối soát để bảo đảm trong cùng một phòng chiếu, tại cùng một thời điểm, chỉ tồn tại duy nhất một suất chiếu. Ràng buộc với thực thể phim: Lịch chiếu chỉ được khởi tạo thành công nếu ngày chiếu năm trong khoảng thời gian công chiếu của phim. Đồng bộ hóa hạ tầng: Quy trình quản lý phụ t…",
@@ -451,8 +452,8 @@
       "reasons": [
         "Diễn đạt thiên về khái quát chung, ít chi tiết kỹ thuật/số liệu cụ thể."
       ],
-      "llm_rationale": "Đoạn văn này có mức độ đồng nhất và chuyển đổi cấu trúc câu thấp, nhưng không có dấu hiệu rõ ràng về khuôn mẫu sáo rỗng hoặc sử dụng thuật ngữ AI tạo sinh. Cấu trúc câu và thuật ngữ chuyên môn đều phù hợp với văn phong học thuật thông thường.",
-      "verification_question": "Đoạn văn này đề cập đến các khái niệm kỹ thuật cụ thể, có thể kiểm chứng bằng cách hỏi về các thuật ngữ như 'RESTful API' hay 'Spring Boot' có xuất hiện trong đoạn văn không.",
+      "llm_rationale": "Đoạn văn này có mức độ đồng nhất và chuyển đổi cấu trúc câu thấp, nhưng không có dấu hiệu rõ ràng về khuôn mẫu sáo rỗng hoặc sử dụng thuật ngữ chuẩn hóa liên tục. Cấu trúc câu vẫn khá tự nhiên, và nội dung cung cấp chi tiết về quy trình vận hành cụ thể.",
+      "verification_question": "Đoạn văn này đề cập đến các quy trình cụ thể như 'truy vấn đối soát' và 'ràng buộc với thực thể phim', có thể kiểm chứng bằng cách hỏi về ví dụ thực tế hoặc chi tiết kỹ thuật liên quan.",
       "metrics": {
         "word_count": 119,
         "sentence_count": 3,
@@ -469,7 +470,7 @@
       }
     },
     {
-      "segment_id": "0de081bc-93e8-4c67-aa30-d722a62b8f42",
+      "segment_id": "7ed965a6-fe16-4a02-95dc-889d5d810a2f",
       "page_no": 5,
       "section_title": "3.2 Mục tiêu cụ thể",
       "text_excerpt": "3.2 Mục tiêu cụ thể Tự động hóa quản lý phim, phòng chiếu, lịch chiếu. Loại bỏ xung đột lịch chiếu và trùng ghế. Quản lý doanh thu và kho dịch vụ đi kèm. • Đặt vé nhanh trong ≤ 5 bước. • Sơ đồ ghế trực quan theo thời gian thực. • Tương thích đa nền tảng (Desktop, Tablet, Mobile). • Xử lý đồng thời cao (High Concurrency). Kiến trúc mở, dễ tích hợp và mở rộng. Tuân thủ các tiêu chuẩn bảo mật OWASP. ĐỖ ĐỊN TỔNG HỢP HƯỚN…",
@@ -499,7 +500,7 @@
       }
     },
     {
-      "segment_id": "c8e1a3d7-a850-4c29-88a5-278891794acf",
+      "segment_id": "c8ca1397-7f08-48dc-9e2f-64ca772fb64f",
       "page_no": 4,
       "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
       "text_excerpt": "Những hạn chế phổ biến bao gồm: khó kiểm soát số lượng ghế trống theo thời gian thực, dễ xảy ra trùng lịch chiếu, báo cáo doanh thu chậm và thiếu dữ liệu hỗ trợ ra quyết định. Điều này không chỉ làm giảm hiệu quả vận hành mà còn ảnh hưởng tiêu cực đến trải nghiệm khách hàng. Xuất phát từ thực tế trên, đề tài Cinema Management System (CMS) được lựa chọn nhằm nghiên cứu, phân tích và xây dựng một hệ thống phần mềm quản…",
@@ -529,7 +530,7 @@
       }
     },
     {
-      "segment_id": "acbf9224-239e-481d-82e5-3111f51047c0",
+      "segment_id": "7109ebdb-ca43-45cc-adfe-14fc0970dd2e",
       "page_no": 34,
       "section_title": "14.3 Giới hạn",
       "text_excerpt": "AI không được sử dụng để tạo ra toàn bộ nội dung báo cáo, không thay thế cho phân tích và thiết kế của nhóm. Tất cả các phần quan trọng (use-case, lược đồ UML, thiết kế lớp, mockup UI) đều do nhóm tự xây dựng và chỉnh sửa.",
@@ -559,7 +560,7 @@
       }
     },
     {
-      "segment_id": "6a9b13af-8d81-42fa-af81-2ee9d459cfcb",
+      "segment_id": "71b02598-2ffa-4b1c-8faf-3b19826cf0de",
       "page_no": 4,
       "section_title": "1.2 Mục tiêu tài liệu",
       "text_excerpt": "1.2 Mục tiêu tài liệu Mô tả đầy đủ bối cảnh, mục tiêu và phạm vi của hệ thống. Xác định rõ các yêu cầu chức năng và phi chức năng. Làm cơ sở cho các giai đoạn thiết kế kiến trúc, thiết kế chi tiết và triển khai. • Phục vụ đánh giá học phần, đồ án môn học.",
@@ -589,7 +590,7 @@
       }
     },
     {
-      "segment_id": "139e2b5a-9d9c-4fb2-aa28-568999376f9f",
+      "segment_id": "48b86585-b5bb-4a71-86c5-3b07d00470d1",
       "page_no": 34,
       "section_title": "14.2 Phạm vi đóng góp",
       "text_excerpt": "14.2 Phạm vi đóng góp 1. Gợi ý cấu trúc báo cáo, bổ cục các phần mục và cách trình bày. 2. Hỗ trợ tìm kiếm tài liệu tham khảo liên quan đến chủ đề dự án. 3. Hỗ trợ kiểm tra ngữ pháp, chính tả và cải thiện câu văn. 4. Đề xuất các công nghệ phù hợp cho phát triển ứng dụng. 5. Hỗ trợ xây dựng định hướng thiết kế hệ thống. 6. Hỗ trợ phân tích yêu cầu chức năng và phi chức năng bằng cách đưa ra ví dụ tham khảo. 7. Hỗ trợ …",
@@ -619,7 +620,7 @@
       }
     },
     {
-      "segment_id": "7dc51300-5d7b-4c8c-9f4c-8328a5b771b8",
+      "segment_id": "b1d858ea-ab00-4a3f-80a4-a66454b1f199",
       "page_no": 35,
       "section_title": "15.2 Hướng phát triển trong tương lai",
       "text_excerpt": "15.2 Hướng phát triển trong tương lai Tích hợp trí tuệ nhân tạo (AI/ML) gợi ý phim dựa trên lịch sử xem và sở thích. • Phát triển ứng dụng di động (iOS / Android) với React Native. Mở rộng hỗ trợ sự kiện đặc biệt: chiếu phim ngoài trời, private screening. Hệ thống loyalty program nâng cao với nhiều tier thành viên. • Dashboard phân tích dữ liệu (BI) nâng cao cho ban lãnh đạo. Tích hợp API bên ngoài để phân phối vé qu…",
@@ -649,7 +650,7 @@
       }
     },
     {
-      "segment_id": "5883b307-ed52-4e68-a77e-ed3cc2c3b47f",
+      "segment_id": "d190ba0f-16f0-461f-bdee-7f4fc696bf14",
       "page_no": 5,
       "section_title": "3.1 Mục tiêu tổng quát",
       "text_excerpt": "3.1 Mục tiêu tổng quát Xây dựng một hệ thống quản lý rập chiếu phim ổn định, bảo mật, dễ sử dụng và có khả năng mở rộng, thay thế hoàn toàn các quy trình thủ công truyền thống.",
@@ -679,7 +680,7 @@
       }
     },
     {
-      "segment_id": "13d5fbdc-433a-4f27-858f-edd8a7426867",
+      "segment_id": "8fa0ed8a-1bd0-434b-a1e0-743f0f541212",
       "page_no": 20,
       "section_title": "Quan hệ:",
       "text_excerpt": "- genres (Many-to-Many): Danh sách thể loại phim. – formats (Many-to-Many): Các định dạng phim hỗ trợ (2D, 3D...). – actors, directors (Many-to-Many): Danh sách diễn viên và đạo diễn. - showtimes (One-to-Many): Các suất chiếu của phim này.",
@@ -709,7 +710,7 @@
       }
     },
     {
-      "segment_id": "50c57b1c-b622-48f7-ba0b-bb21da8ca8c8",
+      "segment_id": "db3caadd-0fde-4028-b76c-bf6966a45d62",
       "page_no": 34,
       "section_title": "14 Khai báo sử dụng AI trong dự án",
       "text_excerpt": "14 Khai báo sử dụng AI trong dự án Trong quá trình thực hiện đồ án, nhóm có sử dụng công cụ Trí tuệ Nhân tạo (AI) như một nguồn hỗ trợ. Việc sử dụng AI được khai báo minh bạch và cụ thể như sau:",
@@ -739,7 +740,7 @@
       }
     },
     {
-      "segment_id": "6c8e180e-c744-4697-9be1-20c73ae4785c",
+      "segment_id": "859f916d-b513-4d86-8bd2-38ac7d6db62a",
       "page_no": 4,
       "section_title": "1.3 Phạm vi hệ thống",
       "text_excerpt": "1.3 Phạm vi hệ thống Hệ thống CMS tập trung vào việc quản lý nghiệp vụ cốt lõi của một hoặc nhiều rạp chiếu phim, bao gồm: quản lý phim, phòng chiếu, lịch chiếu, bán vé, thanh toán, người dùng và báo cáo. Các chức năng ngoài phạm vi như sản xuất phim hoặc phân phối phim không được xem xét trong đề tài này.",
@@ -769,7 +770,7 @@
       }
     },
     {
-      "segment_id": "37df237d-0a9c-4da5-b40d-353d73042cd3",
+      "segment_id": "ed2365a9-d56d-4915-af68-f4667adc7b09",
       "page_no": 6,
       "section_title": "5.2 Mô hình phân tầng",
       "text_excerpt": "5.2 Mô hình phân tầng • Presentation Layer: Giao diện web/mobile cho Customer, Staff, Manager, Admin. API Gateway Layer: Routing, Authentication (JWT), Rate Limiting. • Application / Service Layer: Business Logic, Use-case Services. • Data Access Layer (DAL): Repository pattern, ORM (JPA/Hibernate). • Infrastructure Layer: Database, Cache, Email Service, Payment Gateway. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -799,7 +800,7 @@
       }
     },
     {
-      "segment_id": "d935e53b-f9d4-408d-872b-0f91616122a7",
+      "segment_id": "1d6743d1-ea95-4c5f-aa9e-b1e5925083c9",
       "page_no": 5,
       "section_title": "2.1 Mô tả hệ thống",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính • Nhân viên thực hiện bán vé, soát vé và bán dịch vụ tại quầy. Quản trị viên quản lý phim, lịch chiếu, phòng chiếu, nhân sự và doanh thu.",
@@ -829,7 +830,7 @@
       }
     },
     {
-      "segment_id": "40225bc4-4eb6-48fe-ac51-e991af79c4db",
+      "segment_id": "73c4fdec-2bbd-4cfa-99b0-ec03fe7c6156",
       "page_no": 32,
       "section_title": "10.2.3 Performance & Security (Kế hoạch)",
       "text_excerpt": "10.2.3 Performance & Security (Kế hoạch) • Performance: Mục tiêu xử lý 500 request/giấy cho các API xem lịch chiếu. • Security: Đã cấu hình CORS, CSRF (vô hiệu hóa cho Stateless API) và bộ lọc JWT cho mọi request.",
@@ -859,7 +860,7 @@
       }
     },
     {
-      "segment_id": "a63a5158-23cd-4166-a220-b3bff9d49e69",
+      "segment_id": "8ddc2dec-810c-43a5-9abd-7beed4bc2102",
       "page_no": 22,
       "section_title": "9.3.1 Quy ước API",
       "text_excerpt": "9.3.1 Quy ước API RESTful API, dữ liệu trao đổi ở định dạng JSON. - Cơ chế xác thực: Bearer JWT Token trong header Authorization. • HTTP Status Code sử dụng thống nhất: 200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 500 Internal Server Error.",
@@ -889,7 +890,7 @@
       }
     },
     {
-      "segment_id": "7a614ca3-a996-44ed-8299-a0e7448f55e5",
+      "segment_id": "4aba55bf-e5bd-4398-bf63-e53744dbb025",
       "page_no": 34,
       "section_title": "14.4 Trách nhiệm",
       "text_excerpt": "Nhóm chịu trách nhiệm hoàn toàn về nội dung đã nộp, đảm bảo hiểu rõ và làm chủ các phần có sự hỗ trợ từ AI. Việc sử dụng AI chỉ mang tính chất tham khảo và hỗ trợ, không thay thế cho năng lực phân tích, sáng tạo và đóng góp cá nhân của các thành viên trong nhóm. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -919,7 +920,7 @@
       }
     },
     {
-      "segment_id": "a952edf1-db34-4fde-a2ba-afd8b033184e",
+      "segment_id": "ba8143d8-bbea-4557-99c3-944565738715",
       "page_no": 33,
       "section_title": "13 Mã nguồn dự án",
       "text_excerpt": "• Truy cấp vào đây để xem mã nguồn dự án Back-end trên GitHub • Truy cấp vào đây để xem mã nguồn dự án Front-end khách hàng trên GitHub • Truy cấp vào đây để xem mã nguồn dự án Front-end Dashboardtrên GitHub ĐỖ ĐỊN TỔNG HỢP HƯỚNG CNPM - HK252",
@@ -950,7 +951,7 @@
       }
     },
     {
-      "segment_id": "6f59f42c-52c4-4958-b56c-0a59556afba1",
+      "segment_id": "812c4e33-6f1b-46fd-9186-ed6c86b596ed",
       "page_no": 15,
       "section_title": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
       "text_excerpt": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch Khóa dữ liệu vận hành: Ngay khi suất chiếu phát sinh vẻ bán đầu tiên, hệ thống sẽ khóa các thông tin trọng yếu của suất chiếu để bảo toàn tính nhất quán cho đơn hàng. • Phân quyền thực thi: Quy trình này chỉ dành cho vai trò quản lý nhằm ngăn người dùng không đủ quyền can thiệp vào kế hoạch vận hành của chi nhánh. ĐỖ ĐỊN TỔNG HỢP HƯỚNG CNPM - HK252",
@@ -980,7 +981,7 @@
       }
     },
     {
-      "segment_id": "8d772b5d-4d8b-4087-8925-d9fa514d5bf1",
+      "segment_id": "d5b88a5e-0b91-47eb-8692-20afbfc911f7",
       "page_no": 4,
       "section_title": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài",
       "text_excerpt": "1.1 Bối cảnh nghiên cứu và lý do chọn đề tài Ngành công nghiệp điện ảnh và giải trí đang chứng kiến sự tăng trưởng mạnh mẽ cùng với sự thay đổi trong hành vi tiêu dùng của khách hàng. Người xem ngày càng có xu hướng tìm kiếm, đặt vé và thanh toán trực tuyến thay vì mua vé trực tiếp tại quây. Tuy nhiên, tại nhiều rạp chiếu phim, đặc biệt là các rạp quy mô vừa và nhỏ, hệ thống quản lý vẫn còn mang tính thủ công hoặc sử…",
@@ -1011,7 +1012,7 @@
       }
     },
     {
-      "segment_id": "9a47adf5-2bb9-44bc-907f-ad0090ddfce4",
+      "segment_id": "91dada96-9a37-43d3-bd0e-f02b593d1fdb",
       "page_no": 15,
       "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Quy tắc nghiệp vụ liên quan: Một phòng chiếu không thể có 2 suất chiếu trong cùng thời điểm. Mỗi phim cần có khoảng nghỉ tối thiểu 15 phút giữa các suất chiếu. Không thể xóa suất chiếu đã có vé được bán.",
@@ -1041,7 +1042,7 @@
       }
     },
     {
-      "segment_id": "bfa0bb2a-eabe-4182-9423-ee3e382fbe0c",
+      "segment_id": "9cb54a97-bf23-4516-a1b4-23e2550db2f5",
       "page_no": 17,
       "section_title": "8.3 Use-case diagram and Use-case scenario Admin",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 8: Mô tả thông tin về use-case 'U-ADM-03 Xem thông kê doanh thu' Bảng 9: Mô tả thông tin về use-case 'U-ADM-04 Cấu hình hệ thống' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1071,7 +1072,7 @@
       }
     },
     {
-      "segment_id": "6bcee56a-0ebc-45fe-87c8-ac723ceba73b",
+      "segment_id": "d281706d-9d20-497a-8fb3-c94019504abb",
       "page_no": 4,
       "section_title": "2.1 Mô tả hệ thống",
       "text_excerpt": "2.1 Mô tả hệ thống CMS là một hệ thống Web-based Full-stack Application, đóng vai trò như một hệ sinh thái số kết nối khách hàng - nhân viên, quản lý - quản trị viên. Hệ thống cho phép: Khách hàng tra cứu thông tin phim, đặt vé, thanh toán và nhận vé điện tử. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1101,7 +1102,7 @@
       }
     },
     {
-      "segment_id": "af2c95d2-e10d-40c6-a370-2c3b9970ef83",
+      "segment_id": "236a26d8-55e1-4cb6-acca-7132f1c0a4a0",
       "page_no": 10,
       "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 1: Mô tả thông tin về use-case 'Đăng ký tài khoản' Bảng 2: Mô tả thông tin về use-case 'Đăng nhập' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1131,7 +1132,7 @@
       }
     },
     {
-      "segment_id": "b45c60c3-4a37-4ee3-8010-34401d8ded69",
+      "segment_id": "2b8c3a6c-7dc1-44aa-a05c-ffb9196aa4d6",
       "page_no": 22,
       "section_title": "9.3.2 Các nhóm API chính",
       "text_excerpt": "9.3.2 Các nhóm API chính Hệ thống cung cấp RESTful API với base URL: /api/v1. Tất cả các endpoint yêu cầu xác thực qua JWT, ngoại trừ các endpoint công khai như /auth/login và /auth/register. Tài liệu API chỉ tiết được công bố tại Swagger UI theo mẫu {endpoint}/swagger-ui/index.html. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1161,7 +1162,7 @@
       }
     },
     {
-      "segment_id": "a55691fe-3596-4047-b746-d2e5a707d44e",
+      "segment_id": "95d2c3f4-88f8-4f5e-bfe5-b875e5302bca",
       "page_no": 11,
       "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp.Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Bảng 3: Mô tả thông tin về use-case 'Đăng xuất' Bảng 4: Mô tả thông tin về use-case 'Đặt vé xem phim' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1191,7 +1192,7 @@
       }
     },
     {
-      "segment_id": "bf9987d0-5a76-42ba-afd9-7685750e39e9",
+      "segment_id": "bd3f3097-e2c3-4502-8b09-218951f3fa34",
       "page_no": 16,
       "section_title": "8.3 Use-case diagram and Use-case scenario Admin",
       "text_excerpt": "8.3 Use-case diagram and Use-case scenario Admin Hình 4: Nhóm use-case quản trị hệ thống Bảng 6: Mô tả thông tin về use-case 'U-ADM-01 Quản lý nhân viên' Bảng 7: Mô tả thông tin về use-case 'U-ADM-02 Quản lý phân quyền' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1221,7 +1222,7 @@
       }
     },
     {
-      "segment_id": "ffb49845-f14c-4746-b729-40c5cf55436f",
+      "segment_id": "db75ecb4-709d-4d2a-aec3-980f8767b798",
       "page_no": 16,
       "section_title": "8.2.3 Quản trị trạng thái và bảo toàn giao dịch",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Cấp nhất hiện thị thời gian thực: Mọi thay đổi của lịch chiếu phải được phản hồi ngay lên giao diện đặt vẻ của khách hàng và giao diện bán vẻ của nhân viên tại quầy.",
@@ -1251,7 +1252,7 @@
       }
     },
     {
-      "segment_id": "7c44acea-f81f-45a6-b591-5c3529f42b51",
+      "segment_id": "31f6557e-d28a-4dc3-9ea9-d253ec9bf11c",
       "page_no": 25,
       "section_title": "9.4.1 Wireframe chính Front-end Customer",
       "text_excerpt": "9.4.1 Wireframe chính Front-end Customer Hình 7: Các màn hình chính của phía khách hàng: Trang chủ và Chi tiết phim Hình 8: Các màn hình đặt vé của khách hàng: Chọn ghế và Thanh toán ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1281,7 +1282,7 @@
       }
     },
     {
-      "segment_id": "42bc3ac1-180a-4561-80b4-23dd136f5dad",
+      "segment_id": "fe09ca75-a634-4d2a-bc3d-cc0a8d1f2af8",
       "page_no": 14,
       "section_title": "8.2 Use-case diagram and Use-case scenario Staff and Manager",
       "text_excerpt": "8.2 Use-case diagram and Use-case scenario Staff and Manager Hình 3: Nhóm use-case các chức năng chính của nhân sự Bảng 5: Mô tả thông tin về use-case 'Quản lý lịch chiếu' ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1311,7 +1312,7 @@
       }
     },
     {
-      "segment_id": "7a8e37a7-10a0-4ee7-b10e-c9a890ba9fa4",
+      "segment_id": "2f4cb1b9-1267-491c-b3bf-173379c7f6f0",
       "page_no": 19,
       "section_title": "9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema.",
       "text_excerpt": "9.2.1.4 SystemSetting (Cấu hình hệ thống) Lưu trữ các cải đặt chung cho toàn bộ hệ thống cinema. - id: Thường cố định là 1. - emailNotification: Bật/tất thông báo qua email. – orderExpirationMinutes: Thời gian hết hạn của đơn hàng chờ thanh toán. - autoCancelEnabled: Tự động hủy đơn hàng quá hạn. – seatSyncInterval: Khoảng thời gian đồng bộ trạng thái ghế. - primaryColor: Màu sắc chủ đạo của giao diện. - currency, cu…",
@@ -1341,7 +1342,7 @@
       }
     },
     {
-      "segment_id": "cf282004-bcd1-49cc-979a-2dd90ce9dee6",
+      "segment_id": "d4c405bc-0a3b-48b5-992c-993bb9884ceb",
       "page_no": 9,
       "section_title": "7.6 Bảo trì & hỗ trợ (Maintainability)",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính 8.1 Use-case diagram and Use-case scenario Customer Hình 1: Nhóm use-case quản lý tài khoản và thông tin cơ bản ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1371,7 +1372,7 @@
       }
     },
     {
-      "segment_id": "d111e574-afdb-4233-8884-bdc81261351b",
+      "segment_id": "f096616a-b62f-4a1f-bf6a-d2d90fa95d47",
       "page_no": 19,
       "section_title": "9.2.1.3 Seat (Ghế) Đại diện cho một vị trí ngồi trong phòng chiếu.",
       "text_excerpt": "9.2.1.3 Seat (Ghế) Đại diện cho một vị trí ngồi trong phòng chiếu. – id (Composite PK): Bao gồm branchId, roomNumber, row và number. - sType: Loại ghế (1: Standard, 2: VIP, 3: Sweetbox). - sPrice: Giá phụ thu hoặc giá cụ thể của ghế. - sStatus: Trạng thái ghế (đang sử dụng hoặc bảo trì). – screenRoom (Many-to-One): Phòng chiếu chứa ghế này.",
@@ -1401,7 +1402,7 @@
       }
     },
     {
-      "segment_id": "c1e03320-daeb-4bd6-8c12-9a3a14542bcf",
+      "segment_id": "09c15ade-1849-414a-bc52-6f06e7bbf97a",
       "page_no": 22,
       "section_title": "9.2.5 Phân hệ Products (Sản phẩm phụ trợ)",
       "text_excerpt": "9.2.5 Phân hệ Products (Sản phẩm phụ trợ) 9.2.5.1 AddonItem (Sản phẩm đi kèm) Lớp cơ sở cho các sản phẩm bán thêm. Kế thừa: Được chia thành FoodDrink và Merchandise thông qua chiến lược JOINED. Quan hệ: Thuộc về một Order.",
@@ -1431,7 +1432,7 @@
       }
     },
     {
-      "segment_id": "ee1840b6-dd52-4fde-995a-8839bb5b4d2d",
+      "segment_id": "201ace56-ed64-4039-85e4-1f6635ed6894",
       "page_no": 21,
       "section_title": "Thuộc tính:",
       "text_excerpt": "- total: Tổng số tiền thanh toán. - orderStatus: Trang thái (PENDING, PAID, CANCELLED). - customer (Many-to-One): Khách hàng đặt vé (có thể null nếu khách lẻ tại quầy). - employee (Many-to-One): Nhân viên thực hiện bán vế tại quầy. – tickets (One-to-Many): Danh sách vé trong đơn hàng. – addonItems (One-to-Many): Các sản phẩm bắp nước mua kèm.",
@@ -1461,7 +1462,7 @@
       }
     },
     {
-      "segment_id": "ca255495-c13b-4149-bb78-802e4e078dea",
+      "segment_id": "c9bde101-e601-4e39-a57b-adf94278b0d7",
       "page_no": 18,
       "section_title": "9.2.1 Phân hệ Cinema (Quản lý Rap)",
       "text_excerpt": "9.2.1 Phân hệ Cinema (Quản lý Rap) 9.2.1.1 Branch (Chi nhánh) Lớp đại diện cho một chi nhánh rap chiếu phim. - branchId: ID định danh duy nhất (Primary Key). - isActive: Trạng thái hoạt động của chi nhánh. - phoneNumbers: Danh sách các số điện thoại liên lạc (thuộc tính đa trị). – manager (Many-to-One): Nhân viên quản lý chi nhánh. – screenRooms (One-to-Many): Danh sách các phòng chiếu thuộc chi nhánh. 9.2.1.2 Screen…",
@@ -1491,7 +1492,7 @@
       }
     },
     {
-      "segment_id": "0155a645-16e9-4a61-8400-8ee81e86df76",
+      "segment_id": "fe2cce1d-a73b-4695-b29b-c51b6c7e21ea",
       "page_no": 19,
       "section_title": "9.2.1 Phân hệ Cinema (Quản lý Rap)",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính – id (Composite PK): Bao gồm branchId và roomNumber. - rType: Loại phòng (Standard, IMAX, 3D...). - basePrice: Giá vé cơ bản cho phòng này. - rCapacity: Sức chưa (tổng số ghế). - branch (Many-to-One): Chi nhánh sở hữu phòng chiếu này. – seats (One-to-Many): Danh sách các ghế trong phòng.",
@@ -1521,7 +1522,7 @@
       }
     },
     {
-      "segment_id": "5fcbd769-ed74-4b50-baaf-cbbab8a733ea",
+      "segment_id": "5f959859-1710-4599-b8c4-1f8acd71e5a1",
       "page_no": 28,
       "section_title": "9.4.2 Wireframe chính Front-end Dashboard",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Hình 12: Dashboard quản lý đơn vé và báo cáo phân tích Hình 13: Dashboard quản lý nhân sự và cấu hình hệ thống ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1551,7 +1552,7 @@
       }
     },
     {
-      "segment_id": "ddc51203-66a2-4712-9d8e-c3a5ed0aee76",
+      "segment_id": "dc13281e-3555-49a0-ab32-37bd87325968",
       "page_no": 29,
       "section_title": "9.4.2 Wireframe chính Front-end Dashboard",
       "text_excerpt": "Trường Đại Học Bách Khoa Tp. Hồ Chí Minh Khoa Khoa Học và Kỹ Thuật Máy Tính Hình 14: Dashboard quản lý chi nhánh và khách hàng Hình 15: Dashboard quản lý mã giảm giá và sản phẩm phụ trợ ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1581,7 +1582,7 @@
       }
     },
     {
-      "segment_id": "fd9f4119-c28d-4cff-ae8b-9f613f1e00c8",
+      "segment_id": "cf3d42fa-a546-4338-a118-99e4b36c3fe6",
       "page_no": 19,
       "section_title": "9.2.2 Phân hệ Movie (Quản lý Phim)",
       "text_excerpt": "9.2.2 Phân hệ Movie (Quản lý Phim) 9.2.2.1 Movie (Phim) Lớp trung tâm lưu trữ thông tin về các bộ phim. – releaseDate, closingDate: Ngày khởi chiếu và kết thúc. ĐỖ ĐỊN TỔNG HỢP HƯƠNG CNPM - HK252",
@@ -1612,5 +1613,5 @@
     }
   ],
   "instructor_notes": [],
-  "created_at": "2026-11-27T12:15:32.068996Z"
+  "created_at": "2026-12-20T10:11:59.444578Z"
 }

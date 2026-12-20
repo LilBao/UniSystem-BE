@@ -86,7 +86,7 @@ ON CONFLICT DO NOTHING;
 -- ============================================================================
 INSERT INTO projects (id, course_id, title, description, max_score, status, created_by)
 VALUES
-    ('00000000-0000-4000-8000-000000000401', '00000000-0000-4000-8000-000000000301', 'Hệ thống Gợi ý Học phần thông minh', 'Xây dựng hệ thống tư vấn đăng ký môn học dựa trên học máy và đồ thị tri thức.', 10.000, 'open', '00000000-0000-4000-8000-000000000101'),
+    ('00000000-0000-4000-8000-000000000401', '00000000-0000-4000-8000-000000000301', 'Hệ thống rạp phim CMS', 'Xây dựng hệ thống quản lý và đặt vé rạp chiếu phim (Cinema Management System) gồm backend Spring Boot và báo cáo kỹ thuật.', 10.000, 'open', '00000000-0000-4000-8000-000000000101'),
     ('00000000-0000-4000-8000-000000000402', '00000000-0000-4000-8000-000000000302', 'Nền tảng Kiểm định Mã nguồn & Báo cáo', 'Phân tích đồ thị mã nguồn và đối chiếu tự động với báo cáo kỹ thuật.', 10.000, 'open', '00000000-0000-4000-8000-000000000102'),
     ('00000000-0000-4000-8000-000000000403', '00000000-0000-4000-8000-000000000303', 'Hệ thống Quản lý Y tế từ xa', 'Ứng dụng quản lý hồ sơ bệnh án điện tử và đặt lịch khám trực tuyến.', 10.000, 'open', '00000000-0000-4000-8000-000000000103'),
     ('00000000-0000-4000-8000-000000000404', '00000000-0000-4000-8000-000000000304', 'Hệ thống IoT Giám sát Nông nghiệp', 'Thu thập dữ liệu cảm biến môi trường và điều khiển tưới tiêu tự động.', 10.000, 'open', '00000000-0000-4000-8000-000000000104')

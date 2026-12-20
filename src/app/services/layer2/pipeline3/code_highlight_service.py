@@ -2,7 +2,7 @@ from collections import defaultdict
 from typing import Any
 from uuid import UUID
 
-import networkx as nx  # type: ignore[import-untyped]
+import networkx as nx
 
 from app.schemas.code_graph_schema import CodeGraph, GraphNode
 from app.schemas.p3_schema import (

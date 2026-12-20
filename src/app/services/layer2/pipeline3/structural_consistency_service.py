@@ -212,11 +212,12 @@ class StructuralConsistencyService:
             ]
             evidence_locs = [
                 CodeLocationSpan(
-                    path=n.location.path,
-                    start_line=n.location.start_line,
-                    end_line=n.location.end_line,
+                    path=node_loc.path,
+                    start_line=node_loc.start_line,
+                    end_line=node_loc.end_line,
                 )
                 for n in matched_nodes[:2]
+                if (node_loc := n.location) is not None
             ]
             return CodeConsistencyResult(
                 claim_id=work_item.claim_id,

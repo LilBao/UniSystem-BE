@@ -538,18 +538,20 @@ Validation error có thêm trường `details`. Exception không có handler →
 ## Kiểm tra & Linting
 
 ```powershell
-# Chạy unit/API tests trên môi trường sạch bằng uv
-uv run --extra dev pytest -q
+# Chạy 44/44 unit/API tests trên môi trường sạch bằng uv
+uv run --python 3.12 --extra dev pytest -q
+
+# Chạy kiểm tra kiểu tĩnh nghiêm ngặt mypy trên toàn bộ 126 tệp nguồn (kỳ vọng: 0 lỗi)
+uv run --python 3.12 --extra dev mypy src
 
 # Hoặc chạy trong .venv cục bộ
-.\.venv\Scripts\python.exe -m pytest -q
-
-# Linting
+.\.venv\Scripts\python.exe -m pytest -v
 .\.venv\Scripts\python.exe -m ruff check src tests
-
-# Type checking
 .\.venv\Scripts\python.exe -m mypy src
 ```
+
+> Lưu ý: `paddleocr` là dependency tùy chọn (`[ocr-local]`) nên đã được khai báo trong `[tool.mypy.overrides]` của `pyproject.toml`.
+> Về các tệp JSON mẫu nằm trong `tests/layer1/output/` và `tests/layer2/*/output/`, xem ghi chú tại [`tests/layer2/README.md`](tests/layer2/README.md) (`pipeline4/output/output.json` đã đồng bộ bản ẩn danh mới `191/368/42`; các tệp JSON cũ hơn là snapshot lịch sử tham khảo cấu trúc).
 
 > Test bao gồm: cấu trúc, ORM, upload, adapter OCR/service với fake/mock.
 > **Pass test ≠ pipeline end-to-end hoạt động.** Cần chạy [Test API](#test-api) với OCR, LLM, Graphify thật để xác nhận tích hợp.
