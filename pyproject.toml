@@ -9,10 +9,12 @@ description = "Backend for the unisystem evaluation pipeline"
 requires-python = ">=3.12"
 dependencies = [
   "asyncpg>=0.30,<1",
+  "beautifulsoup4>=4.12,<5",
   "cloudinary>=1.46,<2",
   "fastapi>=0.115,<1",
-  "graphifyy>=0.9.55,<0.10",
+  "graphifyy==0.9.55",
   "httpx>=0.28,<1",
+  "networkx>=3.0,<4",
   "pydantic-settings>=2.6,<3",
   "python-multipart>=0.0.20,<1",
   "pypdf>=6.0,<7",
@@ -59,5 +61,5 @@ strict = true
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["cloudinary", "cloudinary.*"]
+module = ["cloudinary", "cloudinary.*", "bs4", "bs4.*", "networkx", "networkx.*"]
 ignore_missing_imports = true

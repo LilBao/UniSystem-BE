@@ -1,7 +1,7 @@
 # UniSystem Backend
 
-> FastAPI backend cho pipeline tự động đánh giá đồ án (capstone project).
-> **Layer 1 (L1)** nhận báo cáo PDF + source ZIP, trả về cấu trúc tài liệu, danh sách claims và code graph.
+> FastAPI backend cho hệ thống tự động đánh giá đồ án sinh viên **UniSystem** (Đồ án Chuyên ngành CO4029).
+> Cung cấp quản lý học vụ, tiếp nhận bài nộp (PDF + source ZIP), **Layer 1** (OCR + Claims + Code Graph) và **4 pipeline phân tích Layer 2 (P1–P4)** có truy vết bằng chứng.
 
 ---
 
@@ -24,14 +24,18 @@
 
 ## Tổng quan
 
-UniSystem Backend cung cấp REST API để:
+UniSystem Backend cung cấp 61 REST API nghiệp vụ (12 controller) + `/health` trên cổng `8000` để:
 
-1. Nhận submission (PDF báo cáo + ZIP source code) từ sinh viên.
-2. Chạy **Layer 1 pipeline** — OCR → phân tích tài liệu → trích xuất claims → phân tích code graph.
-3. Chạy **Pipeline 2** — resolve reference → tách atomic claim → đánh giá evidence bằng LLM → lưu verdict.
-4. Lưu kết quả vào PostgreSQL và Cloudinary để các layer sau tiêu thụ.
+1. Quản lý học vụ (khóa học, đề án, nhóm tối đa 3 sinh viên, Rubric chuẩn CSE 10 tiêu chí hoặc tùy chỉnh) và tiếp nhận bài nộp (PDF báo cáo + ZIP mã nguồn lên Cloudinary có SHA-256).
+2. Stream PDF báo cáo trực tiếp từ cache/Cloudinary qua `GET /api/v1/submissions/{submission_id}/report-pdf` phục vụ đối chiếu song song trên Frontend.
+3. Chạy **Layer 1 (`L1`)** — song song nhánh PDF (`PaddleOCR-VL-1.6` + trích xuất claims & tài liệu tham khảo) và nhánh mã nguồn (`graphifyy 0.9.55` AST code graph có provenance).
+4. Chạy **Layer 2 (`P1`–`P4`)**:
+   - **Pipeline 1 (`P1`):** Chấm điểm theo Rubric bằng G-EVAL đa lượt ($N=3$), tính phương sai và gắn cờ rà soát (`requires_review`), kèm sinh câu hỏi phản biện.
+   - **Pipeline 2 (`P2`):** Phân giải tài liệu tham khảo thác nước 3 tầng (Crossref $\rightarrow$ Open Library $\rightarrow$ Web/RFC Metadata bằng `BeautifulSoup4`), tách mệnh đề nguyên tử, leo thang bằng chứng BM25 và thẩm định trích dẫn (`SUPPORT` / `REFUTE` / `NEI`) có chống bịa UUID.
+   - **Pipeline 3 (`P3`):** Đối soát tính nhất quán Code–Báo cáo (Tầng 1 AST phát hiện mâu thuẫn framework/optimizer kèm `MismatchWitness`, Tầng 2 truy hồi song ngữ + LLM judge, trích xuất điểm nhấn kiến trúc PageRank bằng `networkx` và dựng đồ thị trực quan; Tầng 3 Docker sandbox hiện là stub an toàn).
+   - **Pipeline 4 (`P4`):** Nguyên mẫu tín hiệu văn phong AI chưa hiệu chuẩn (lọc Tier 1 tách bạch `total_blocks`, `excluded_blocks`, `eligible_blocks` và `analyzed_segments` + stylometry + LLM audit chọn lọc), cưỡng chế tuyệt đối `academic_score_effect = 0.0` (chỉ tham khảo vấn đáp, không cộng/trừ điểm hay kết luận vi phạm).
 
-Pipeline hiện chạy **đồng bộ trong HTTP request** (chưa có queue). Xem [Layer 1 — Luồng xử lý](#layer-1--luồng-xử-lý) để biết chi tiết.
+> **Phạm vi hiện tại (ĐACN):** Các pipeline chạy trực tiếp qua FastAPI (chưa tách hàng đợi worker Redis nền); Layer 3 (tổng hợp điểm cuối, lưu `human_overrides`, xuất PDF/CSV) đã có schema 5 bảng trong PostgreSQL và chuyển hiện thực sang giai đoạn ĐATN.
 
 ---
 
@@ -118,19 +122,29 @@ HTTP → Controller → Service → Repository → PostgreSQL / Cloudinary
 
 > **Shell**: PowerShell, chạy tại thư mục `Backend/`.
 
-### 1. Tạo môi trường
+### 1. Tạo môi trường (cài sạch từ `pyproject.toml` hoặc `requirements.txt`)
+
+**Cách 1 — Dùng `uv` (khuyên dùng để tái lập môi trường sạch từ `pyproject.toml`):**
+
+```powershell
+uv run --extra dev pytest -q
+```
+
+**Cách 2 — Dùng `python -m venv` + `pip`:**
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip install -e . --no-deps
+# Cài trực tiếp toàn bộ runtime + dev dependencies từ pyproject.toml:
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+# (Hoặc dùng file pin phiên bản: pip install -r requirements.txt && pip install -e . --no-deps)
 
 # Tạo .env từ template (chỉ lần đầu)
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
 > Gọi trực tiếp Python trong `.venv` — không cần `activate` hay đổi `ExecutionPolicy`.
+> Toàn bộ thư viện runtime (bao gồm `beautifulsoup4` cho `WebReferenceAdapter` ở Pipeline 2, `networkx` cho `CodeHighlightService` ở Pipeline 3 và `graphifyy==0.9.55` cố định phiên bản cho Layer 1) đã được khai báo đầy đủ trong `pyproject.toml` và `requirements.txt`.
 
 ### 2. Khởi chạy API
 
@@ -158,60 +172,75 @@ curl.exe -i http://localhost:8000/health
 
 ## Cấu hình
 
-Nguồn gốc các biến: [`config.py`](src/app/core/config.py). Điền vào `.env` (không trùng tên biến):
+Nguồn gốc các biến: [`config.py`](src/app/core/config.py) và mẫu đầy đủ tại [`.env.example`](.env.example). Sao chép `.env.example` thành `.env` rồi điền thông tin tương ứng (không commit `.env`):
 
 ```dotenv
-# ── Cloudinary ──────────────────────────────────────────
+# ── 1. Hệ thống chung & CSDL/Cache (khớp docker-compose.yml) ──
+APP_ENV=local
+APP_NAME=UniSystem API
+DATABASE_URL=postgresql+asyncpg://postgres:password@localhost:5432/unisystem
+DOCKER_DATABASE_URL=postgresql+asyncpg://postgres:password@host.docker.internal:5432/unisystem
+REDIS_URL=redis://localhost:6379/0
+
+# ── 2. Cloudinary (Lưu PDF, ZIP, Code Graph) ──────────────────
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
 CLOUDINARY_FOLDER=dacn
 CLOUDINARY_DELIVERY_TYPE=authenticated
+MAX_REPORT_BYTES=52428800
+MAX_SOURCE_BYTES=209715200
 
-# ── PaddleOCR Official API ──────────────────────────────
-OCR_PROVIDER=paddle_official
-PADDLEOCR_UPLOAD_MODE=file
-PADDLEOCR_ACCESS_TOKEN=your_ai_studio_access_token
-PADDLEOCR_MODEL=PaddleOCR-VL-1.6
-PADDLEOCR_JOB_URL=https://paddleocr.aistudio-app.com/api/v2/ocr/jobs
-PADDLEOCR_CONNECT_TIMEOUT_SECONDS=30
-PADDLEOCR_REQUEST_TIMEOUT_SECONDS=300
-PADDLEOCR_UPLOAD_TIMEOUT_SECONDS=60
-PADDLEOCR_POLL_TIMEOUT_SECONDS=1800
-PADDLEOCR_POLL_INTERVAL_SECONDS=5
-PADDLEOCR_RETRY_ATTEMPTS=4
-PADDLEOCR_RETRY_BACKOFF_SECONDS=2
-PADDLEOCR_PAGE_CONCURRENCY=3
-OCR_MAX_OUTPUT_BYTES=33554432
+# ── 3. OCR (colab | paddle_official | local) ──────────────────
+OCR_PROVIDER=colab
+OCR_COLAB_URL=https://your-ocr-tunnel.trycloudflare.com
+OCR_PIPELINE_VERSION=v1.6
+# Nếu dùng OCR_PROVIDER=paddle_official thì cấu hình PADDLEOCR_ACCESS_TOKEN
 
-# ── LLM (claim extraction) ──────────────────────────────
-CLAIM_LLM_URL=https://your-provider.example/v1/
-CLAIM_LLM_API_KEY=your_llm_key
-CLAIM_LLM_MODEL=your_model_name
+# ── 4. AI LLM dùng chung cho L1 & P1..P4 (local | colab) ──────
+LLM_PROVIDER=local
+LLM_LOCAL_URL=http://localhost:11434/v1/
+LLM_LOCAL_MODEL=qwen2.5:7b
+LLM_LOCAL_API_KEY=ollama
+# Nếu chuyển sang LLM_PROVIDER=colab:
+LLM_COLAB_URL=https://your-llm-tunnel.trycloudflare.com
+LLM_COLAB_MODEL=qwen2.5:14b
+LLM_COLAB_API_KEY=ollama
+
+# Tham số tinh chỉnh từng pipeline
 CLAIM_MAX_INPUT_CHARS=24000
-
-# ── LLM (Pipeline 2 citation verification) ─────────────
-# Nếu bỏ trống, P2 tái sử dụng CLAIM_LLM_URL/API_KEY/MODEL.
-CITATION_LLM_URL=https://your-provider.example/v1/
-CITATION_LLM_API_KEY=your_llm_key
-CITATION_LLM_MODEL=your_model_name
+RUBRIC_GEVAL_RUNS=3
+RUBRIC_VARIANCE_THRESHOLD=0.15
+RUBRIC_MAX_EVIDENCE_BLOCKS=10
+RUBRIC_JUDGE_MAX_INPUT_CHARS=6000
+RUBRIC_MAX_ITEM_CHARS=800
 CITATION_JUDGE_MAX_INPUT_CHARS=24000
 CITATION_JUDGE_MAX_EVIDENCE_ITEMS=12
 CITATION_JUDGE_MAX_ATOMIC_CLAIMS=8
 CITATION_JUDGE_CONFIDENCE_THRESHOLD=0.8
-
-# ── LLM (Pipeline 3 code consistency verification) ─────
-# Nếu bỏ trống, P3 fallback: CITATION_LLM_* -> CLAIM_LLM_*.
-CODE_LLM_URL=https://your-provider.example/v1/
-CODE_LLM_API_KEY=your_llm_key
-CODE_LLM_MODEL=your_model_name
 CODE_JUDGE_MAX_CARDS=6
-CODE_JUDGE_CONCURRENCY=4
+CODE_JUDGE_CONCURRENCY=2
 
-# ── Graphify local CLI ──────────────────────────────────
+# ── 5. Graphify CLI (khóa cứng v0.9.55) ───────────────────────
 GRAPHIFY_VERSION=0.9.55
 GRAPHIFY_TIMEOUT_SECONDS=1800
 GRAPHIFY_MAX_WORKERS=4
+
+# ── 6. Multi-Tier Reference Resolver (P2) ─────────────────────
+ACADEMIC_CONTACT_EMAIL=your-email@example.com
+CROSSREF_BASE_URL=https://api.crossref.org
+REFERENCE_RESOLVER_VERSION=multi-tier-1
+ENABLE_BOOK_RESOLVER=true
+ENABLE_WEB_RESOLVER=true
+ENABLE_OPEN_ACCESS_ENRICHMENT=true
+
+# ── 7. Kết nối UniSystem-Auth (phải khớp JWT_SECRET_KEY) ──────
+AUTH_SERVICE_URL=http://localhost:8001
+AUTH_VERIFY_REMOTE=false
+AUTH_ENFORCED=false
+JWT_SECRET_KEY=unisystem-dev-jwt-secret-key-change-in-production-32b
+JWT_ALGORITHM=HS256
+JWT_ISSUER=unisystem-api
 ```
 
 ### Contract của từng dependency
@@ -449,40 +478,25 @@ POST /submissions/{id}/submit
 
 **Provenance code:** `EXTRACTED` | `INFERRED` | `AMBIGUOUS`
 
-## Pipeline 2 — Kiểm tra trích dẫn
+## Các Pipeline Layer 2 (`P1`–`P4`)
 
-Sau khi Layer 1 thành công, chạy Phase 1 của Pipeline 2 bằng một endpoint:
+Sau khi Layer 1 hoàn tất (`status=succeeded`), có thể kích hoạt và đọc kết quả từng pipeline qua REST API:
 
-```powershell
-curl.exe -i --max-time 1800 -X POST `
-    "$base/api/v1/submissions/$sid/pipelines/p2"
-```
+| Pipeline | Kích hoạt (`POST`) | Xem kết quả (`GET`) | Ghi chú phạm vi |
+|---|---|---|---|
+| **P1 – Rubric G-EVAL** | `/api/v1/submissions/{sid}/pipelines/p1` | `/api/v1/submissions/{sid}/pipelines/p1/results` | Chấm đa lượt ($N=3$), tính phương sai, cờ `uncertainty_flag` (chưa hiệu chuẩn ngưỡng) |
+| **P2 – Thẩm định trích dẫn** | `/api/v1/submissions/{sid}/pipelines/p2` | `/api/v1/submissions/{sid}/pipelines/p2/results` | Phân giải 3 tầng (Crossref / Open Library / Web-RFC), tách atomic claim, leo thang BM25, chống bịa UUID |
+| **P3 – Code–Báo cáo** | `/api/v1/submissions/{sid}/pipelines/p3` | `/api/v1/submissions/{sid}/pipelines/p3/results` và `/graph` | Tầng 1 AST + Tầng 2 song ngữ + PageRank highlights; Tầng 3 Docker sandbox ở dạng stub |
+| **P4 – Tín hiệu văn phong AI** | `/api/v1/submissions/{sid}/pipelines/p4` | `/api/v1/submissions/{sid}/pipelines/p4/results` | Nguyên mẫu heuristic chưa hiệu chuẩn (`academic_score_effect = 0`); tách bạch `total_blocks`, `excluded_blocks`, `eligible_blocks`, `analyzed_segments` |
 
-Pipeline 2 hiện thực hiện tuần tự các bước sau:
-
-1. Resolve các tài liệu tham khảo chưa được xử lý qua Crossref.
-2. Ghép từng claim với citation marker và tài liệu tham khảo tương ứng.
-3. Lấy bằng chứng local/abstract có sẵn.
-4. Lưu evidence pack, evidence item và pipeline result để Phase 2 sử dụng sau.
-5. Trả `requires_review` cùng reason code `PHASE1_EVIDENCE_READY` hoặc
-   `NO_LOCAL_OR_ABSTRACT_EVIDENCE`.
-
-`CitationVerificationResult` là contract thống nhất của Pipeline 2. Code hiện tại
-chỉ hiện thực Phase 1. Claim decomposition và LLM citation judge của Phase 2 chỉ
-được giữ dưới dạng stub `TODO Phase 2` để làm sau và chưa được nối vào runtime.
-
-Crossref cần `CROSSREF_MAILTO` hợp lệ.
-
-### Giới hạn hiện tại
+### Giới hạn hiện tại (phạm vi ĐACN)
 
 | Vấn đề | Chi tiết |
 |---------|----------|
-| Submission sau L1 | Vẫn ở `processing` — submit lại báo `invalid_state_transition`. Tạo attempt mới để chạy lại. |
-| Fingerprint | Được tính và lưu, chưa dùng để skip run trùng input. |
-| Lỗi giữa chừng | DB rollback; chưa gọi `mark_failed` để lưu run thất bại. |
-| Cloudinary orphan | File đã upload không rollback cùng DB khi bước sau lỗi. |
-| Auth | Chưa có middleware xác thực token. `submitted_by_user_id` do client gửi — membership check chưa thay thế auth thật. |
-| GET endpoints | Chưa có GET cho claims/graph/run — dùng DB trực tiếp để kiểm tra. |
+| Hàng đợi nền & Layer 3 | Các pipeline chạy trực tiếp trong HTTP request; worker Redis nền và dịch vụ tổng hợp Layer 3 (`human_overrides`, export PDF/CSV) để sang ĐATN. |
+| Kiểm chứng chất lượng | Bộ 44/44 unit/API tests kiểm chứng logic & hợp đồng API bằng mock/fixture; đánh giá định lượng diện rộng trên tập dữ liệu có nhãn độc lập (`TP/FP/FN/NEI`, tương quan giảng viên) thực hiện ở ĐATN. |
+| Tín hiệu chưa hiệu chuẩn | Ngưỡng `uncertainty_flag` (P1) và nguyên mẫu heuristic P4 chưa được hiệu chuẩn theo miền; P4 sẽ thay bằng mô hình chuyên biệt (`Binoculars`/`VietBinoculars`) ở ĐATN. |
+| Auth mặc định local | `AUTH_ENFORCED=false` mặc định cho dev/test local; khi bật `AUTH_ENFORCED=true`, API yêu cầu Bearer JWT hợp lệ từ `UniSystem-Auth`. |
 
 ---
 
@@ -524,8 +538,11 @@ Validation error có thêm trường `details`. Exception không có handler →
 ## Kiểm tra & Linting
 
 ```powershell
-# Unit tests
-.\.venv\Scripts\python.exe -m pytest
+# Chạy unit/API tests trên môi trường sạch bằng uv
+uv run --extra dev pytest -q
+
+# Hoặc chạy trong .venv cục bộ
+.\.venv\Scripts\python.exe -m pytest -q
 
 # Linting
 .\.venv\Scripts\python.exe -m ruff check src tests

@@ -89,6 +89,15 @@ def test_stylometry_eligibility_and_cse_specificity() -> None:
     assert output.eligibility.total_blocks == 4
     assert output.eligibility.eligible_blocks == 2
     assert output.eligibility.excluded_blocks == 2
+    assert output.eligibility.analyzed_segments == 2
+    assert (
+        output.eligibility.eligible_blocks + output.eligibility.excluded_blocks
+        == output.eligibility.total_blocks
+    )
+    assert (
+        sum(output.eligibility.exclusion_breakdown.values())
+        == output.eligibility.excluded_blocks
+    )
     assert output.language in ("vi", "mixed_vi_en")
 
     by_page = {seg.page_no: seg for seg in output.segments}
@@ -97,6 +106,83 @@ def test_stylometry_eligibility_and_cse_specificity() -> None:
     assert by_page[8].stylometry_score > by_page[5].stylometry_score
     assert by_page[5].metrics.specificity_score > by_page[8].metrics.specificity_score
     assert len(by_page[8].metrics.matched_markers) >= 2
+
+
+def test_stylometry_separates_merged_segments_from_filtered_blocks() -> None:
+    """Ensure merged prose blocks are counted as eligible blocks, not subtracted as excluded."""
+    blocks = [
+        RawDocumentBlock(
+            block_id=uuid4(),
+            page_no=1,
+            reading_order=1,
+            block_type="table",
+            text_content="Bảng 1.1: Danh sách yêu cầu chức năng của hệ thống.",
+            confidence=0.98,
+            section_title="1. Giới thiệu",
+        ),
+        RawDocumentBlock(
+            block_id=uuid4(),
+            page_no=1,
+            reading_order=2,
+            block_type="paragraph",
+            text_content="Tiêu đề ngắn.",
+            confidence=0.99,
+            section_title="1. Giới thiệu",
+        ),
+        # Three consecutive prose blocks on the same (page_no, section_title) -> merged into 1 segment
+        RawDocumentBlock(
+            block_id=uuid4(),
+            page_no=4,
+            reading_order=1,
+            block_type="paragraph",
+            text_content=(
+                "Hệ thống quản lý rạp chiếu phim sử dụng Spring Boot cho tầng backend và "
+                "PostgreSQL để đảm bảo tính toàn vẹn giao dịch khi đặt ghế trực tuyến."
+            ),
+            confidence=0.97,
+            section_title="2.1 Kiến trúc hệ thống",
+        ),
+        RawDocumentBlock(
+            block_id=uuid4(),
+            page_no=4,
+            reading_order=2,
+            block_type="paragraph",
+            text_content=(
+                "Mỗi yêu cầu đặt vé đi qua endpoint /api/v1/bookings và kiểm tra khóa ghế "
+                "tạm thời trong Redis trước khi ghi nhận hóa đơn chính thức."
+            ),
+            confidence=0.97,
+            section_title="2.1 Kiến trúc hệ thống",
+        ),
+        RawDocumentBlock(
+            block_id=uuid4(),
+            page_no=4,
+            reading_order=3,
+            block_type="paragraph",
+            text_content=(
+                "Cơ chế này giúp giảm xung đột đồng thời và giữ độ trễ phản hồi ổn định "
+                "dưới 200ms trong kịch bản nhiều khách hàng chọn cùng một phòng chiếu."
+            ),
+            confidence=0.97,
+            section_title="2.1 Kiến trúc hệ thống",
+        ),
+    ]
+
+    output = StylometryAnalyzer(min_words=40).analyze(blocks)
+
+    assert output.eligibility.total_blocks == 5
+    assert output.eligibility.excluded_blocks == 2
+    assert output.eligibility.eligible_blocks == 3
+    assert output.eligibility.analyzed_segments == 1
+    assert len(output.segments) == 1
+    assert (
+        output.eligibility.eligible_blocks + output.eligibility.excluded_blocks
+        == output.eligibility.total_blocks
+    )
+    assert (
+        sum(output.eligibility.exclusion_breakdown.values())
+        == output.eligibility.excluded_blocks
+    )
 
 
 @pytest.mark.asyncio

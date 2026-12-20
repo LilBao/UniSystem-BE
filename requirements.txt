@@ -2,8 +2,10 @@ fastapi==0.141.1
 uvicorn[standard]==0.52.4
 SQLAlchemy[asyncio]==2.0.52
 asyncpg==0.31.0
+beautifulsoup4==4.15.0
 cloudinary==1.46.2
 graphifyy==0.9.55
+networkx==3.7
 pydantic-settings==2.15.0
 python-multipart==0.0.32
 pypdf==6.1.3

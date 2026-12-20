@@ -88,3 +88,20 @@ async def test_report_pdf_endpoint_returns_404_when_missing() -> None:
 
     assert resp.status_code == 404
     assert resp.json()["code"] == "artifact_not_found"
+
+
+def test_artifact_response_accepts_code_graph_kind() -> None:
+    from app.schemas.artifact_schema import ArtifactResponse
+
+    artifact = ArtifactResponse(
+        id=uuid4(),
+        submission_id=uuid4(),
+        kind="code_graph",
+        version_no=1,
+        object_uri="cloudinary://raw/authenticated/sample/code_graph.json",
+        media_type="application/json",
+        byte_size=1024,
+        sha256="b" * 64,
+        metadata={"graphify_version": "0.9.55"},
+    )
+    assert artifact.kind == "code_graph"

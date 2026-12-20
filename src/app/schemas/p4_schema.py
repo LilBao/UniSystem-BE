@@ -75,6 +75,7 @@ class EligibilitySummary(BaseModel):
     total_blocks: int = 0
     eligible_blocks: int = 0
     excluded_blocks: int = 0
+    analyzed_segments: int = 0
     analyzed_word_count: int = 0
     exclusion_breakdown: dict[str, int] = Field(default_factory=dict)
 

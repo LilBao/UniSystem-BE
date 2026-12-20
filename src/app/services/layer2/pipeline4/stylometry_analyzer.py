@@ -231,15 +231,17 @@ class StylometryAnalyzer:
         # Merge consecutive prose blocks in the same (page_no, section_title) into coherent
         # ~90-160 word analysis segments so OCR-split paragraphs are evaluated properly.
         eligible_raw: list[tuple[RawDocumentBlock, str, list[str]]] = []
+        eligible_block_count = 0
         buf_blk: RawDocumentBlock | None = None
         buf_texts: list[str] = []
         buf_words: list[str] = []
 
         def _flush_buffer() -> None:
-            nonlocal buf_blk, buf_texts, buf_words
+            nonlocal buf_blk, buf_texts, buf_words, eligible_block_count
             if buf_blk is not None:
                 if len(buf_words) >= self.min_words:
                     eligible_raw.append((buf_blk, " ".join(buf_texts), list(buf_words)))
+                    eligible_block_count += len(buf_texts)
                 else:
                     exclusion_counts["empty_or_short"] += len(buf_texts)
             buf_blk = None
@@ -266,11 +268,13 @@ class StylometryAnalyzer:
                     _flush_buffer()
         _flush_buffer()
 
+        excluded_block_count = sum(exclusion_counts.values())
         analyzed_words = sum(len(w) for _, _, w in eligible_raw)
         eligibility = EligibilitySummary(
             total_blocks=len(blocks),
-            eligible_blocks=len(eligible_raw),
-            excluded_blocks=len(blocks) - len(eligible_raw),
+            eligible_blocks=eligible_block_count,
+            excluded_blocks=excluded_block_count,
+            analyzed_segments=len(eligible_raw),
             analyzed_word_count=analyzed_words,
             exclusion_breakdown=dict(exclusion_counts),
         )
@@ -573,7 +577,8 @@ class StylometryAnalyzer:
             conf -= 0.25
         elif eligibility.analyzed_word_count < 800:
             conf -= 0.12
-        if eligibility.eligible_blocks < 4:
+        segment_count = eligibility.analyzed_segments or len(segments)
+        if segment_count < 4:
             conf -= 0.15
         if language == "mixed_vi_en":
             conf -= 0.08

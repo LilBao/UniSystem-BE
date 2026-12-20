@@ -19,5 +19,6 @@ class ArtifactCreate(BaseModel):
 
 
 class ArtifactResponse(ArtifactCreate):
+    kind: str  # type: ignore[assignment]
     id: UUID
     submission_id: UUID | None

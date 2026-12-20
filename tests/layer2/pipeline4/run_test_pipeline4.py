@@ -73,9 +73,11 @@ def main() -> None:
         f"Confidence: {detail['confidence']} | Language: {detail['language']}"
     )
     print(
-        f"[OK] Segments: {len(detail['segments'])} | "
-        f"Words: {detail['eligibility']['analyzed_word_count']} | "
-        f"Excluded: {detail['eligibility']['excluded_blocks']}"
+        f"[OK] Total blocks: {detail['eligibility']['total_blocks']} | "
+        f"Eligible blocks: {detail['eligibility']['eligible_blocks']} | "
+        f"Excluded blocks: {detail['eligibility']['excluded_blocks']} | "
+        f"Analyzed segments: {detail['eligibility'].get('analyzed_segments', len(detail['segments']))} | "
+        f"Words: {detail['eligibility']['analyzed_word_count']}"
     )
     print(f"[OK] Đã xuất JSON tại: {out_file} ({time.time() - t0:.2f}s)")
 
